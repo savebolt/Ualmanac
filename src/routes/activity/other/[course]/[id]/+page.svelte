@@ -388,7 +388,7 @@
     {:else if !module}
       <p class="nf">Activity not found in this course.</p>
     {:else if module.uservisible === false}
-      <div class="card">
+      <div class="card alm-plate">
         <span class="ic info"><Icon name="info" size={22} /></span>
         <div class="body">
           <Badge tone={meta.tone}>{meta.label}</Badge>
@@ -416,7 +416,7 @@
       </article>
     {:else if module.modname === "url" && link}
       {@const target = link.externalurl ?? ""}
-      <div class="card">
+      <div class="card alm-plate">
         <span class="ic accent"><Icon name="link" size={22} /></span>
         <div class="body">
           <Badge tone={meta.tone}>{meta.label}</Badge>
@@ -443,7 +443,7 @@
       </article>
     {:else}
       {@const openUrl = module.url}
-      <div class="card">
+      <div class="card alm-plate">
         <span class="ic {meta.tone}"><Icon name={meta.icon} size={22} /></span>
         <div class="body">
           <Badge tone={meta.tone}>{meta.label}</Badge>
@@ -588,21 +588,23 @@
     display: flex;
     gap: var(--sp-4);
     padding: var(--sp-5);
-    border: 1px solid var(--border);
-    border-radius: var(--r-lg);
-    background: var(--panel);
     align-items: flex-start;
   }
+  .card::after { opacity: 0.28; }
   .ic {
     display: grid;
     place-items: center;
     width: 46px;
     height: 46px;
-    border-radius: var(--r-md);
-    background: var(--panel-2);
+    border-radius: 1px;
+    background: var(--color-bg-deep, #001030);
+    border: 1px solid rgba(80,176,176,0.28);
+    box-shadow: inset 0 0 0 2px rgba(80,176,176,0.04);
     color: var(--muted);
     flex: none;
+    transform: rotate(45deg);
   }
+  .ic :global(svg) { transform: rotate(-45deg); }
   .ic.accent {
     color: var(--accent);
     background: color-mix(in srgb, var(--accent) 15%, transparent);

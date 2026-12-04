@@ -46,7 +46,7 @@
     {#each files as f, i (f.fileurl ?? i)}
       {@const meta = fileMeta(f.mimetype, f.filename)}
       <li>
-        <button class="file" onclick={() => get(f)} disabled={busy === f.fileurl}>
+        <button class="file alm-row" onclick={() => get(f)} disabled={busy === f.fileurl}>
           <span class="ic {meta.tone}">
             {#if busy === f.fileurl}
               <span class="spin"></span>
@@ -82,21 +82,20 @@
     align-items: center;
     gap: var(--sp-3);
     width: 100%;
-    padding: 10px 13px;
-    border: 1px solid var(--border);
-    border-radius: var(--r-md);
-    background: var(--panel);
+    padding: 9px 12px;
     color: var(--text);
     font: inherit;
     cursor: pointer;
     text-align: left;
     transition:
       border-color var(--t-fast),
-      background var(--t-fast);
+      background var(--t-fast),
+      box-shadow var(--t-fast);
   }
   .file:hover:not(:disabled) {
-    border-color: var(--accent);
+    border-color: var(--color-accent-bright, #0098C0);
     background: var(--panel-2);
+    box-shadow: inset 0 0 0 1px rgba(0,152,192,0.08);
   }
   .file:disabled {
     cursor: default;
@@ -108,8 +107,9 @@
     place-items: center;
     width: 32px;
     height: 32px;
-    border-radius: var(--r-sm);
-    background: var(--panel-2);
+    border-radius: 1px;
+    background: #001030;
+    border: 1px solid rgba(80,176,176,0.18);
     color: var(--muted);
     flex: none;
   }

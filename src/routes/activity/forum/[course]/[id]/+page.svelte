@@ -543,7 +543,7 @@
                     <p class="none">No posts to show.</p>
                   {:else}
                     {#each posts as p, i (p.id)}
-                      <article class="post" class:root={i === 0}>
+                      <article class="post alm-row" class:root={i === 0}>
                         <header class="phead">
                           <span class="pav" aria-hidden="true">
                             {personName(p.userfullname, "?").slice(0, 1).toUpperCase()}
@@ -708,19 +708,17 @@
   }
 
   .posts {
-    padding: 4px 14px 14px 38px;
+    padding: 6px 14px 14px 38px;
     border-top: 1px solid var(--border);
     display: flex;
     flex-direction: column;
-    gap: var(--sp-3);
+    gap: 8px;
   }
   .post {
-    padding: var(--sp-3) 0;
-    border-bottom: 1px solid color-mix(in srgb, var(--border) 60%, transparent);
+    padding: 12px 14px;
   }
   .post:last-child {
-    border-bottom: none;
-    padding-bottom: 0;
+    padding-bottom: 12px;
   }
   .phead {
     display: flex;
@@ -731,11 +729,12 @@
   .pav {
     display: grid;
     place-items: center;
-    width: 24px;
-    height: 24px;
-    border-radius: var(--r-full);
-    background: var(--panel-3);
-    color: var(--accent);
+    width: 25px;
+    height: 25px;
+    border-radius: 1px;
+    border: 1px solid rgba(80,176,176,0.28);
+    background: var(--color-bg-deep, #001030);
+    color: var(--color-seafoam, #50B0B0);
     font-size: 11px;
     font-weight: 700;
     flex: none;
@@ -756,9 +755,10 @@
   }
   .psubj {
     margin: 0 0 4px;
-    font-size: 12.5px;
+    font-family: var(--font-display, "Cormorant Garamond", serif);
+    font-size: 1rem;
     font-weight: 600;
-    color: var(--muted);
+    color: var(--color-text-primary, #F2F0E8);
   }
   .pmsg {
     margin: 0;

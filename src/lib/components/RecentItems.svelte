@@ -30,7 +30,7 @@
     {#each shown as it (it.cmid)}
       {@const meta = activityMeta(it.modname)}
       {@const course = it.coursename ? parseCourse(it.coursename).name : ""}
-      <a class="ri" href={activityHref(it.courseid, { id: it.cmid, modname: it.modname })}>
+      <a class="ri alm-row" href={activityHref(it.courseid, { id: it.cmid, modname: it.modname })}>
         <span class="ic {meta.tone}"><Icon name={meta.icon} size={14} /></span>
         <span class="txt">
           <span class="name truncate">{it.name}</span>
@@ -62,22 +62,21 @@
     align-items: center;
     gap: var(--sp-3);
     padding: 9px var(--sp-4);
-    border: 1px solid var(--border);
-    border-radius: var(--r-md);
-    background: var(--panel);
     color: inherit;
     text-decoration: none;
     transition:
       border-color var(--t-fast),
-      background var(--t-fast);
+      background var(--t-fast),
+      box-shadow var(--t-fast);
   }
   .ri:hover {
-    border-color: var(--border-strong);
-    background: var(--panel-2);
+    border-color: var(--color-accent-bright, #0098C0);
+    background: #001e50;
+    box-shadow: inset 0 0 0 1px rgba(0,152,192,0.08);
     text-decoration: none;
   }
   .ri:hover .go {
-    color: var(--accent);
+    color: var(--color-seafoam, #50B0B0);
   }
 
   .ic {
@@ -85,30 +84,31 @@
     place-items: center;
     width: 30px;
     height: 30px;
-    border-radius: var(--r-sm);
-    background: var(--panel-2);
+    border-radius: 1px;
+    background: var(--color-bg-deep, #001030);
+    border: 1px solid rgba(80,176,176,0.2);
     color: var(--faint);
     flex: none;
   }
   .ic.accent {
-    color: var(--accent);
-    background: color-mix(in srgb, var(--accent) 14%, transparent);
+    color: var(--color-seafoam-light, #80C0B0);
+    background: rgba(0,122,154,0.12);
   }
   .ic.info {
-    color: var(--info);
-    background: color-mix(in srgb, var(--info) 14%, transparent);
+    color: var(--color-seafoam, #50B0B0);
+    background: rgba(80,176,176,0.1);
   }
   .ic.warn {
     color: var(--warn);
-    background: color-mix(in srgb, var(--warn) 14%, transparent);
+    background: rgba(217,184,91,0.1);
   }
   .ic.success {
     color: var(--success);
-    background: color-mix(in srgb, var(--success) 14%, transparent);
+    background: rgba(80,184,154,0.1);
   }
   .ic.danger {
     color: var(--danger);
-    background: color-mix(in srgb, var(--danger) 14%, transparent);
+    background: rgba(217,120,120,0.1);
   }
 
   .txt {
@@ -118,8 +118,9 @@
     gap: 1px;
   }
   .name {
-    font-size: 13px;
-    font-weight: 550;
+    font-family: var(--font-display, "Cormorant Garamond", serif);
+    font-size: 0.98rem;
+    font-weight: 600;
     color: var(--text-strong);
   }
   .sub {

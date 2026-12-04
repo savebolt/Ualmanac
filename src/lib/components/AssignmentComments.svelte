@@ -194,7 +194,7 @@
   }
 </script>
 
-<section class="block">
+<section class="block alm-plate">
   <div class="head">
     <h2 class="bh">Comments</h2>
     {#if !loading && !loadError && comments.length > 0}
@@ -281,30 +281,36 @@
 <style>
   .block {
     padding: var(--sp-4);
-    border: 1px solid var(--border);
-    border-radius: var(--r-lg);
-    background: var(--panel);
   }
+  .block::after { opacity: 0.28; }
   .head {
     display: flex;
     align-items: center;
     gap: var(--sp-2);
     margin-bottom: var(--sp-3);
+    padding-bottom: 9px;
+    border-bottom: 1px solid rgba(80,176,176,0.16);
   }
   .bh {
+    display: flex;
+    align-items: center;
+    gap: 8px;
     margin: 0;
-    font-size: 11.5px;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 0.07em;
-    color: var(--muted);
+    font-family: var(--font-display, "Cormorant Garamond", serif);
+    font-size: 1.08rem;
+    font-weight: 600;
+    text-transform: none;
+    letter-spacing: 0;
+    color: var(--text-strong);
   }
+  .bh::before { content:""; width:7px; height:7px; flex:none; background:var(--color-seafoam, #50B0B0); clip-path:polygon(50% 0,59% 41%,100% 50%,59% 59%,50% 100%,41% 59%,0 50%,41% 41%); }
   .cnt {
-    font-size: 10.5px;
+    font-size: 9.5px;
     color: var(--faint);
-    background: var(--panel-2);
-    padding: 1px 7px;
-    border-radius: var(--r-full);
+    background: var(--color-bg-deep, #001030);
+    padding: 1px 6px;
+    border: 1px solid rgba(80,176,176,0.22);
+    border-radius: 1px;
   }
 
   .line {

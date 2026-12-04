@@ -328,7 +328,7 @@
       <div class="questions">
         {#each questions as q (q.slot)}
           {@const meta = stateMeta(q.state)}
-          <article class="q" id={`q-${q.slot}`}>
+          <article class="q alm-plate" id={`q-${q.slot}`}>
             <header class="qh">
               <span class="qn mono">{q.number ?? q.slot}</span>
               <Badge tone={meta.tone}>{meta.label}</Badge>
@@ -639,12 +639,10 @@
     gap: var(--sp-4);
   }
   .q {
-    border: 1px solid var(--border);
-    border-radius: var(--r-lg);
-    background: var(--panel);
     padding: var(--sp-4);
     scroll-margin-top: var(--sp-4);
   }
+  .q::after { opacity: 0.26; }
   .qh {
     display: flex;
     align-items: center;

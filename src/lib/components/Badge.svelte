@@ -13,16 +13,17 @@
     display: inline-flex;
     align-items: center;
     gap: 4px;
-    padding: 2px 8px;
-    border-radius: 2px;
+    padding: 2px 7px;
+    border-radius: 1px;
     font-family: var(--font-body, "DM Sans", sans-serif);
-    font-size: 10.5px;
+    font-size: 9.5px;
     font-weight: 600;
-    letter-spacing: 0.06em;
+    letter-spacing: 0.1em;
     text-transform: uppercase;
-    line-height: 1.5;
+    line-height: 1.55;
     border: 1px solid var(--color-border-seafoam, rgba(80,176,176,0.28));
-    background: var(--color-bg-card, #001A4D);
+    background: var(--color-bg-deep, #001030);
+    box-shadow: inset 0 0 0 1px rgba(128,192,176,0.04);
     color: var(--color-text-primary, #F2F0E8);
     white-space: nowrap;
   }

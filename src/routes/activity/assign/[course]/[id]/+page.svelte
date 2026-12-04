@@ -463,7 +463,7 @@
     <div class="cols">
       <div class="main">
         {#if introHtml}
-          <section class="block">
+          <section class="block alm-plate">
             <h2 class="bh">Instructions</h2>
             <!-- The instructions are Moodle HTML: rendered as such so lists,
                  links and paragraphing survive instead of collapsing to one
@@ -473,7 +473,7 @@
         {/if}
 
         {#if attachments.length > 0}
-          <section class="block">
+          <section class="block alm-plate">
             <h2 class="bh">Attachments <span class="cnt mono">{attachments.length}</span></h2>
             {#key activityKey}
               <FileList files={attachments} />
@@ -494,7 +494,7 @@
         {/if}
 
         {#if st?.feedback?.grade?.gradeformatted}
-          <section class="block">
+          <section class="block alm-plate">
             <h2 class="bh">Feedback</h2>
             <p class="grade">{st.feedback.grade.gradeformatted}</p>
           </section>
@@ -502,7 +502,7 @@
       </div>
 
       <aside class="rail">
-        <div class="panel">
+        <div class="panel alm-plate alm-plate--quiet">
           <h2 class="ph">Status</h2>
           <div class="status-line">
             <Badge tone={submitState.tone}>
@@ -589,7 +589,7 @@
           {/if}
         </div>
 
-        <div class="panel">
+        <div class="panel alm-plate alm-plate--quiet">
           <h2 class="ph">Dates</h2>
           <dl class="facts">
             {#if view.opens}
@@ -614,7 +614,7 @@
           {/if}
         </div>
 
-        <div class="panel">
+        <div class="panel alm-plate alm-plate--quiet">
           <h2 class="ph">Details</h2>
           <dl class="facts">
             {#if typeof view.grade === "number"}
@@ -705,27 +705,30 @@
 
   .block {
     padding: var(--sp-4);
-    border: 1px solid var(--border);
-    border-radius: var(--r-lg);
-    background: var(--panel);
   }
+  .block::after { opacity: 0.26; }
   .bh {
     display: flex;
     align-items: center;
     gap: var(--sp-2);
     margin: 0 0 var(--sp-3);
-    font-size: 11.5px;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 0.07em;
-    color: var(--muted);
+    padding-bottom: 9px;
+    border-bottom: 1px solid rgba(80,176,176,0.16);
+    font-family: var(--font-display, "Cormorant Garamond", serif);
+    font-size: 1.08rem;
+    font-weight: 600;
+    text-transform: none;
+    letter-spacing: 0;
+    color: var(--text-strong);
   }
+  .bh::before { content:""; width:7px; height:7px; flex:none; background:var(--color-seafoam, #50B0B0); clip-path:polygon(50% 0,59% 41%,100% 50%,59% 59%,50% 100%,41% 59%,0 50%,41% 41%); }
   .cnt {
-    font-size: 10.5px;
+    font-size: 9.5px;
     color: var(--faint);
-    background: var(--panel-2);
-    padding: 1px 7px;
-    border-radius: var(--r-full);
+    background: #001030;
+    padding: 1px 6px;
+    border: 1px solid rgba(80,176,176,0.22);
+    border-radius: 1px;
   }
   .sub-label {
     margin: var(--sp-3) 0 var(--sp-2);
@@ -751,17 +754,18 @@
   }
   .panel {
     padding: var(--sp-4);
-    border: 1px solid var(--border);
-    border-radius: var(--r-md);
-    background: var(--panel);
   }
+  .panel::after { opacity: 0.26; }
   .ph {
     margin: 0 0 var(--sp-3);
-    font-size: 11px;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 0.07em;
-    color: var(--muted);
+    padding-bottom: 9px;
+    border-bottom: 1px solid rgba(80,176,176,0.16);
+    font-family: var(--font-display, "Cormorant Garamond", serif);
+    font-size: 1.05rem;
+    font-weight: 600;
+    text-transform: none;
+    letter-spacing: 0;
+    color: var(--text-strong);
   }
   .status-line {
     margin-bottom: var(--sp-2);

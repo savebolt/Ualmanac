@@ -425,20 +425,20 @@
     <div class="cols">
       <div class="main">
         {#if stripHtml(view.intro)}
-          <section class="block">
+          <section class="block alm-plate">
             <h2 class="bh">Description</h2>
             <p class="intro">{stripHtml(view.intro)}</p>
           </section>
         {/if}
 
         {#if view.files.length > 0}
-          <section class="block">
+          <section class="block alm-plate">
             <h2 class="bh">Attachments</h2>
             <FileList files={view.files} />
           </section>
         {/if}
 
-        <section class="block">
+        <section class="block alm-plate">
           <div class="bhead">
             <h2 class="bh">
               Your attempts <span class="cnt mono">{attempts.length}</span>
@@ -525,7 +525,7 @@
       </div>
 
       <aside class="rail">
-        <div class="panel">
+        <div class="panel alm-plate alm-plate--quiet">
           <h2 class="ph">Status</h2>
           <Badge tone={windowState.tone}>{windowState.label}</Badge>
           {#if view.closes && windowState.label === "Open"}
@@ -534,7 +534,7 @@
         </div>
 
         {#if best}
-          <div class="panel">
+          <div class="panel alm-plate alm-plate--quiet">
             <h2 class="ph">Best grade</h2>
             <p class="best mono">{best.grade ?? "—"}</p>
             {#if typeof view.maxgrade === "number"}
@@ -543,7 +543,7 @@
           </div>
         {/if}
 
-        <div class="panel">
+        <div class="panel alm-plate alm-plate--quiet">
           <h2 class="ph">Details</h2>
           <dl class="facts">
             {#if view.opens}
@@ -711,21 +711,23 @@
   }
   .block {
     padding: var(--sp-4);
-    border: 1px solid var(--border);
-    border-radius: var(--r-lg);
-    background: var(--panel);
   }
+  .block::after { opacity: 0.26; }
   .bh {
     display: flex;
     align-items: center;
     gap: var(--sp-2);
     margin: 0 0 var(--sp-3);
-    font-size: 11.5px;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 0.07em;
-    color: var(--muted);
+    padding-bottom: 9px;
+    border-bottom: 1px solid rgba(80,176,176,0.16);
+    font-family: var(--font-display, "Cormorant Garamond", serif);
+    font-size: 1.08rem;
+    font-weight: 600;
+    text-transform: none;
+    letter-spacing: 0;
+    color: var(--text-strong);
   }
+  .bh::before { content:""; width:7px; height:7px; flex:none; background:var(--color-seafoam, #50B0B0); clip-path:polygon(50% 0,59% 41%,100% 50%,59% 59%,50% 100%,41% 59%,0 50%,41% 41%); }
   .bhead {
     display: flex;
     align-items: center;
@@ -892,17 +894,18 @@
   }
   .panel {
     padding: var(--sp-4);
-    border: 1px solid var(--border);
-    border-radius: var(--r-md);
-    background: var(--panel);
   }
+  .panel::after { opacity: 0.26; }
   .ph {
     margin: 0 0 var(--sp-3);
-    font-size: 11px;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 0.07em;
-    color: var(--muted);
+    padding-bottom: 9px;
+    border-bottom: 1px solid rgba(80,176,176,0.16);
+    font-family: var(--font-display, "Cormorant Garamond", serif);
+    font-size: 1.05rem;
+    font-weight: 600;
+    text-transform: none;
+    letter-spacing: 0;
+    color: var(--text-strong);
   }
   .best {
     margin: 0;

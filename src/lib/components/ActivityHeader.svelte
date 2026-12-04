@@ -65,6 +65,12 @@
   .crumbs a {
     color: var(--muted);
     text-decoration: none;
+    white-space: nowrap;
+  }
+  /* "Courses" is a fixed label, not a flexible one: without this it shrinks
+     and wraps mid-word on a narrow screen. */
+  .crumbs a:first-of-type {
+    flex: none;
   }
   .crumbs a:hover {
     color: var(--accent);

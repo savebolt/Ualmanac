@@ -173,6 +173,7 @@
     flex-direction:column;
     gap:0;
     line-height:1;
+    min-width:0;
   }
   .lb-eyebrow {
     font-size:0.60rem;
@@ -183,9 +184,10 @@
   }
   .lb-label {
     font-family: var(--font-display);
-    font-size:1.08rem;
+    font-size:1.03rem;
     font-weight:500;
-    letter-spacing:0.01em;
+    letter-spacing:0.005em;
+    white-space:nowrap;
   }
   .badge {
     margin-left:auto;

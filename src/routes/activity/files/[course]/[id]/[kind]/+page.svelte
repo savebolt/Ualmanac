@@ -338,7 +338,7 @@
            card the page would report "no downloadable file" for a resource the
            user simply cannot open yet. No completion control either — the
            action would be refused. -->
-      <div class="card">
+      <div class="card alm-plate">
         <span class="ic info"><Icon name="info" size={22} /></span>
         <div class="body">
           <p class="why">
@@ -472,21 +472,23 @@
     display: flex;
     gap: var(--sp-4);
     padding: var(--sp-5);
-    border: 1px solid var(--border);
-    border-radius: var(--r-lg);
-    background: var(--panel);
     align-items: flex-start;
   }
+  .card::after { opacity: 0.28; }
   .ic {
     display: grid;
     place-items: center;
     width: 46px;
     height: 46px;
-    border-radius: var(--r-md);
-    background: var(--panel-2);
+    border-radius: 1px;
+    background: var(--color-bg-deep, #001030);
+    border: 1px solid rgba(80,176,176,0.28);
+    box-shadow: inset 0 0 0 2px rgba(80,176,176,0.04);
     color: var(--muted);
     flex: none;
+    transform: rotate(45deg);
   }
+  .ic :global(svg) { transform: rotate(-45deg); }
   .ic.info {
     color: var(--info);
     background: color-mix(in srgb, var(--info) 15%, transparent);

@@ -302,7 +302,7 @@
         <p class="sv mono">{coursesStore.list.length}</p>
         <p class="sl">Courses</p>
       </div>
-      <span class="si subtle"><Icon name="chevron-right" size={13} /></span>
+      <span class="sg"><Icon name="chevron-right" size={13} /></span>
     </button>
     <button class="stat" onclick={() => openCalendar("week")} title="Open deadlines due in the next 7 days">
       <span class="si seafoam"><Icon name="calendar" size={16} variant="seafoam" /></span>
@@ -310,7 +310,7 @@
         <p class="sv mono">{upcomingWeek}</p>
         <p class="sl">Due this week</p>
       </div>
-      <span class="si subtle"><Icon name="chevron-right" size={13} /></span>
+      <span class="sg"><Icon name="chevron-right" size={13} /></span>
     </button>
     <button class="stat" onclick={() => openCalendar("overdue")} title="Open overdue deadlines">
       <span class="si seafoam"><Icon name="alert" size={16} variant="seafoam" /></span>
@@ -318,7 +318,7 @@
         <p class="sv mono">{overdue}</p>
         <p class="sl">Overdue</p>
       </div>
-      <span class="si subtle"><Icon name="chevron-right" size={13} /></span>
+      <span class="sg"><Icon name="chevron-right" size={13} /></span>
     </button>
     <button class="stat" onclick={() => openCourses("progress")} title="Open courses sorted by progress">
       <span class="si accent"><Icon name="chart" size={16} variant="accent" /></span>
@@ -326,7 +326,7 @@
         <p class="sv mono">{avgProgress}%</p>
         <p class="sl">Avg progress</p>
       </div>
-      <span class="si subtle"><Icon name="chevron-right" size={13} /></span>
+      <span class="sg"><Icon name="chevron-right" size={13} /></span>
     </button>
   </section>
 
@@ -448,6 +448,7 @@
   {#if recentLoading || recent.length > 0}
     <h2 class="section-title">
       <span class="si seafoam"><Icon name="clock" size={16} variant="seafoam" /></span>
+      Recent visits
       {#if recent.length > 0}<span class="tcount mono">{recent.length}</span>{/if}
     </h2>
     <RecentItems items={recent} loading={recentLoading} limit={6} />
@@ -456,6 +457,7 @@
   <!-- ----------------------------------------------------- deadlines -->
   <h2 class="section-title">
     <span class="si seafoam"><Icon name="calendar" size={16} variant="seafoam" /></span>
+    Deadlines
     <a class="more-link" href="/calendar">View all <Icon name="chevron-right" size={13} /></a>
   </h2>
 
@@ -486,7 +488,7 @@
           {#if g.items.length > shown.length}
             <a class="more-row" href="/calendar">
               and {g.items.length - shown.length} more in {g.label}
-              <span class="si subtle"><Icon name="chevron-right" size={12} /></span>
+              <span class="mr-go"><Icon name="chevron-right" size={12} /></span>
             </a>
           {/if}
         </div>
@@ -494,7 +496,7 @@
       {#if hiddenCount > 0}
         <a class="more-row" href="/calendar">
           {hiddenCount} more {hiddenCount === 1 ? "deadline" : "deadlines"} in Calendar
-          <span class="si subtle"><Icon name="chevron-right" size={12} /></span>
+          <span class="mr-go"><Icon name="chevron-right" size={12} /></span>
         </a>
       {/if}
     </div>
@@ -503,6 +505,7 @@
   <!-- -------------------------------------------------------- courses -->
   <h2 class="section-title">
     <span class="si seafoam"><Icon name="courses" size={16} variant="seafoam" /></span>
+    Courses
     <a class="more-link" href="/courses">All {coursesStore.list.length} <Icon name="chevron-right" size={13} /></a>
   </h2>
 
@@ -556,8 +559,8 @@
   .nc-foot { display:flex; align-items:flex-end; margin-top:8px; }
   .nc-empty { margin:8px 0 0; font-family:var(--font-display); font-size:1.2rem; font-weight:500; color:#F2F0E8; }
   .nc-sub { margin:2px 0 0; font-size:.8rem; color:#819EAA; }
-  .stats { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:0; margin:0 0 36px; border:1px solid rgba(80,176,176,.35); background:#001030; }
-  .stat { position:relative; display:flex; align-items:center; gap:12px; padding:18px 16px; border:0; border-right:1px solid rgba(80,176,176,.22); background:transparent; color:inherit; font:inherit; text-align:left; cursor:pointer; transition:background 140ms ease; min-width:0; overflow:hidden; }
+  .stats { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:0; margin:0 0 42px; border:4px solid #006080; outline:1px solid rgba(128,192,176,.35); outline-offset:4px; background:#001030; }
+  .stat { position:relative; display:flex; align-items:center; gap:12px; padding:18px 16px; border:0; border-right:1px solid rgba(80,176,176,.22); background:linear-gradient(180deg,rgba(128,192,176,.035),transparent 55%); color:inherit; font:inherit; text-align:left; cursor:pointer; transition:background 140ms ease; min-width:0; overflow:hidden; }
   .stat:last-child { border-right:0; }
   .stat:hover { background:#001E50; }
   .stat:hover .sg, .stat:focus-visible .sg { color:#50B0B0; opacity:1; }
@@ -565,14 +568,15 @@
   .sg { margin-left:auto; display:inline-flex; color:#5A7A88; opacity:0; flex:none; transition:color 140ms ease, opacity 140ms ease; }
   .si { display:grid; place-items:center; width:34px; height:34px; border:1px solid rgba(128,192,176,.35); color:#80C0B0; flex:none; transform:rotate(45deg); }
   .si :global(svg) { transform:rotate(-45deg); }
-  .si.accent { color:#80C0B0; } .si.warn { color:#D9B85B; } .si.danger { color:#D97878; }
+  .si.accent { color:#80C0B0; }
   .stat > div { flex:1; min-width:0; }
-  .sv { margin:0; font-family:var(--font-display); font-size:1.65rem; font-weight:500; color:#F2F0E8; line-height:1; }
+  .sv { margin:0; font-family:var(--font-display); font-size:1.75rem; font-weight:500; color:#F2F0E8; line-height:1; }
   .sv.mono { font-family:var(--font-display); font-weight:500; }
   .sl { margin:4px 0 0; font-size:.61rem; font-weight:600; letter-spacing:.14em; text-transform:uppercase; color:#819EAA; }
-  .sk-strip { display:grid; grid-template-columns:repeat(auto-fit,minmax(190px,1fr)); gap:0; padding:0; background:#001E50; border:1px solid rgba(80,176,176,.35); overflow:hidden; }
+  .sk-strip { position:relative; display:grid; grid-template-columns:repeat(auto-fit,minmax(190px,1fr)); gap:0; padding:4px; background:#001030; border:1px solid rgba(128,192,176,.34); box-shadow:inset 0 0 0 1px rgba(80,176,176,.08); overflow:hidden; }
   .sk { min-width:0; padding:16px 18px; border-right:1px solid rgba(80,176,176,.14); } .sk:last-child { border-right:none; }
-  .skl { margin:0; font-size:.68rem; font-weight:600; text-transform:uppercase; letter-spacing:.18em; color:#50B0B0; }
+  .skl { display:flex; align-items:center; gap:7px; margin:0; font-size:.66rem; font-weight:600; text-transform:uppercase; letter-spacing:.18em; color:#50B0B0; }
+  .skl::before { content:""; width:7px; height:7px; background:currentColor; clip-path:polygon(50% 0,59% 41%,100% 50%,59% 59%,50% 100%,41% 59%,0 50%,41% 41%); flex:none; }
   .skrow { display:flex; align-items:center; gap:8px; flex-wrap:wrap; margin-top:6px; }
   .skv { margin:8px 0 0; font-family:var(--font-display); font-size:1.25rem; font-weight:500; color:#F2F0E8; line-height:1.15; } .skv.mono { font-family:var(--font-mono); font-size:1rem; } .skm { font-size:.72rem; color:#819EAA; font-family:var(--font-mono); } .skn { margin:4px 0 0; font-size:.82rem; color:#B5C9CB; }
   .sk-wide { grid-column:1/-1; border-right:none; border-bottom:1px solid rgba(80,176,176,.14); } .sk-wide:last-child { border-bottom:none; }
@@ -587,16 +591,16 @@
   .bill-kind { padding-right:8px; overflow-wrap:anywhere; font-family:var(--font-display); font-size:.95rem; color:#F2F0E8; }
   .bill-status { padding-left:8px; color:#819EAA; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; font-size:.72rem; }
   .rem-warn { color:#D9B85B !important; } .rem-ok { color:#50B89A !important; }
-  .tcount { font-size:10.5px; font-weight:600; color:#819EAA; background:#001030; border:1px solid rgba(80,176,176,.18); padding:1px 7px; }
+  .tcount { font-size:9.5px; font-weight:600; color:#819EAA; background:#001030; border:1px solid rgba(80,176,176,.20); padding:1px 6px; }
   .more-link { margin-left:auto; display:inline-flex; align-items:center; gap:2px; font-size:.72rem; font-weight:600; letter-spacing:.06em; text-transform:uppercase; color:#819EAA; text-decoration:none; } .more-link:hover { color:#80C0B0; }
-  .groups { display:flex; flex-direction:column; gap:22px; } .gh { display:flex; align-items:center; gap:8px; margin-bottom:8px; }
-  .gl { font-size:.68rem; font-weight:600; text-transform:uppercase; letter-spacing:.18em; color:#80C0B0; } .gc { font-size:11px; color:#819EAA; font-family:var(--font-mono); }
+  .groups { display:flex; flex-direction:column; gap:22px; } .gh { display:flex; align-items:center; gap:8px; margin-bottom:9px; padding-bottom:5px; border-bottom:1px solid rgba(80,176,176,.10); }
+  .gl { display:flex; align-items:center; gap:6px; font-size:.62rem; font-weight:600; text-transform:uppercase; letter-spacing:.18em; color:#80C0B0; } .gl::before { content:""; width:6px; height:6px; background:currentColor; clip-path:polygon(50% 0,59% 41%,100% 50%,59% 59%,50% 100%,41% 59%,0 50%,41% 41%); flex:none; } .gc { font-size:10.5px; color:#819EAA; font-family:var(--font-mono); }
   .dls { display:flex; flex-direction:column; gap:8px; }
-  .more-row { display:inline-flex; align-items:center; gap:2px; margin-top:6px; font-size:.72rem; font-weight:600; letter-spacing:.06em; color:#819EAA; text-decoration:none; } .more-row:hover { color:#80C0B0; }
+  .more-row { display:inline-flex; align-items:center; gap:3px; margin-top:7px; font-size:.64rem; font-weight:600; letter-spacing:.09em; text-transform:uppercase; color:#819EAA; text-decoration:none; } .more-row:hover { color:#80C0B0; } .mr-go { display:inline-flex; transition:transform 140ms ease; } .more-row:hover .mr-go { transform:translateX(2px); }
   .crow-stack { display:flex; flex-direction:column; gap:8px; }
-  .crow-wrap { border:1px solid rgba(80,176,176,.35); background:#001030; overflow:hidden; }
-  .crow { display:grid; grid-template-columns:minmax(0,1fr) 64px 38px 16px; align-items:center; gap:12px; padding:12px 16px; border-bottom:1px solid rgba(80,176,176,.14); background:#001030; color:inherit; text-decoration:none; transition:background 140ms ease; }
-  .crow:last-child { border-bottom:none; } .crow:hover { background:#001E50; } .crow:hover .crow-go { color:#80C0B0; }
+  .crow-wrap { position:relative; border:1px solid rgba(128,192,176,.34); background:#001030; box-shadow:inset 0 0 0 1px rgba(80,176,176,.07); overflow:hidden; }
+  .crow { display:grid; grid-template-columns:minmax(0,1fr) 64px 38px 16px; align-items:center; gap:12px; padding:12px 16px 12px 18px; border-bottom:1px solid rgba(80,176,176,.14); background:linear-gradient(90deg,rgba(128,192,176,.025),transparent 48%); color:inherit; text-decoration:none; transition:background 140ms ease, box-shadow 140ms ease; }
+  .crow:last-child { border-bottom:none; } .crow:hover { background:#001E50; box-shadow:inset 2px 0 0 #007A9A; } .crow:hover .crow-go { color:#80C0B0; }
   .crow-name { font-family:var(--font-display); font-size:1rem; font-weight:500; color:#F2F0E8; } .crow-pct { font-size:11px; color:#819EAA; text-align:right; font-family:var(--font-mono); } .crow-go { color:#819EAA; transition:color 140ms ease; }
   @media (min-width:1400px) { .hero { min-height:420px; } .hero-art { min-height:420px; } .hero-content { padding:40px; } }
   @media (max-width:1050px) { .hero { grid-template-columns:minmax(260px,.8fr) 1.2fr; } .hero-content { padding:26px; } .hello h1 { font-size:3.5rem; } .stats { grid-template-columns:repeat(2,minmax(0,1fr)); } .stat:nth-child(2) { border-right:0; } .stat:nth-child(-n+2) { border-bottom:1px solid rgba(80,176,176,.22); } }

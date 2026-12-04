@@ -284,6 +284,7 @@
   {#if course}
     <header class="head">
       <div class="grow">
+        <p class="eyebrow">Course folio</p>
         <h1>{course.fullname}</h1>
         <div class="hmeta">
           {#if course.coursecategory}<span>{course.coursecategory}</span>{/if}
@@ -375,7 +376,7 @@
         <div class="secs">
           {#each visible as s (s.id)}
             {@const total = (s.modules ?? []).length}
-            <section class="sec">
+            <section class="sec alm-plate alm-plate--quiet" class:open={openSections.has(s.id)}>
               <button class="sec-head" onclick={() => toggle(s.id)} aria-expanded={openSections.has(s.id)}>
                 <span class="chev" class:open={openSections.has(s.id)}>
                   <Icon name="chevron-right" size={15} />
@@ -470,9 +471,9 @@
     <!-- --------------------------------------------------------- rail -->
     <aside class="rail-col">
       {#if courseDeadlines.length > 0}
-        <div class="panel">
+        <div class="panel alm-plate">
           <h2 class="ph">
-            <Icon name="calendar" size={14} /> Deadlines
+            <Icon name="calendar" size={14} variant="seafoam" /> Deadlines
             <span class="pc mono">{courseDeadlines.length}</span>
           </h2>
           <div class="dls">
@@ -484,8 +485,8 @@
       {/if}
 
       {#if course}
-        <div class="panel">
-          <h2 class="ph"><Icon name="info" size={14} /> Course</h2>
+        <div class="panel alm-plate alm-plate--quiet">
+          <h2 class="ph"><Icon name="info" size={14} variant="seafoam" /> Course</h2>
           <dl class="facts">
             {#if course.startdate && course.startdate > 0}
               <dt>Starts</dt>
@@ -671,14 +672,16 @@
     gap: 6px;
   }
   .chip {
-    padding: 7px 12px;
-    border-radius: var(--r-full);
-    border: 1px solid var(--border);
-    background: var(--panel);
+    padding: 7px 11px;
+    border-radius: 1px;
+    border: 1px solid rgba(80,176,176,0.24);
+    background: #001030;
     color: var(--muted);
     font: inherit;
-    font-size: 12px;
-    font-weight: 550;
+    font-size: 10.5px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
     cursor: pointer;
     transition:
       border-color var(--t-fast),
@@ -690,9 +693,10 @@
     color: var(--text);
   }
   .chip.on {
-    border-color: var(--accent);
-    background: color-mix(in srgb, var(--accent) 14%, transparent);
-    color: var(--accent);
+    border-color: #007A9A;
+    background: rgba(0,122,154,0.18);
+    color: var(--color-seafoam, #50B0B0);
+    box-shadow: inset 0 0 0 1px rgba(80,176,176,.08);
   }
 
   .secs {
@@ -701,33 +705,35 @@
     gap: var(--sp-2);
   }
   .sec {
-    border: 1px solid var(--border);
-    border-radius: var(--r-md);
-    background: var(--panel);
     overflow: hidden;
   }
+  .sec::after { opacity: 0.26; }
+  .sec.open { border-color: rgba(0,152,192,0.5); }
   .sec-head {
+    position: relative;
+    z-index: 1;
     display: flex;
     align-items: center;
     gap: var(--sp-3);
     width: 100%;
-    padding: 12px 14px;
+    padding: 13px 16px;
     border: none;
     background: transparent;
     color: var(--text-strong);
     font: inherit;
-    font-size: 13.5px;
+    font-family: var(--font-display, "Cormorant Garamond", serif);
+    font-size: 1.08rem;
     font-weight: 600;
     cursor: pointer;
     text-align: left;
   }
   .sec-head:hover {
-    background: var(--panel-2);
+    background: #001E50;
   }
   .chev {
     display: grid;
     place-items: center;
-    color: var(--faint);
+    color: var(--color-seafoam, #50B0B0);
     transition: transform var(--t-fast);
   }
   .chev.open {
@@ -738,11 +744,12 @@
     min-width: 0;
   }
   .sec-count {
-    font-size: 11px;
-    color: var(--faint);
-    background: var(--panel-2);
-    padding: 1px 7px;
-    border-radius: var(--r-full);
+    font-size: 9.5px;
+    color: var(--muted);
+    background: #001030;
+    padding: 1px 6px;
+    border: 1px solid rgba(80,176,176,0.24);
+    border-radius: 1px;
   }
 
   .mods {
@@ -812,9 +819,10 @@
     place-items: center;
     width: 28px;
     height: 28px;
-    border-radius: var(--r-sm);
+    border-radius: 1px;
     flex: none;
-    background: var(--panel-3);
+    background: #001030;
+    border: 1px solid rgba(80,176,176,0.18);
     color: var(--muted);
   }
   .micon.warn {
@@ -1000,36 +1008,48 @@
     top: var(--sp-4);
   }
   .panel {
-    border: 1px solid var(--border);
-    border-radius: var(--r-md);
-    background: var(--panel);
     padding: var(--sp-4);
   }
+  .panel::after { opacity: 0.28; }
   .ph {
+    position: relative;
+    z-index: 1;
     display: flex;
     align-items: center;
     gap: 6px;
-    margin: 0 0 var(--sp-3);
-    font-size: 11.5px;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 0.07em;
-    color: var(--muted);
+    margin: 0 0 12px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid rgba(80,176,176,0.16);
+    font-family: var(--font-display, "Cormorant Garamond", serif);
+    font-size: 1.05rem;
+    font-weight: 600;
+    text-transform: none;
+    letter-spacing: 0;
+    color: var(--text-strong);
   }
+  .ph :global(svg) { color: var(--color-seafoam, #50B0B0); }
   .pc {
     margin-left: auto;
-    font-size: 10.5px;
-    color: var(--faint);
+    padding: 1px 6px;
+    border: 1px solid rgba(80,176,176,0.22);
+    border-radius: 1px;
+    background: #001030;
+    font-size: 9.5px;
+    color: var(--muted);
   }
   .dls {
+    position: relative;
+    z-index: 1;
     display: flex;
     flex-direction: column;
     gap: 6px;
   }
   .facts {
+    position: relative;
+    z-index: 1;
     display: grid;
     grid-template-columns: auto 1fr;
-    gap: 6px var(--sp-3);
+    gap: 7px var(--sp-3);
     margin: 0;
     font-size: 12px;
   }

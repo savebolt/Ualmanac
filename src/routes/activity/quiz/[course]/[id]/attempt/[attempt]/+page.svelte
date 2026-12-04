@@ -957,7 +957,7 @@
       <div class="questions">
         {#each questions as q (q.slot)}
           {@const blocked = q.blockedByPrevious}
-          <article class="q" class:blocked id={`q-${q.slot}`}>
+          <article class="q alm-plate" class:blocked id={`q-${q.slot}`}>
             <header class="qh">
               <span class="qn mono">{q.number}</span>
               <span class="qtype">{typeLabel(q.type)}</span>
@@ -1468,12 +1468,10 @@
     gap: var(--sp-4);
   }
   .q {
-    border: 1px solid var(--border);
-    border-radius: var(--r-lg);
-    background: var(--panel);
     padding: var(--sp-4);
     scroll-margin-top: 96px;
   }
+  .q::after { opacity: 0.26; }
   .qh {
     display: flex;
     align-items: center;

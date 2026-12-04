@@ -220,6 +220,111 @@ a:hover { color: var(--color-accent-bright); }
   border: 1px solid var(--color-border-seafoam);
   border-radius: var(--r-md);
 }
+
+/* ---------------------------------------------------------- almanac plates
+   Every card in the app is framed like a printed plate: a seafoam hairline,
+   a dark keyline just inside it, and restrained corner ticks. The classes are
+   global so pages and components can share one frame without duplicating it. */
+.alm-plate {
+  position: relative;
+  background:
+    radial-gradient(120% 90% at 100% 0%, rgba(128, 192, 176, 0.06), transparent 58%),
+    linear-gradient(180deg, rgba(80, 176, 176, 0.045), transparent 42%),
+    var(--panel, #001a4d);
+  border: 1px solid var(--color-border-seafoam, rgba(80, 176, 176, 0.28));
+  border-radius: 2px;
+  box-shadow:
+    inset 0 0 0 1px rgba(1, 16, 48, 0.72),
+    inset 0 0 0 2px rgba(128, 192, 176, 0.055),
+    0 10px 26px rgba(0, 8, 30, 0.14);
+}
+.alm-plate::after {
+  content: "";
+  position: absolute;
+  inset: 7px;
+  z-index: 2;
+  pointer-events: none;
+  opacity: 0.55;
+  background:
+    linear-gradient(rgba(128, 192, 176, 0.7), rgba(128, 192, 176, 0.7)) left top / 11px 1px no-repeat,
+    linear-gradient(rgba(128, 192, 176, 0.7), rgba(128, 192, 176, 0.7)) left top / 1px 11px no-repeat,
+    linear-gradient(rgba(128, 192, 176, 0.7), rgba(128, 192, 176, 0.7)) right bottom / 11px 1px no-repeat,
+    linear-gradient(rgba(128, 192, 176, 0.7), rgba(128, 192, 176, 0.7)) right bottom / 1px 11px no-repeat;
+}
+.alm-plate--quiet {
+  box-shadow: inset 0 0 0 1px rgba(1, 16, 48, 0.55);
+}
+.alm-plate--quiet::after { opacity: 0.32; }
+
+/* A ledger row: a smaller plate with a coloured folio edge. */
+.alm-row {
+  position: relative;
+  background:
+    linear-gradient(90deg, rgba(128, 192, 176, 0.035), transparent 46%),
+    var(--color-bg-deep, #001030);
+  border: 1px solid rgba(80, 176, 176, 0.24);
+  border-left: 2px solid var(--alm-row-tone, rgba(80, 176, 176, 0.38));
+  border-radius: 2px;
+  box-shadow: inset 0 0 0 1px rgba(1, 16, 48, 0.55);
+}
+
+/* Heavy editorial band, the same keyline rhythm as the dashboard hero. */
+.alm-band {
+  border: 4px solid var(--color-accent-secondary, #006080);
+  outline: 1px solid rgba(128, 192, 176, 0.35);
+  outline-offset: 4px;
+  background: var(--color-bg-deep, #001030);
+}
+
+/* Small square seal for counts, dates and states. */
+.alm-seal {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  min-height: 19px;
+  padding: 1px 7px;
+  border: 1px solid rgba(80, 176, 176, 0.26);
+  border-radius: 1px;
+  background: var(--color-bg-deep, #001030);
+  box-shadow: inset 0 0 0 1px rgba(128, 192, 176, 0.04);
+  color: var(--color-text-muted, #819eaa);
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 600;
+  line-height: 1.45;
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+}
+
+/* Card headings get a star and a rule, like chapter headings in a field guide. */
+.alm-card-head {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin: 0;
+  color: var(--color-text-primary, #f2f0e8);
+  font-family: var(--font-display);
+  font-size: 1.18rem;
+  font-weight: 600;
+  letter-spacing: 0.005em;
+}
+.alm-card-head::before {
+  content: "";
+  width: 9px;
+  height: 9px;
+  flex: none;
+  background: currentColor;
+  color: var(--color-seafoam, #50b0b0);
+  clip-path: polygon(50% 0, 59% 41%, 100% 50%, 59% 59%, 50% 100%, 41% 59%, 0 50%, 41% 41%);
+}
+.alm-card-head::after {
+  content: "";
+  height: 1px;
+  flex: 1;
+  min-width: 18px;
+  background: linear-gradient(90deg, rgba(80, 176, 176, 0.32), transparent);
+}
 .muted { color: var(--muted); }
 .faint { color: var(--faint); }
 .strong { color: var(--text-strong); }
@@ -289,23 +394,41 @@ a:hover { color: var(--color-accent-bright); }
 .section-title {
   display:flex;
   align-items:center;
-  gap: var(--sp-3);
-  margin: var(--sp-8) 0 var(--sp-4);
-  font-family: var(--font-body);
-  font-size: 0.72rem;
+  gap: 10px;
+  margin: var(--sp-8) 0 8px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid rgba(80,176,176,0.18);
+  font-family: var(--font-display);
+  font-size: 1.32rem;
   font-weight: 600;
-  letter-spacing: var(--letter-spacing-label);
-  text-transform: uppercase;
-  color: var(--color-seafoam-light);
+  letter-spacing: 0.005em;
+  text-transform: none;
+  color: var(--color-text-primary);
 }
 .section-title::before {
   content:"";
-  width: 18px;
-  height: 18px;
+  width: 13px;
+  height: 13px;
   background: currentColor;
+  color: var(--color-seafoam);
   clip-path: polygon(50% 0,58% 42%,100% 50%,58% 58%,50% 100%,42% 58%,0 50%,42% 42%);
   flex: none;
 }
+/* A page that already supplies a themed icon does not get a second marker. */
+.section-title:has(> .si)::before,
+.section-title:has(> svg)::before { display:none; }
+.section-title > .si {
+  width: 24px;
+  height: 24px;
+  border: 1px solid rgba(128,192,176,0.38);
+  color: var(--color-seafoam);
+  transform: rotate(45deg);
+}
+.section-title > .si svg { transform: rotate(-45deg); }
+.section-title .more-link,
+.section-title .cached-link,
+.section-title .badge { margin-left: auto; }
+.section-title .more-link + .badge { margin-left: 0; }
 .section-title:first-child { margin-top:0; }
 
 /* Decorative divider */

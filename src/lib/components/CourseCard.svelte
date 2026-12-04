@@ -11,22 +11,24 @@
   const summary = $derived(stripHtml(course.summary).slice(0, 140));
 </script>
 
-<a class="card" href="/courses/{course.id}">
-  <span class="corner-orn"><Ornament variant="star4" size={14} /></span>
+<a class="card alm-plate" href="/courses/{course.id}">
+  <span class="watermark" aria-hidden="true"><Ornament variant="branch" size={18} /></span>
+
+  <div class="kicker">
+    <span class="kmark" aria-hidden="true"><Ornament variant="star4" size={9} /></span>
+    <span class="kcat">{course.coursecategory ?? "Course"}</span>
+    {#if parsed.termLabel && parsed.year}
+      <span class="krule" aria-hidden="true"></span>
+      <span class="kterm mono">{parsed.termLabel}</span>
+    {/if}
+  </div>
+
   <div class="top">
     <div class="titles">
       <p class="name">{parsed.name}</p>
-      <p class="sub">
-        {#if course.coursecategory}
-          <span class="cat">{course.coursecategory}</span>
-        {/if}
-        {#if parsed.termLabel && parsed.year}
-          <span class="term mono">{parsed.termLabel}</span>
-        {/if}
-      </p>
     </div>
     {#if course.hasprogress && typeof course.progress === "number"}
-      <ProgressRing value={course.progress} size={44} stroke={4} />
+      <ProgressRing value={course.progress} size={46} stroke={3.5} />
     {/if}
   </div>
 
@@ -38,9 +40,9 @@
 
   <div class="foot">
     {#if course.isfavourite}
-      <span class="star" title="Favourite">★</span>
+      <span class="star" title="Favourite">★ Favourite</span>
     {/if}
-    <span class="more">Open <Icon name="chevron-right" size={13} /></span>
+    <span class="more">Open course <Icon name="chevron-right" size={13} /></span>
   </div>
 </a>
 
@@ -49,33 +51,61 @@
     position: relative;
     display: flex;
     flex-direction: column;
-    gap: 12px;
-    padding: 20px;
-    background: var(--color-bg-card, #001A4D);
-    border: 1px solid var(--color-border-primary, #0E3A6E);
-    border-radius: 6px;
+    gap: 11px;
+    padding: 18px 20px 16px;
     color: inherit;
     text-decoration: none;
-    transition: border-color 150ms ease, background 150ms ease;
-    min-height: 160px;
+    transition: border-color 150ms ease, background 150ms ease, box-shadow 150ms ease;
+    min-height: 184px;
     overflow: hidden;
   }
+  .card::after { opacity: 0.4; }
   .card:hover {
     border-color: var(--color-accent-bright, #0098C0);
-    background: #00205E;
+    background:
+      linear-gradient(180deg, rgba(0,152,192,0.07), transparent 42%),
+      var(--color-bg-card, #001A4D);
+    box-shadow:
+      inset 0 0 0 1px rgba(1,16,48,0.72),
+      inset 0 0 0 2px rgba(128,192,176,0.08),
+      0 14px 30px rgba(0,8,30,0.24);
     text-decoration: none;
   }
+  .card:focus-visible { outline-offset: 3px; }
 
-  .corner-orn {
+  .watermark {
     position: absolute;
-    top: 10px;
     right: 12px;
-    opacity: 0.15;
+    bottom: 8px;
+    z-index: 0;
     color: var(--color-seafoam-light, #80C0B0);
+    opacity: 0.10;
     pointer-events: none;
+    transform: rotate(-12deg);
   }
 
+  .kicker {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    min-width: 0;
+    color: var(--color-text-muted, #819EAA);
+    font-family: var(--font-body, "DM Sans", sans-serif);
+    font-size: 9.5px;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+  }
+  .kmark { display:inline-flex; color: var(--color-seafoam, #50B0B0); flex:none; }
+  .kcat { color: var(--color-seafoam-light, #80C0B0); overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+  .krule { width:14px; height:1px; background:rgba(80,176,176,0.32); flex:none; }
+  .kterm { font-size:9px; letter-spacing:0.04em; color:var(--color-text-muted, #819EAA); flex:none; }
+
   .top {
+    position: relative;
+    z-index: 1;
     display: flex;
     align-items: flex-start;
     justify-content: space-between;
@@ -85,46 +115,22 @@
   .name {
     margin: 0;
     font-family: var(--font-display, "Cormorant Garamond", serif);
-    font-size: 1.1rem;
+    font-size: 1.32rem;
     font-weight: 600;
     color: var(--color-text-primary, #F2F0E8);
-    line-height: 1.25;
+    line-height: 1.14;
+    letter-spacing: -0.012em;
     display: -webkit-box;
     -webkit-line-clamp: 2;
     line-clamp: 2;
     -webkit-box-orient: vertical;
     overflow: hidden;
-    padding-right: 18px;
-  }
-  .sub {
-    display: flex;
-    align-items: center;
-    gap: 7px;
-    margin: 6px 0 0;
-    min-width: 0;
-  }
-  .cat {
-    font-family: var(--font-body, "DM Sans", sans-serif);
-    font-size: 10.5px;
-    font-weight: 500;
-    letter-spacing: 0.04em;
-    color: var(--color-text-secondary, #B5C9CB);
-    padding: 1px 7px;
-    border-radius: 2px;
-    background: var(--color-bg-deep, #001030);
-    border: 1px solid var(--color-border-seafoam, rgba(80,176,176,0.28));
-    overflow: hidden;
-    text-overflow: ellipsis;
-    white-space: nowrap;
-  }
-  .term {
-    font-size: 10px;
-    color: var(--color-text-muted, #819EAA);
-    letter-spacing: 0.03em;
-    flex: none;
+    padding-right: 4px;
   }
 
   .summary {
+    position: relative;
+    z-index: 1;
     margin: 0;
     flex: 1;
     font-family: var(--font-body, "DM Sans", sans-serif);
@@ -143,32 +149,45 @@
   }
 
   .foot {
+    position: relative;
+    z-index: 1;
     display: flex;
     align-items: center;
     justify-content: space-between;
     gap: 12px;
     margin-top: auto;
+    padding-top: 10px;
+    border-top: 1px solid rgba(80,176,176,0.16);
   }
-  .star { color: var(--color-warning, #D9B85B); font-size: 13px; }
+  .star {
+    color: var(--color-warning, #D9B85B);
+    font-family: var(--font-body, "DM Sans", sans-serif);
+    font-size: 9.5px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
   .more {
     margin-left: auto;
     display: inline-flex;
     align-items: center;
     gap: 2px;
     font-family: var(--font-body, "DM Sans", sans-serif);
-    font-size: 11.5px;
+    font-size: 10px;
     font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
     color: var(--color-seafoam, #50B0B0);
-    opacity: 0;
-    transition: opacity 150ms ease;
+    opacity: 0.7;
+    transition: opacity 150ms ease, color 150ms ease;
   }
-  .card:hover .more { opacity: 1; }
+  .card:hover .more { opacity: 1; color: var(--color-seafoam-light, #80C0B0); }
 
   @media (max-width: 560px) {
-    .card { padding: 16px; gap: 8px; min-height: 0; }
-    .name { font-size: 1rem; overflow-wrap: anywhere; }
-    .sub { flex-wrap: wrap; gap: 4px 8px; }
-    .cat { min-width: 0; max-width: 100%; }
+    .card { padding: 15px 16px 14px; gap: 9px; min-height: 0; }
+    .name { font-size: 1.18rem; overflow-wrap: anywhere; }
+    .kicker { flex-wrap: wrap; gap: 3px 6px; }
+    .kterm { font-size: 8.5px; }
     .more { opacity: 1; }
     .foot { min-height: 0; }
   }

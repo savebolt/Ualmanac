@@ -16,9 +16,9 @@
   } = $props();
 </script>
 
-<div class="empty">
-  <div class="celestial"><Ornament variant="constellation" size={24} /></div>
-  <div class="glyph"><Icon name={icon} size={26} /></div>
+<div class="empty alm-plate">
+  <div class="celestial"><Ornament variant="constellation" size={30} /></div>
+  <div class="glyph"><Icon name={icon} size={26} variant="seafoam" /></div>
   <p class="title">{title}</p>
   {#if message}<p class="msg">{message}</p>{/if}
   {#if action}<div class="action">{@render action()}</div>{/if}
@@ -33,30 +33,31 @@
     gap: 10px;
     padding: 48px 24px;
     text-align: center;
-    border: 1px dashed var(--color-border-seafoam, rgba(80,176,176,0.28));
-    border-radius: 6px;
-    background: var(--color-bg-card, #001A4D);
   }
+  .empty::after { opacity: 0.3; }
   .celestial {
     color: var(--color-seafoam, #50B0B0);
-    opacity: 0.45;
+    opacity: 0.55;
     margin-bottom: 2px;
   }
   .glyph {
     display: grid;
     place-items: center;
-    width: 56px;
-    height: 56px;
-    border-radius: 50%;
+    width: 54px;
+    height: 54px;
+    border-radius: 1px;
     background: var(--color-bg-deep, #001030);
     border: 1px solid var(--color-border-seafoam, rgba(80,176,176,0.28));
+    box-shadow: inset 0 0 0 3px rgba(80,176,176,0.04);
     color: var(--color-seafoam, #50B0B0);
     margin-bottom: 4px;
+    transform: rotate(45deg);
   }
+  .glyph :global(svg) { transform: rotate(-45deg); }
   .title {
     margin: 0;
     font-family: var(--font-display, "Cormorant Garamond", serif);
-    font-size: 1.15rem;
+    font-size: 1.28rem;
     font-weight: 600;
     color: var(--color-text-primary, #F2F0E8);
   }
