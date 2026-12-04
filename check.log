@@ -1,0 +1,23 @@
+﻿
+> app@0.2.0 check
+> svelte-kit sync && svelte-check --tsconfig ./tsconfig.json
+
+Loading svelte-check in workspace: c:\Users\Milskuy\Desktop\Project\Leads-scraper\app
+Getting Svelte diagnostics...
+
+c:\Users\Milskuy\Desktop\Project\Leads-scraper\app\[32msrc\routes\grades\+page.svelte[39m:447:54
+[31mError[39m: Property 'derived' does not exist on type 'CourseGrades'. (ts)
+[36m              </span>
+              <span class="letter {totalTone(c)}">{c.[35mderived[36m || c.totalHidden ? "" : (letter ?? "")}</span>
+            </span>[39m
+
+c:\Users\Milskuy\Desktop\Project\Leads-scraper\app\[32msrc\routes\settings\+page.svelte[39m:728:5
+[33mWarn[39m: This element is implicitly closed by the following `</section>`, which can cause an unexpected DOM structure. Add an explicit `</div>` to avoid surprises.
+https://svelte.dev/e/element_implicitly_closed (svelte)
+[36m
+    [35m<div class="subsection">[36m
+      <h3 class="sh">Background refresh</h3>[39m
+
+====================================
+[31msvelte-check found 1 error and 1 warning in 2 files
+[39m

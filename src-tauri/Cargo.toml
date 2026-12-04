@@ -1,0 +1,115 @@
+[package]
+name = "app"
+version = "0.2.0"
+description = "A Tauri App"
+authors = ["you"]
+edition = "2024"
+
+# See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+
+[lib]
+# The `_lib` suffix may seem redundant but it is necessary
+# to make the lib name unique and wouldn't conflict with the bin name.
+# This seems to be only an issue on Windows, see https://github.com/rust-lang/cargo/issues/8519
+name = "app_lib"
+# `staticlib` and `cdylib` are what `tauri android` / `tauri ios` load;
+# `rlib` is what main.rs links on desktop. Cargo has no per-target
+# `crate-type`, so all three are declared and the desktop build pays for
+# the two extra artifacts it does not use.
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[features]
+# Serves the embedded frontend assets instead of the dev server.
+# Tauri's build script sets `dev = !custom-protocol`, so without this every
+# build — even a release one — tries to load http://localhost:1420.
+# DO NOT REMOVE.
+custom-protocol = ["tauri/custom-protocol"]
+
+[dependencies]
+# `macos-private-api` pairs with `app.macOSPrivateApi` in tauri.conf.json
+# (transparent windows). It is a no-op since tauri 2.12.1, but tauri-build
+# still requires the feature to be declared on the *main* `tauri` dependency —
+# its allowlist check inspects that entry on every platform, not only macOS —
+# so it lives here rather than in a target block.
+tauri = { version = "2", features = ["macos-private-api"] }
+tauri-plugin-opener = "2"
+tauri-plugin-dialog = "2"
+# Login on mobile arrives through a custom URL scheme instead of a login
+# window; desktop keeps its webview flow and leaves this plugin unconfigured.
+tauri-plugin-deep-link = "2"
+# Native notifications. On desktop these come from `notify-rust` (below) so a
+# failed send is visible and can fall back to the in-app card; on mobile the
+# plugin is the only path that reaches the system tray.
+tauri-plugin-notification = "2"
+# Local-time arithmetic for the 08:00 reminder tiers.
+chrono = { version = "0.4", default-features = false, features = ["clock", "std"] }
+# The clock type `tauri-plugin-notification::Schedule::At` takes. Mobile
+# reminders are scheduled as absolute instants so the OS can fire them while
+# the app is not running.
+time = "0.3"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+base64 = "0.23"
+# Validates the `siteid` half of the mobile token payload:
+# base64( md5(wwwroot . passport) ::: token ).
+md-5 = "0.10"
+tokio = { version = "1", features = ["time"] }
+
+# Desktop-only: one process per machine, a tray icon, Windows toasts.
+[target.'cfg(not(any(target_os = "android", target_os = "ios")))'.dependencies]
+tauri = { version = "2", features = ["macos-private-api", "tray-icon"] }
+# One scheduler per machine: a second launch focuses the tray window instead of
+# starting a duplicate set of reminders.
+tauri-plugin-single-instance = "2"
+# Native Windows toasts. Used directly (not through a plugin) so a failed send
+# is visible and can fall back to the in-app card.
+notify-rust = "4"
+tauri-plugin-mcp-bridge = "0.13.2"
+reqwest = { version = "0.13", default-features = false, features = ["json", "cookies", "native-tls", "query", "multipart"] }
+
+# Mobile: rustls, because `native-tls` needs an OpenSSL the NDK does not ship.
+# The `rustls` feature also pulls `rustls-platform-verifier`, so the phone's own
+# trust store is what validates leads.upnvj.ac.id.
+[target.'cfg(any(target_os = "android", target_os = "ios"))'.dependencies]
+reqwest = { version = "0.13", default-features = false, features = ["json", "cookies", "rustls", "query", "multipart"] }
+# `content://` handling for the phone build: `jni` builds the Intent that
+# shares a file and drives `ContentResolver.openInputStream` for picked files,
+# `ndk-context` hands over the JavaVM/Context that tao initialised in
+# `WryActivity.onCreate`. Versions match what tao/tauri already resolve in
+# Cargo.lock, so the lock does not move. Never add these to the shared block:
+# that would pull JNI into the desktop build.
+jni = "0.21.1"
+ndk-context = "0.1.1"
+# Mozilla's CA bundle, compiled in. reqwest's `rustls` feature otherwise routes
+# every handshake through `rustls-platform-verifier`, which on Android needs a
+# Kotlin component we do not ship and aborts the process on first use.
+webpki-root-certs = "1.0"
+
+# Read the optimization guideline for more details: https://tauri.app/concept/size/#cargo-configuration
+[profile.dev]
+debug = 0
+incremental = true
+
+# Thin LTO + 16 codegen units: parallel optimisation, ~5-10% larger exe than
+# fat LTO with codegen-units = 1, at a fraction of the build time.
+[profile.release]
+codegen-units = 16
+lto = "thin"
+opt-level = 3
+panic = "abort"
+strip = true
+
+# Iteration profile: optimised enough to be usable, fast enough to build.
+# Use via: npm run build:fast (target\fast\app.exe) or npm run build:quick
+# (also copies to dist\LeADS.exe).
+# NOTE: both pass `--features custom-protocol` explicitly, because cargo
+# profiles cannot enable features on their own.
+[profile.fast]
+inherits = "release"
+codegen-units = 256
+lto = "off"
+opt-level = 2
+incremental = true

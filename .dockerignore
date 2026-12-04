@@ -1,0 +1,14 @@
+node_modules
+build
+.svelte-kit
+package
+dist-linux
+src-tauri/target
+src-tauri/gen/schemas
+src-tauri/gen/android/app/build
+src-tauri/gen/android/.gradle
+src-tauri/gen/apple/build
+.env
+.env.*
+*.log
+session.json

@@ -1,0 +1,1362 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+	<meta charset="UTF-8">
+	<title>Portal Akademik Mahasiswa</title>
+	<meta content='width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no' name='viewport'>
+	<meta name="theme-color" content="#0b5138">
+	<meta name="csrf-token-name" content="siakad_production_csrf_token">
+	<meta name="csrf-token-value" content="0aade1f976e02cfe5279dfbc79e558db">
+	<link rel="icon" type="image/x-icon" href="https://akademik.upnvj.ac.id/favicon.ico">
+	<!-- Bootstrap 3.3.2 -->
+	<link href="https://akademik.upnvj.ac.id/assets/bootstrap/css/bootstrap.min.css" rel="stylesheet" type="text/css" />
+	<!-- Font Awesome Icons -->
+	<link href="https://akademik.upnvj.ac.id/assets/plugins/fontawesome/css/font-awesome.min.css" rel="stylesheet" type="text/css" />
+	<!-- Ionicons -->
+	<link href="https://akademik.upnvj.ac.id/assets/plugins/ionicons/css/ionicons.min.css" rel="stylesheet" type="text/css" />
+	<!-- bootstrap datepicker -->
+	<link href="https://akademik.upnvj.ac.id/assets/plugins/datepicker/datepicker3.css" rel="stylesheet" type="text/css" />
+	<!-- bootstrap timepicer -->
+	<link href="https://akademik.upnvj.ac.id/assets/plugins/timepicker/bootstrap-timepicker.css" rel="stylesheet" type="text/css" />
+
+	<!-- DATA TABLES -->
+	<link href="https://akademik.upnvj.ac.id/assets/plugins/datatables/dataTables.bootstrap.css" rel="stylesheet" type="text/css" />
+	<!-- AUTOCOMPLETE -->
+	<link href="https://akademik.upnvj.ac.id/assets/plugins/autocomplete/autocomplete.css" rel="stylesheet" type="text/css" />
+
+
+
+	<!-- Theme style -->
+	<link href="https://akademik.upnvj.ac.id/assets/dist/css/AdminLTE.min.css" rel="stylesheet" type="text/css" />
+
+	<link href="https://akademik.upnvj.ac.id/assets/dist/css/ekko-lightbox.min.css" rel="stylesheet" type="text/css" />
+
+	<link href="https://akademik.upnvj.ac.id/assets/dist/css/Pace.css" rel="stylesheet" type="text/css" />
+
+	<link href="https://akademik.upnvj.ac.id/assets/plugins/bootstrap-wysihtml5/bootstrap3-wysihtml5.css" rel="stylesheet" type="text/css" />
+
+
+
+	<link href="https://akademik.upnvj.ac.id/assets/dist/css/skins/_all-skins.min.css" rel="stylesheet" type="text/css" />
+	<link href="https://akademik.upnvj.ac.id/assets/plugins/colorbox/colorbox.css" rel="stylesheet" type="text/css" />
+	<link href="https://akademik.upnvj.ac.id/assets/dist/css/portal.css?v=0" rel="stylesheet" type="text/css" />
+
+
+
+	<!-- HTML5 Shim and Respond.js IE8 support of HTML5 elements and media queries -->
+	<!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
+	<!--[if lt IE 9]>
+        <script src="https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js"></script>
+        <script src="https://oss.maxcdn.com/libs/respond.js/1.3.0/respond.min.js"></script>
+    <![endif]-->
+
+	<!-- jQuery 2.1.3 -->
+	<script src="https://akademik.upnvj.ac.id/assets/plugins/jQuery/jQuery-2.1.3.min.js"></script>
+	<!-- jQuery UI 1.10.3-->
+	<script src="https://akademik.upnvj.ac.id/assets/plugins/jQueryUI/jquery-ui-1.10.3.min.js"></script>
+
+	<!-- Bootstrap 3.3.2 JS -->
+	<script src="https://akademik.upnvj.ac.id/assets/bootstrap/js/bootstrap.min.js" type="text/javascript"></script>
+	<!-- SlimScroll 1.3.0 -->
+	<script src="https://akademik.upnvj.ac.id/assets/plugins/slimScroll/jquery.slimscroll.min.js" type="text/javascript"></script>
+	<!-- FastClick -->
+	<script src='https://akademik.upnvj.ac.id/assets/plugins/fastclick/fastclick.min.js'></script>
+
+	<!-- AdminLTE App -->
+	<script src="https://akademik.upnvj.ac.id/assets/dist/js/app.min.js" type="text/javascript"></script>
+	<!-- DATA TABES SCRIPT -->
+	<script src="https://akademik.upnvj.ac.id/assets/plugins/datatables/jquery.dataTables.js" type="text/javascript"></script>
+
+	<script src="https://akademik.upnvj.ac.id/assets/plugins/datatables/dataTables.bootstrap.js" type="text/javascript"></script>
+
+	<script src="https://akademik.upnvj.ac.id/assets/dist/js/ekko-lightbox.min.js" type="text/javascript"></script>
+
+	<script src="https://akademik.upnvj.ac.id/assets/plugins/pace/pace.js" type="text/javascript"></script>
+
+	<script src="https://akademik.upnvj.ac.id/assets/plugins/autocomplete/jquery.ui.autocomplete.html.js" type="text/javascript"></script>
+
+	<script src="https://akademik.upnvj.ac.id/assets/plugins/bootstrap-wysihtml5/bootstrap3-wysihtml5.all.min.js" type="text/javascript"></script>
+	<script src="https://akademik.upnvj.ac.id/assets/plugins/colorbox/jquery.colorbox-min.js" type="text/javascript"></script>
+	<script src="https://akademik.upnvj.ac.id/assets/dist/js/custom.js?v=0" type="text/javascript"></script>
+	<script src="https://akademik.upnvj.ac.id/assets/plugins/noty/jquery.noty.js" type="text/javascript"></script>
+	<script src="https://akademik.upnvj.ac.id/assets/plugins/noty/layouts/bottomRight.js" type="text/javascript"></script>
+	<script src="https://akademik.upnvj.ac.id/assets/plugins/noty/themes/default.js" type="text/javascript"></script>
+
+
+
+	<script>
+		$(document).on('click', '[data-toggle="lightbox"]', function(event) {
+			event.preventDefault();
+			$(this).ekkoLightbox();
+		});
+	</script>
+	<style>
+		.rating {
+			display: inline-block;
+			position: relative;
+			height: 30px;
+			line-height: 30px;
+			font-size: 30px;
+		}
+
+		.rating label {
+			position: absolute;
+			top: 0;
+			left: 0;
+			height: 100%;
+			cursor: pointer;
+		}
+
+		.rating label:last-child {
+			position: static;
+		}
+
+		.rating label:nth-child(1) {
+			z-index: 5;
+		}
+
+		.rating label:nth-child(2) {
+			z-index: 4;
+		}
+
+		.rating label:nth-child(3) {
+			z-index: 3;
+		}
+
+		.rating label:nth-child(4) {
+			z-index: 2;
+		}
+
+		.rating label:nth-child(5) {
+			z-index: 1;
+		}
+
+		.rating label input {
+			position: absolute;
+			top: 0;
+			left: 0;
+			opacity: 0;
+		}
+
+		.rating label .icon {
+			float: left;
+			color: transparent;
+		}
+
+		.rating label:last-child .icon {
+			color: #d2d2d2;
+		}
+
+		.rating:not(:hover) label input:checked~.icon,
+		.rating:hover label:hover input~.icon {
+			color: #ffe234;
+		}
+
+		.rating label input:focus:not(:checked)~.icon:last-child {
+			color: #d2d2d2;
+			text-shadow: 0 0 5px #ffe234;
+		}
+		.keterangan label .icon.israte{
+			color: #ffe234;
+		}
+		.number-rating{font-weight: bold;}
+		.stars-outer {
+		position: relative;
+		display: inline-block;
+		font-size: 20px;
+		}
+
+		.stars-inner {
+		position: absolute;
+		top: 0;
+		left: 0;
+		white-space: nowrap;
+		overflow: hidden;
+		width: 0;
+		}
+
+		.stars-outer::before {
+		content: "\f005 \f005 \f005 \f005 \f005";
+		font: normal normal normal 18px/1 FontAwesome;
+		font-weight: 900;
+		color: #d2d2d2;
+		}
+
+		.stars-inner::before {
+		content: "\f005 \f005 \f005 \f005 \f005";
+		font: normal normal normal 18px/1 FontAwesome;
+		font-weight: 900;
+		color: #FFD700;
+		}
+
+	</style>
+	<style>
+		form.cb .form-group {
+			border-bottom: 1px dotted #ddd;
+			padding-top: 5px;
+			padding-bottom: 10px;
+			margin-bottom: 0px;
+		}
+		.btn.form-buttons {
+			margin-right: 6px;
+			padding-right: 18px;
+			padding-left: 18px;
+		}
+		form.cb span.red{
+			color: red;
+		}
+	</style>
+
+	<!-- Matomo -->
+	<!--<script type="text/javascript">
+  var _paq = window._paq || [];
+  /* tracker methods like "setCustomDimension" should be called before "trackPageView" */
+  _paq.push(['trackPageView']);
+  _paq.push(['enableLinkTracking']);
+  (function() {
+    var u="//analytics.upnvj.ac.id/";
+    _paq.push(['setTrackerUrl', u+'matomo.php']);
+    _paq.push(['setSiteId', '1']);
+    var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
+    g.type='text/javascript'; g.async=true; g.defer=true; g.src=u+'matomo.js'; s.parentNode.insertBefore(g,s);
+  })();
+</script>-->
+	<!-- End Matomo Code -->
+
+
+
+</head>
+
+<body class="skin-blue fixed layout-top-nav portal-shell">
+	<div class="wrapper">
+
+		<header class="main-header">
+			<!-- Header Navbar: style can be found in header.less -->
+			<nav class="navbar navbar-static-top" role="navigation">
+
+				<div class="navbar-header">
+					<a href="https://akademik.upnvj.ac.id/" class="logo portal-logo">
+						<span class="portal-logo-mark">
+							<img src="https://akademik.upnvj.ac.id/images/logo.png" alt="Logo UPN Veteran Jakarta" width="30" height="34">
+						</span>
+						<span class="portal-logo-copy">
+							<strong>MAHASISWA</strong>
+							<small>Portal Akademik Mahasiswa</small>
+						</span>
+					</a>
+					<button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#navbar-collapse">
+						<i class="fa fa-bars"></i>
+					</button>
+				</div>
+
+
+				<!-- Collect the nav links, forms, and other content for toggling -->
+				<div class="collapse navbar-collapse" id="navbar-collapse">
+					<ul class="nav navbar-nav">
+
+
+
+
+						<li class='dropdown'>
+<a href="https://akademik.upnvj.ac.id/#" class="dropdown-toggle" data-toggle="dropdown"><i class="fa fa-graduation-cap"></i>Perkuliahan</a>
+<ul class='dropdown-menu' role='menu'>
+<li><a href="https://akademik.upnvj.ac.id/app/jadwal"><i class="fa fa-calendar"></i>Jadwal Perkuliahan</a></li>
+<li><a href="https://akademik.upnvj.ac.id/app/krs"><i class="fa fa-pencil-square-o"></i>Pengisian KRS</a></li>
+<li><a href="https://akademik.upnvj.ac.id/app/kelas_kuliah"><i class="fa fa-users"></i>Kelas Perkuliahan</a></li>
+<li><a href="https://akademik.upnvj.ac.id/app/rps_matakuliah"><i class="fa fa-book"></i>RPS Mata Kuliah</a></li>
+<li><a href="https://akademik.upnvj.ac.id/app/uts"><i class="fa fa-calendar-o"></i>Jadwal UTS</a></li>
+<li><a href="https://akademik.upnvj.ac.id/app/uas"><i class="fa fa-calendar-o"></i>Jadwal UAS</a></li>
+</ul>
+</li>
+<li class='dropdown'>
+<a href="https://akademik.upnvj.ac.id/#" class="dropdown-toggle" data-toggle="dropdown"><i class="fa fa-bar-chart"></i>Evaluasi</a>
+<ul class='dropdown-menu' role='menu'>
+<li><a href="https://akademik.upnvj.ac.id/app/edom"><i class="fa fa-star"></i>Penilaian EDOM</a></li>
+<li><a href="https://akademik.upnvj.ac.id/app/evaluasi_diri_matakuliah"><i class="fa fa-check-square-o"></i>Instrumen Evaluasi Diri</a></li>
+<li><a href="https://akademik.upnvj.ac.id/app/nilai"><i class="fa fa-list-ol"></i>Nilai Semester</a></li>
+<li><a href="https://akademik.upnvj.ac.id/app/transkrip"><i class="fa fa-file-text-o"></i>Transkrip Nilai</a></li>
+</ul>
+</li>
+<li class='dropdown'>
+<a href="https://akademik.upnvj.ac.id/#" class="dropdown-toggle" data-toggle="dropdown"><i class="fa fa-folder-open"></i>Administrasi</a>
+<ul class='dropdown-menu' role='menu'>
+<li><a href="https://akademik.upnvj.ac.id/app/keuangan"><i class="fa fa-money"></i>Keuangan</a></li>
+<li><a href="https://akademik.upnvj.ac.id/app/sket"><i class="fa fa-file-text"></i>Pengajuan Surat Keterangan</a></li>
+<li><a href="https://akademik.upnvj.ac.id/app/konsultasi"><i class="fa fa-comments"></i>Konsultasi dengan Dosen PA</a></li>
+<li><a href="https://akademik.upnvj.ac.id/app/konsultasidikjar"><i class="fa fa-comments-o"></i>Konsultasi dengan MIKMAS</a></li>
+</ul>
+</li>
+<li class='dropdown'>
+<a href="https://akademik.upnvj.ac.id/#" class="dropdown-toggle" data-toggle="dropdown"><i class="fa fa-info-circle"></i>Informasi</a>
+<ul class='dropdown-menu' role='menu'>
+<li><a href="https://akademik.upnvj.ac.id/app/biodata"><i class="fa fa-user"></i>Data Pokok Mahasiswa</a></li>
+<li><a href="https://akademik.upnvj.ac.id/app/readnews/aab3238922bcc25a6f606eb525ffdc56"><i class="fa fa-external-link"></i>Akses E-Resources UPNVJ</a></li>
+</ul>
+</li>
+
+					</ul>
+
+
+
+					<ul class="nav navbar-nav navbar-right">
+
+						<li class="dropdown user user-menu">
+							<a href="#" class="dropdown-toggle" data-toggle="dropdown">
+								<img src="https://akademik.upnvj.ac.id/assets/dist/img/avatar-default-laki-laki.png" class="user-image" alt="Foto profil OneUPNVJ">
+								<span class="hidden-xs">Syamil Hafizh</span>
+							</a>
+							<ul class="dropdown-menu">
+								<!-- User image -->
+								<li class="user-header">
+									<img src="https://akademik.upnvj.ac.id/assets/dist/img/avatar-default-laki-laki.png" class="img-circle" alt="Foto profil OneUPNVJ" />
+
+									<p>
+										Syamil Hafizh										<small>Login terakhir: 2026-11-12 07:22:34</small>
+									</p>
+								</li>
+								<!-- Menu Body -->
+
+								<!-- Menu Footer-->
+								<li class="user-footer">
+									<div class="pull-left">
+										<a href="https://akademik.upnvj.ac.id/app/biodata" class="btn btn-default btn-flat">Profil</a>
+									</div>
+									<div class="pull-right">
+										<a href="https://akademik.upnvj.ac.id/myauth/logout" class="btn btn-default btn-flat">Logout</a>
+									</div>
+								</li>
+							</ul>
+						</li>
+
+					</ul>
+				</div><!-- /.navbar-collapse -->
+
+
+			</nav>
+		</header>
+
+		<!--- sidebar
+
+      <!-- Content Wrapper. Contains page content -->
+		<div class="content-wrapper">
+
+
+			<!-- Content Header (Page header) -->
+			<section class="content-header">
+
+									<div class="portal-breadcrumb">
+						<ol class="breadcrumb"><li><a href="https://akademik.upnvj.ac.id/app/index">Beranda</a> </li><li class="active">Transkrip Nilai</li></ol>
+					</div>
+				
+				<div class="portal-context">
+					<div class="portal-student">
+						<img src="https://akademik.upnvj.ac.id/assets/dist/img/avatar-default-laki-laki.png" class="portal-student-avatar" width="40" height="40" alt="Foto profil OneUPNVJ">
+						<div>
+							<strong>Syamil Hafizh</strong>
+							<small>2410511042@mahasiswa.upnvj.ac.id</small>
+						</div>
+					</div>
+					<div class="portal-period">
+						<i class="fa fa-calendar-check-o" aria-hidden="true"></i>
+						<div>
+							<span class="portal-context-label">Periode Akademik</span>
+							<strong>2026/2027 GANJIL REGULER</strong>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<!-- Main content -->
+			<section class="content">
+				<!-- Info boxes -->
+
+
+    <!-- Main content -->
+
+
+      <div class="row">
+
+        <div class="col-md-3">
+
+
+          <div class="box box-solid">
+				<div class="box-header with-border">
+				  <h3 class="box-title">SYAMIL HAFIZH</h3>
+
+				  <div class="box-tools">
+					<button type="button" class="btn btn-box-tool" data-widget="collapse"><i class="fa fa-minus"></i>
+					</button>
+				  </div>
+				</div>
+
+				<div class="box-body">
+
+					<div class="form-group">
+						<p align="center">
+						  <img src='https://akademik.upnvj.ac.id/app/get_foto_mahasiswa' class="img-thumbnail" width='120' height='150'>
+					   </p>
+					</div>
+
+
+					<div class="table-responsive">
+					<table class="table table-hover table-striped">
+						<thead>
+                           <tr>
+							<th colspan="2" class="text-center">STATISTIK</th>
+						  </tr>
+						</thead>
+						<tbody>
+						    <tr><td>Kurikulum</td><td>511.2024</td></tr>
+							<tr><td>Sks Lulus</td><td>87 Sks</td></tr>
+							<tr><td>Beban Sks</td><td>144 Sks</td></tr>
+						    <tr><td>IPK</td><td>3.82</td></tr>
+
+							<tr><td>Nilai A</td><td>34</td></tr>
+							<tr><td>Nilai B</td><td>8</td></tr>
+							<tr><td>Nilai C</td><td>0</td></tr>
+							<tr><td>Nilai D</td><td>0</td></tr>
+							<tr><td>Nilai E</td><td>0</td></tr>
+						</tbody>
+					</table>
+					</div>
+
+				</div>
+
+				<!-- /.box-body -->
+				<div class="box-footer">
+
+
+
+
+				</div>
+				<!-- /.box-footer -->
+          </div>
+          <!-- /. box -->
+
+
+
+          <!-- /. box -->
+
+        </div>
+        <!-- /.col -->
+
+	<div class="col-md-9">
+		<div class="nav-tabs-custom">
+            <ul class="nav nav-tabs">
+              <li class="active"><a href="#tab_1" data-toggle="tab" aria-expanded="false">Transkrip Nilai</a></li>
+
+
+            </ul>
+            <div class="tab-content">
+              <div class="tab-pane active" id="tab_1">
+
+
+
+				<div class="box-body">
+
+
+<div class="table-responsive"><table class="table table-hover table-striped"><caption>SEMESTER 1</caption><thead>
+                           <tr>
+							<th class="text-center">No</th>
+							<th>Matakuliah</th>
+							<th class="text-center">Sks</th>
+							<th class="text-center">Nilai</th>
+						  </tr>
+						</thead>
+						<tbody>
+												<tr>
+							<td class="text-center">1</td>
+							<td>Dasar Pemrograman</td>
+							<td align="center">2</td>
+							<td align="center">
+								A							</td>
+						</tr>
+						<tr>
+							<td class="text-center">2</td>
+							<td>Praktikum Dasar Pemrograman</td>
+							<td align="center">1</td>
+							<td align="center">
+								A							</td>
+						</tr>
+						<tr>
+							<td class="text-center">3</td>
+							<td>Statistika dan Probabilitas</td>
+							<td align="center">3</td>
+							<td align="center">
+								B+							</td>
+						</tr>
+						<tr>
+							<td class="text-center">4</td>
+							<td>Pengantar Teknologi Informasi</td>
+							<td align="center">2</td>
+							<td align="center">
+								B+							</td>
+						</tr>
+						<tr>
+							<td class="text-center">5</td>
+							<td>Konsep Basis Data </td>
+							<td align="center">2</td>
+							<td align="center">
+								A							</td>
+						</tr>
+						<tr>
+							<td class="text-center">6</td>
+							<td>Praktikum Konsep Basis Data </td>
+							<td align="center">1</td>
+							<td align="center">
+								A-							</td>
+						</tr>
+						<tr>
+							<td class="text-center">7</td>
+							<td>Kalkulus</td>
+							<td align="center">3</td>
+							<td align="center">
+								A							</td>
+						</tr>
+						<tr>
+							<td class="text-center">8</td>
+							<td>Pendidikan Agama</td>
+							<td align="center">2</td>
+							<td align="center">
+								A							</td>
+						</tr>
+						<tr>
+							<td class="text-center">9</td>
+							<td>Pancasila</td>
+							<td align="center">2</td>
+							<td align="center">
+								A							</td>
+						</tr>
+						<tr>
+							<td class="text-center">10</td>
+							<td>Bahasa Indonesia</td>
+							<td align="center">2</td>
+							<td align="center">
+								A							</td>
+						</tr>
+</tbody>
+						</table></div><br><div class="table-responsive"><table class="table table-hover table-striped"><caption>SEMESTER 2</caption><thead>
+                           <tr>
+							<th class="text-center">No</th>
+							<th>Matakuliah</th>
+							<th class="text-center">Sks</th>
+							<th class="text-center">Nilai</th>
+						  </tr>
+						</thead>
+						<tbody>
+												<tr>
+							<td class="text-center">1</td>
+							<td>Algoritma dan Pemrograman</td>
+							<td align="center">2</td>
+							<td align="center">
+								A-							</td>
+						</tr>
+						<tr>
+							<td class="text-center">2</td>
+							<td>Praktikum Algoritma dan Pemrograman</td>
+							<td align="center">1</td>
+							<td align="center">
+								A							</td>
+						</tr>
+						<tr>
+							<td class="text-center">3</td>
+							<td>Struktur Data</td>
+							<td align="center">2</td>
+							<td align="center">
+								A							</td>
+						</tr>
+						<tr>
+							<td class="text-center">4</td>
+							<td>Praktikum Struktur Data</td>
+							<td align="center">1</td>
+							<td align="center">
+								A							</td>
+						</tr>
+						<tr>
+							<td class="text-center">5</td>
+							<td>Aljabar Linier</td>
+							<td align="center">3</td>
+							<td align="center">
+								B+							</td>
+						</tr>
+						<tr>
+							<td class="text-center">6</td>
+							<td>Logika Matematika</td>
+							<td align="center">3</td>
+							<td align="center">
+								A							</td>
+						</tr>
+						<tr>
+							<td class="text-center">7</td>
+							<td>Sistem Basis Data</td>
+							<td align="center">2</td>
+							<td align="center">
+								A							</td>
+						</tr>
+						<tr>
+							<td class="text-center">8</td>
+							<td>Praktikum Sistem Basis Data</td>
+							<td align="center">1</td>
+							<td align="center">
+								B							</td>
+						</tr>
+						<tr>
+							<td class="text-center">9</td>
+							<td>Etika Profesi Teknologi Informasi</td>
+							<td align="center">2</td>
+							<td align="center">
+								B+							</td>
+						</tr>
+						<tr>
+							<td class="text-center">10</td>
+							<td>Arsitektur dan Organisasi Komputer</td>
+							<td align="center">3</td>
+							<td align="center">
+								A							</td>
+						</tr>
+</tbody>
+						</table></div><br><div class="table-responsive"><table class="table table-hover table-striped"><caption>SEMESTER 3</caption><thead>
+                           <tr>
+							<th class="text-center">No</th>
+							<th>Matakuliah</th>
+							<th class="text-center">Sks</th>
+							<th class="text-center">Nilai</th>
+						  </tr>
+						</thead>
+						<tbody>
+												<tr>
+							<td class="text-center">1</td>
+							<td>Metode Penelitian</td>
+							<td align="center">3</td>
+							<td align="center">
+								A-							</td>
+						</tr>
+						<tr>
+							<td class="text-center">2</td>
+							<td>Jaringan Komputer</td>
+							<td align="center">2</td>
+							<td align="center">
+								A							</td>
+						</tr>
+						<tr>
+							<td class="text-center">3</td>
+							<td>Praktikum Jaringan Komputer</td>
+							<td align="center">1</td>
+							<td align="center">
+								A							</td>
+						</tr>
+						<tr>
+							<td class="text-center">4</td>
+							<td>Manajemen Proyek Perangkat Lunak</td>
+							<td align="center">3</td>
+							<td align="center">
+								A							</td>
+						</tr>
+						<tr>
+							<td class="text-center">5</td>
+							<td>Sistem Operasi</td>
+							<td align="center">2</td>
+							<td align="center">
+								A							</td>
+						</tr>
+						<tr>
+							<td class="text-center">6</td>
+							<td>Praktikum Sistem Operasi</td>
+							<td align="center">1</td>
+							<td align="center">
+								A-							</td>
+						</tr>
+						<tr>
+							<td class="text-center">7</td>
+							<td>Kompleksitas Algoritma</td>
+							<td align="center">3</td>
+							<td align="center">
+								B							</td>
+						</tr>
+						<tr>
+							<td class="text-center">8</td>
+							<td>Pemrograman Berorientasi Objek</td>
+							<td align="center">2</td>
+							<td align="center">
+								B+							</td>
+						</tr>
+						<tr>
+							<td class="text-center">9</td>
+							<td>Praktikum Pemrograman Berorientasi Objek</td>
+							<td align="center">1</td>
+							<td align="center">
+								A-							</td>
+						</tr>
+						<tr>
+							<td class="text-center">10</td>
+							<td>Interaksi Manusia dan Komputer</td>
+							<td align="center">3</td>
+							<td align="center">
+								A							</td>
+						</tr>
+						<tr>
+							<td class="text-center">11</td>
+							<td>Keamanan Siber (CE.1)</td>
+							<td align="center">3</td>
+							<td align="center">
+															</td>
+						</tr>
+						<tr>
+							<td class="text-center">12</td>
+							<td>Realitas Virtual dan Realitas Augmentasi (SE.1)</td>
+							<td align="center">3</td>
+							<td align="center">
+															</td>
+						</tr>
+						<tr>
+							<td class="text-center">13</td>
+							<td>Komputasi Awan (NE.1)</td>
+							<td align="center">3</td>
+							<td align="center">
+								A							</td>
+						</tr>
+</tbody>
+						</table></div><br><div class="table-responsive"><table class="table table-hover table-striped"><caption>SEMESTER 4</caption><thead>
+                           <tr>
+							<th class="text-center">No</th>
+							<th>Matakuliah</th>
+							<th class="text-center">Sks</th>
+							<th class="text-center">Nilai</th>
+						  </tr>
+						</thead>
+						<tbody>
+												<tr>
+							<td class="text-center">1</td>
+							<td>Keamanan Data dan Jaringan</td>
+							<td align="center">2</td>
+							<td align="center">
+								A-							</td>
+						</tr>
+						<tr>
+							<td class="text-center">2</td>
+							<td>Praktikum Keamanan Data dan Jaringan</td>
+							<td align="center">1</td>
+							<td align="center">
+								B-							</td>
+						</tr>
+						<tr>
+							<td class="text-center">3</td>
+							<td>Rekayasa Perangkat Lunak</td>
+							<td align="center">3</td>
+							<td align="center">
+								A							</td>
+						</tr>
+						<tr>
+							<td class="text-center">4</td>
+							<td>Internet Of Thing</td>
+							<td align="center">2</td>
+							<td align="center">
+								A							</td>
+						</tr>
+						<tr>
+							<td class="text-center">5</td>
+							<td>Praktikum Internet Of Thing</td>
+							<td align="center">1</td>
+							<td align="center">
+								A							</td>
+						</tr>
+						<tr>
+							<td class="text-center">6</td>
+							<td>Kecerdasan Buatan</td>
+							<td align="center">3</td>
+							<td align="center">
+								A-							</td>
+						</tr>
+						<tr>
+							<td class="text-center">7</td>
+							<td>Pemrograman Berbasis Platform</td>
+							<td align="center">2</td>
+							<td align="center">
+								A-							</td>
+						</tr>
+						<tr>
+							<td class="text-center">8</td>
+							<td>Praktikum Pemrograman Berbasis Platform</td>
+							<td align="center">1</td>
+							<td align="center">
+								A-							</td>
+						</tr>
+						<tr>
+							<td class="text-center">9</td>
+							<td>Matematika Diskrit</td>
+							<td align="center">3</td>
+							<td align="center">
+								A							</td>
+						</tr>
+						<tr>
+							<td class="text-center">10</td>
+							<td>Technopreneurship</td>
+							<td align="center">2</td>
+							<td align="center">
+								A-							</td>
+						</tr>
+						<tr>
+							<td class="text-center">11</td>
+							<td>Kriptografi (CE.2)</td>
+							<td align="center">3</td>
+							<td align="center">
+															</td>
+						</tr>
+						<tr>
+							<td class="text-center">12</td>
+							<td>Pembangunan Perangkat Lunak Berorientasi Service (SE.2)</td>
+							<td align="center">3</td>
+							<td align="center">
+															</td>
+						</tr>
+						<tr>
+							<td class="text-center">13</td>
+							<td>Komputasi Jaringan (NE.2)</td>
+							<td align="center">3</td>
+							<td align="center">
+								A							</td>
+						</tr>
+</tbody>
+						</table></div><br><div class="table-responsive"><table class="table table-hover table-striped"><caption>SEMESTER 5</caption><thead>
+                           <tr>
+							<th class="text-center">No</th>
+							<th>Matakuliah</th>
+							<th class="text-center">Sks</th>
+							<th class="text-center">Nilai</th>
+						  </tr>
+						</thead>
+						<tbody>
+												<tr>
+							<td class="text-center">1</td>
+							<td>Hukum Teknologi Informasi</td>
+							<td align="center">2</td>
+							<td align="center">
+															</td>
+						</tr>
+						<tr>
+							<td class="text-center">2</td>
+							<td>Analisis dan Desain Perangkat Lunak</td>
+							<td align="center">3</td>
+							<td align="center">
+															</td>
+						</tr>
+						<tr>
+							<td class="text-center">3</td>
+							<td>Komputasi Paralel dan Terdistribusi</td>
+							<td align="center">3</td>
+							<td align="center">
+															</td>
+						</tr>
+						<tr>
+							<td class="text-center">4</td>
+							<td>Teori Bahasa dan Automata</td>
+							<td align="center">3</td>
+							<td align="center">
+															</td>
+						</tr>
+						<tr>
+							<td class="text-center">5</td>
+							<td>Bahasa Inggris</td>
+							<td align="center">3</td>
+							<td align="center">
+															</td>
+						</tr>
+						<tr>
+							<td class="text-center">6</td>
+							<td>Forensik Digital (CE.3)</td>
+							<td align="center">3</td>
+							<td align="center">
+															</td>
+						</tr>
+						<tr>
+							<td class="text-center">7</td>
+							<td>Pengembangan Aplikasi Permainan (SE.3)</td>
+							<td align="center">3</td>
+							<td align="center">
+															</td>
+						</tr>
+						<tr>
+							<td class="text-center">8</td>
+							<td>Wireless Network (NE.3)</td>
+							<td align="center">3</td>
+							<td align="center">
+															</td>
+						</tr>
+						<tr>
+							<td class="text-center">9</td>
+							<td>MBKM Magang/Studi Independen</td>
+							<td align="center">17</td>
+							<td align="center">
+															</td>
+						</tr>
+						<tr>
+							<td class="text-center">10</td>
+							<td>MBKM Magang/Praktik Kerja</td>
+							<td align="center">17</td>
+							<td align="center">
+															</td>
+						</tr>
+						<tr>
+							<td class="text-center">11</td>
+							<td>MBKM Studi/Proyek Independent </td>
+							<td align="center">17</td>
+							<td align="center">
+															</td>
+						</tr>
+						<tr>
+							<td class="text-center">12</td>
+							<td>MBKM Aktualisasi Bela Negera</td>
+							<td align="center">17</td>
+							<td align="center">
+															</td>
+						</tr>
+						<tr>
+							<td class="text-center">13</td>
+							<td>MBKM Asisten Mengajar</td>
+							<td align="center">17</td>
+							<td align="center">
+															</td>
+						</tr>
+						<tr>
+							<td class="text-center">14</td>
+							<td>MBKM Membangun Desa/KKN Tematik</td>
+							<td align="center">17</td>
+							<td align="center">
+															</td>
+						</tr>
+						<tr>
+							<td class="text-center">15</td>
+							<td>MBKM Penelitian/Riset</td>
+							<td align="center">17</td>
+							<td align="center">
+															</td>
+						</tr>
+						<tr>
+							<td class="text-center">16</td>
+							<td>MBKM Pertukaran Mahasiswa Merdeka </td>
+							<td align="center">17</td>
+							<td align="center">
+															</td>
+						</tr>
+						<tr>
+							<td class="text-center">17</td>
+							<td>MBKM Pertukaran Pelajaran lainnya </td>
+							<td align="center">17</td>
+							<td align="center">
+															</td>
+						</tr>
+						<tr>
+							<td class="text-center">18</td>
+							<td>MBKM Pertukaran Pelajar IISMA</td>
+							<td align="center">17</td>
+							<td align="center">
+															</td>
+						</tr>
+						<tr>
+							<td class="text-center">19</td>
+							<td>MBKM Proyek Kemanusiaan</td>
+							<td align="center">17</td>
+							<td align="center">
+															</td>
+						</tr>
+						<tr>
+							<td class="text-center">20</td>
+							<td>MBKM Wirausaha</td>
+							<td align="center">17</td>
+							<td align="center">
+															</td>
+						</tr>
+						<tr>
+							<td class="text-center">21</td>
+							<td>Manajemen Resiko</td>
+							<td align="center">3</td>
+							<td align="center">
+															</td>
+						</tr>
+						<tr>
+							<td class="text-center">22</td>
+							<td>Cyber Politik dan Media Baru</td>
+							<td align="center">3</td>
+							<td align="center">
+															</td>
+						</tr>
+						<tr>
+							<td class="text-center">23</td>
+							<td>Pembelajaran Mesin</td>
+							<td align="center">3</td>
+							<td align="center">
+															</td>
+						</tr>
+						<tr>
+							<td class="text-center">24</td>
+							<td>Tata Kelolah TI</td>
+							<td align="center">3</td>
+							<td align="center">
+															</td>
+						</tr>
+						<tr>
+							<td class="text-center">25</td>
+							<td>Sistem Kendali</td>
+							<td align="center">3</td>
+							<td align="center">
+															</td>
+						</tr>
+</tbody>
+						</table></div><br><div class="table-responsive"><table class="table table-hover table-striped"><caption>SEMESTER 6</caption><thead>
+                           <tr>
+							<th class="text-center">No</th>
+							<th>Matakuliah</th>
+							<th class="text-center">Sks</th>
+							<th class="text-center">Nilai</th>
+						  </tr>
+						</thead>
+						<tbody>
+												<tr>
+							<td class="text-center">1</td>
+							<td>Proyek Capstone</td>
+							<td align="center">2</td>
+							<td align="center">
+															</td>
+						</tr>
+						<tr>
+							<td class="text-center">2</td>
+							<td>Kerja Praktik</td>
+							<td align="center">2</td>
+							<td align="center">
+															</td>
+						</tr>
+						<tr>
+							<td class="text-center">3</td>
+							<td>Disseminasi Luaran</td>
+							<td align="center">1</td>
+							<td align="center">
+															</td>
+						</tr>
+						<tr>
+							<td class="text-center">4</td>
+							<td>Software Quality Assurance</td>
+							<td align="center">3</td>
+							<td align="center">
+															</td>
+						</tr>
+						<tr>
+							<td class="text-center">5</td>
+							<td>Informatika Sosial</td>
+							<td align="center">2</td>
+							<td align="center">
+															</td>
+						</tr>
+						<tr>
+							<td class="text-center">6</td>
+							<td>Big Data</td>
+							<td align="center">2</td>
+							<td align="center">
+															</td>
+						</tr>
+						<tr>
+							<td class="text-center">7</td>
+							<td>Praktikum Big Data</td>
+							<td align="center">1</td>
+							<td align="center">
+															</td>
+						</tr>
+						<tr>
+							<td class="text-center">8</td>
+							<td>Perangkat Sensor Jaringan tanpa kabel</td>
+							<td align="center">3</td>
+							<td align="center">
+															</td>
+						</tr>
+						<tr>
+							<td class="text-center">9</td>
+							<td>Sistem Pakar</td>
+							<td align="center">3</td>
+							<td align="center">
+															</td>
+						</tr>
+						<tr>
+							<td class="text-center">10</td>
+							<td>Visualisasi Data</td>
+							<td align="center">3</td>
+							<td align="center">
+															</td>
+						</tr>
+						<tr>
+							<td class="text-center">11</td>
+							<td>Technology Blockchain</td>
+							<td align="center">3</td>
+							<td align="center">
+															</td>
+						</tr>
+						<tr>
+							<td class="text-center">12</td>
+							<td>Ethical Hacking</td>
+							<td align="center">2</td>
+							<td align="center">
+															</td>
+						</tr>
+						<tr>
+							<td class="text-center">13</td>
+							<td>Sistem Digital</td>
+							<td align="center">2</td>
+							<td align="center">
+															</td>
+						</tr>
+						<tr>
+							<td class="text-center">14</td>
+							<td>Temu Kembali Informasi</td>
+							<td align="center">3</td>
+							<td align="center">
+															</td>
+						</tr>
+						<tr>
+							<td class="text-center">15</td>
+							<td>Mobile Programming</td>
+							<td align="center">2</td>
+							<td align="center">
+															</td>
+						</tr>
+						<tr>
+							<td class="text-center">16</td>
+							<td>Praktikum Mobile Programming</td>
+							<td align="center">1</td>
+							<td align="center">
+															</td>
+						</tr>
+						<tr>
+							<td class="text-center">17</td>
+							<td>Embedded System</td>
+							<td align="center">2</td>
+							<td align="center">
+															</td>
+						</tr>
+						<tr>
+							<td class="text-center">18</td>
+							<td>Data mining dan Data warehouse + Tutorial</td>
+							<td align="center">2</td>
+							<td align="center">
+															</td>
+						</tr>
+						<tr>
+							<td class="text-center">19</td>
+							<td>Praktikum Data Mining dan Data Warehouse</td>
+							<td align="center">1</td>
+							<td align="center">
+															</td>
+						</tr>
+						<tr>
+							<td class="text-center">20</td>
+							<td>Pengolahan Citra Digital</td>
+							<td align="center">2</td>
+							<td align="center">
+															</td>
+						</tr>
+						<tr>
+							<td class="text-center">21</td>
+							<td>Praktikum Pengolahan Citra Digital</td>
+							<td align="center">1</td>
+							<td align="center">
+															</td>
+						</tr>
+						<tr>
+							<td class="text-center">22</td>
+							<td>Deep Learning</td>
+							<td align="center">3</td>
+							<td align="center">
+															</td>
+						</tr>
+						<tr>
+							<td class="text-center">23</td>
+							<td>Communication Skill</td>
+							<td align="center">1</td>
+							<td align="center">
+															</td>
+						</tr>
+						<tr>
+							<td class="text-center">24</td>
+							<td>Problem Solving</td>
+							<td align="center">2</td>
+							<td align="center">
+															</td>
+						</tr>
+						<tr>
+							<td class="text-center">25</td>
+							<td>Manajemen Organisasi</td>
+							<td align="center">3</td>
+							<td align="center">
+															</td>
+						</tr>
+						<tr>
+							<td class="text-center">26</td>
+							<td>Inovasi dan Desain Thinking</td>
+							<td align="center">3</td>
+							<td align="center">
+															</td>
+						</tr>
+						<tr>
+							<td class="text-center">27</td>
+							<td>Strategi Algoritma</td>
+							<td align="center">3</td>
+							<td align="center">
+															</td>
+						</tr>
+						<tr>
+							<td class="text-center">28</td>
+							<td>Financial Technology</td>
+							<td align="center">3</td>
+							<td align="center">
+															</td>
+						</tr>
+						<tr>
+							<td class="text-center">29</td>
+							<td>Analisis Jejaring Sosial</td>
+							<td align="center">3</td>
+							<td align="center">
+															</td>
+						</tr>
+						<tr>
+							<td class="text-center">30</td>
+							<td>Sistem Media Interaktif</td>
+							<td align="center">3</td>
+							<td align="center">
+															</td>
+						</tr>
+						<tr>
+							<td class="text-center">31</td>
+							<td>AI Computing Platform</td>
+							<td align="center">3</td>
+							<td align="center">
+															</td>
+						</tr>
+						<tr>
+							<td class="text-center">32</td>
+							<td>Web Semantic</td>
+							<td align="center">3</td>
+							<td align="center">
+															</td>
+						</tr>
+						<tr>
+							<td class="text-center">33</td>
+							<td>Robotika</td>
+							<td align="center">3</td>
+							<td align="center">
+															</td>
+						</tr>
+						<tr>
+							<td class="text-center">34</td>
+							<td>Computer Vision</td>
+							<td align="center">3</td>
+							<td align="center">
+															</td>
+						</tr>
+</tbody>
+						</table></div><br><div class="table-responsive"><table class="table table-hover table-striped"><caption>SEMESTER 7</caption><thead>
+                           <tr>
+							<th class="text-center">No</th>
+							<th>Matakuliah</th>
+							<th class="text-center">Sks</th>
+							<th class="text-center">Nilai</th>
+						  </tr>
+						</thead>
+						<tbody>
+												<tr>
+							<td class="text-center">1</td>
+							<td>Proposal</td>
+							<td align="center">2</td>
+							<td align="center">
+															</td>
+						</tr>
+						<tr>
+							<td class="text-center">2</td>
+							<td>Pendidikan Bela Negara</td>
+							<td align="center">2</td>
+							<td align="center">
+															</td>
+						</tr>
+						<tr>
+							<td class="text-center">3</td>
+							<td>Kepemimpinan</td>
+							<td align="center">2</td>
+							<td align="center">
+															</td>
+						</tr>
+						<tr>
+							<td class="text-center">4</td>
+							<td>Filsafat Ilmu dan Logika</td>
+							<td align="center">2</td>
+							<td align="center">
+															</td>
+						</tr>
+						<tr>
+							<td class="text-center">5</td>
+							<td>Kewarganegaraan</td>
+							<td align="center">2</td>
+							<td align="center">
+															</td>
+						</tr>
+</tbody>
+						</table></div><br><div class="table-responsive"><table class="table table-hover table-striped"><caption>SEMESTER 8</caption><thead>
+                           <tr>
+							<th class="text-center">No</th>
+							<th>Matakuliah</th>
+							<th class="text-center">Sks</th>
+							<th class="text-center">Nilai</th>
+						  </tr>
+						</thead>
+						<tbody>
+												<tr>
+							<td class="text-center">1</td>
+							<td>Tugas Akhir</td>
+							<td align="center">4</td>
+							<td align="center">
+															</td>
+						</tr>
+</tbody>
+						</table></div><br>
+
+
+
+				</div>
+				<!-- /.box-body -->
+
+
+
+              </div>
+              <!-- /.tab-pane -->
+
+            </div>
+            <!-- /.tab-content -->
+          </div>
+          <!-- nav-tabs-custom -->
+	</div>
+
+
+        <div class="col-md-9">
+
+        </div>
+        <!-- /.col -->
+
+      </div>
+      <!-- /.row -->
+
+
+
+
+
+
+
+</section><!-- /.content -->
+</div><!-- /.content-wrapper -->
+
+<footer class="main-footer">
+  <div class="pull-right hidden-xs">
+    Halaman ini dimuat dalam 0.3695 detik, Penggunaan memory 3.13MB , resolusi minimal 1280x720
+  </div>
+  <strong>Copyright &copy; 2026 UPN Veteran Jakarta.</strong> All rights reserved.
+  <span class="label label-info">5 Online.</span>
+</footer>
+</div><!-- ./wrapper -->
+</body>
+
+</html>

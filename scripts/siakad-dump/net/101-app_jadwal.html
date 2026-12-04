@@ -1,0 +1,2885 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+	<meta charset="UTF-8">
+	<title>Portal Akademik Mahasiswa</title>
+	<meta content='width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no' name='viewport'>
+	<meta name="theme-color" content="#0b5138">
+	<meta name="csrf-token-name" content="siakad_production_csrf_token">
+	<meta name="csrf-token-value" content="0aade1f976e02cfe5279dfbc79e558db">
+	<link rel="icon" type="image/x-icon" href="https://akademik.upnvj.ac.id/favicon.ico">
+	<!-- Bootstrap 3.3.2 -->
+	<link href="https://akademik.upnvj.ac.id/assets/bootstrap/css/bootstrap.min.css" rel="stylesheet" type="text/css" />
+	<!-- Font Awesome Icons -->
+	<link href="https://akademik.upnvj.ac.id/assets/plugins/fontawesome/css/font-awesome.min.css" rel="stylesheet" type="text/css" />
+	<!-- Ionicons -->
+	<link href="https://akademik.upnvj.ac.id/assets/plugins/ionicons/css/ionicons.min.css" rel="stylesheet" type="text/css" />
+	<!-- bootstrap datepicker -->
+	<link href="https://akademik.upnvj.ac.id/assets/plugins/datepicker/datepicker3.css" rel="stylesheet" type="text/css" />
+	<!-- bootstrap timepicer -->
+	<link href="https://akademik.upnvj.ac.id/assets/plugins/timepicker/bootstrap-timepicker.css" rel="stylesheet" type="text/css" />
+
+	<!-- DATA TABLES -->
+	<link href="https://akademik.upnvj.ac.id/assets/plugins/datatables/dataTables.bootstrap.css" rel="stylesheet" type="text/css" />
+	<!-- AUTOCOMPLETE -->
+	<link href="https://akademik.upnvj.ac.id/assets/plugins/autocomplete/autocomplete.css" rel="stylesheet" type="text/css" />
+
+
+
+	<!-- Theme style -->
+	<link href="https://akademik.upnvj.ac.id/assets/dist/css/AdminLTE.min.css" rel="stylesheet" type="text/css" />
+
+	<link href="https://akademik.upnvj.ac.id/assets/dist/css/ekko-lightbox.min.css" rel="stylesheet" type="text/css" />
+
+	<link href="https://akademik.upnvj.ac.id/assets/dist/css/Pace.css" rel="stylesheet" type="text/css" />
+
+	<link href="https://akademik.upnvj.ac.id/assets/plugins/bootstrap-wysihtml5/bootstrap3-wysihtml5.css" rel="stylesheet" type="text/css" />
+
+
+
+	<link href="https://akademik.upnvj.ac.id/assets/dist/css/skins/_all-skins.min.css" rel="stylesheet" type="text/css" />
+	<link href="https://akademik.upnvj.ac.id/assets/plugins/colorbox/colorbox.css" rel="stylesheet" type="text/css" />
+	<link href="https://akademik.upnvj.ac.id/assets/dist/css/portal.css?v=0" rel="stylesheet" type="text/css" />
+
+
+
+	<!-- HTML5 Shim and Respond.js IE8 support of HTML5 elements and media queries -->
+	<!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
+	<!--[if lt IE 9]>
+        <script src="https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js"></script>
+        <script src="https://oss.maxcdn.com/libs/respond.js/1.3.0/respond.min.js"></script>
+    <![endif]-->
+
+	<!-- jQuery 2.1.3 -->
+	<script src="https://akademik.upnvj.ac.id/assets/plugins/jQuery/jQuery-2.1.3.min.js"></script>
+	<!-- jQuery UI 1.10.3-->
+	<script src="https://akademik.upnvj.ac.id/assets/plugins/jQueryUI/jquery-ui-1.10.3.min.js"></script>
+
+	<!-- Bootstrap 3.3.2 JS -->
+	<script src="https://akademik.upnvj.ac.id/assets/bootstrap/js/bootstrap.min.js" type="text/javascript"></script>
+	<!-- SlimScroll 1.3.0 -->
+	<script src="https://akademik.upnvj.ac.id/assets/plugins/slimScroll/jquery.slimscroll.min.js" type="text/javascript"></script>
+	<!-- FastClick -->
+	<script src='https://akademik.upnvj.ac.id/assets/plugins/fastclick/fastclick.min.js'></script>
+
+	<!-- AdminLTE App -->
+	<script src="https://akademik.upnvj.ac.id/assets/dist/js/app.min.js" type="text/javascript"></script>
+	<!-- DATA TABES SCRIPT -->
+	<script src="https://akademik.upnvj.ac.id/assets/plugins/datatables/jquery.dataTables.js" type="text/javascript"></script>
+
+	<script src="https://akademik.upnvj.ac.id/assets/plugins/datatables/dataTables.bootstrap.js" type="text/javascript"></script>
+
+	<script src="https://akademik.upnvj.ac.id/assets/dist/js/ekko-lightbox.min.js" type="text/javascript"></script>
+
+	<script src="https://akademik.upnvj.ac.id/assets/plugins/pace/pace.js" type="text/javascript"></script>
+
+	<script src="https://akademik.upnvj.ac.id/assets/plugins/autocomplete/jquery.ui.autocomplete.html.js" type="text/javascript"></script>
+
+	<script src="https://akademik.upnvj.ac.id/assets/plugins/bootstrap-wysihtml5/bootstrap3-wysihtml5.all.min.js" type="text/javascript"></script>
+	<script src="https://akademik.upnvj.ac.id/assets/plugins/colorbox/jquery.colorbox-min.js" type="text/javascript"></script>
+	<script src="https://akademik.upnvj.ac.id/assets/dist/js/custom.js?v=0" type="text/javascript"></script>
+	<script src="https://akademik.upnvj.ac.id/assets/plugins/noty/jquery.noty.js" type="text/javascript"></script>
+	<script src="https://akademik.upnvj.ac.id/assets/plugins/noty/layouts/bottomRight.js" type="text/javascript"></script>
+	<script src="https://akademik.upnvj.ac.id/assets/plugins/noty/themes/default.js" type="text/javascript"></script>
+
+
+
+	<script>
+		$(document).on('click', '[data-toggle="lightbox"]', function(event) {
+			event.preventDefault();
+			$(this).ekkoLightbox();
+		});
+	</script>
+	<style>
+		.rating {
+			display: inline-block;
+			position: relative;
+			height: 30px;
+			line-height: 30px;
+			font-size: 30px;
+		}
+
+		.rating label {
+			position: absolute;
+			top: 0;
+			left: 0;
+			height: 100%;
+			cursor: pointer;
+		}
+
+		.rating label:last-child {
+			position: static;
+		}
+
+		.rating label:nth-child(1) {
+			z-index: 5;
+		}
+
+		.rating label:nth-child(2) {
+			z-index: 4;
+		}
+
+		.rating label:nth-child(3) {
+			z-index: 3;
+		}
+
+		.rating label:nth-child(4) {
+			z-index: 2;
+		}
+
+		.rating label:nth-child(5) {
+			z-index: 1;
+		}
+
+		.rating label input {
+			position: absolute;
+			top: 0;
+			left: 0;
+			opacity: 0;
+		}
+
+		.rating label .icon {
+			float: left;
+			color: transparent;
+		}
+
+		.rating label:last-child .icon {
+			color: #d2d2d2;
+		}
+
+		.rating:not(:hover) label input:checked~.icon,
+		.rating:hover label:hover input~.icon {
+			color: #ffe234;
+		}
+
+		.rating label input:focus:not(:checked)~.icon:last-child {
+			color: #d2d2d2;
+			text-shadow: 0 0 5px #ffe234;
+		}
+		.keterangan label .icon.israte{
+			color: #ffe234;
+		}
+		.number-rating{font-weight: bold;}
+		.stars-outer {
+		position: relative;
+		display: inline-block;
+		font-size: 20px;
+		}
+
+		.stars-inner {
+		position: absolute;
+		top: 0;
+		left: 0;
+		white-space: nowrap;
+		overflow: hidden;
+		width: 0;
+		}
+
+		.stars-outer::before {
+		content: "\f005 \f005 \f005 \f005 \f005";
+		font: normal normal normal 18px/1 FontAwesome;
+		font-weight: 900;
+		color: #d2d2d2;
+		}
+
+		.stars-inner::before {
+		content: "\f005 \f005 \f005 \f005 \f005";
+		font: normal normal normal 18px/1 FontAwesome;
+		font-weight: 900;
+		color: #FFD700;
+		}
+
+	</style>
+	<style>
+		form.cb .form-group {
+			border-bottom: 1px dotted #ddd;
+			padding-top: 5px;
+			padding-bottom: 10px;
+			margin-bottom: 0px;
+		}
+		.btn.form-buttons {
+			margin-right: 6px;
+			padding-right: 18px;
+			padding-left: 18px;
+		}
+		form.cb span.red{
+			color: red;
+		}
+	</style>
+
+	<!-- Matomo -->
+	<!--<script type="text/javascript">
+  var _paq = window._paq || [];
+  /* tracker methods like "setCustomDimension" should be called before "trackPageView" */
+  _paq.push(['trackPageView']);
+  _paq.push(['enableLinkTracking']);
+  (function() {
+    var u="//analytics.upnvj.ac.id/";
+    _paq.push(['setTrackerUrl', u+'matomo.php']);
+    _paq.push(['setSiteId', '1']);
+    var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
+    g.type='text/javascript'; g.async=true; g.defer=true; g.src=u+'matomo.js'; s.parentNode.insertBefore(g,s);
+  })();
+</script>-->
+	<!-- End Matomo Code -->
+
+
+
+</head>
+
+<body class="skin-blue fixed layout-top-nav portal-shell">
+	<div class="wrapper">
+
+		<header class="main-header">
+			<!-- Header Navbar: style can be found in header.less -->
+			<nav class="navbar navbar-static-top" role="navigation">
+
+				<div class="navbar-header">
+					<a href="https://akademik.upnvj.ac.id/" class="logo portal-logo">
+						<span class="portal-logo-mark">
+							<img src="https://akademik.upnvj.ac.id/images/logo.png" alt="Logo UPN Veteran Jakarta" width="30" height="34">
+						</span>
+						<span class="portal-logo-copy">
+							<strong>MAHASISWA</strong>
+							<small>Portal Akademik Mahasiswa</small>
+						</span>
+					</a>
+					<button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#navbar-collapse">
+						<i class="fa fa-bars"></i>
+					</button>
+				</div>
+
+
+				<!-- Collect the nav links, forms, and other content for toggling -->
+				<div class="collapse navbar-collapse" id="navbar-collapse">
+					<ul class="nav navbar-nav">
+
+
+
+
+						<li class='dropdown'>
+<a href="https://akademik.upnvj.ac.id/#" class="dropdown-toggle" data-toggle="dropdown"><i class="fa fa-graduation-cap"></i>Perkuliahan</a>
+<ul class='dropdown-menu' role='menu'>
+<li><a href="https://akademik.upnvj.ac.id/app/jadwal"><i class="fa fa-calendar"></i>Jadwal Perkuliahan</a></li>
+<li><a href="https://akademik.upnvj.ac.id/app/krs"><i class="fa fa-pencil-square-o"></i>Pengisian KRS</a></li>
+<li><a href="https://akademik.upnvj.ac.id/app/kelas_kuliah"><i class="fa fa-users"></i>Kelas Perkuliahan</a></li>
+<li><a href="https://akademik.upnvj.ac.id/app/rps_matakuliah"><i class="fa fa-book"></i>RPS Mata Kuliah</a></li>
+<li><a href="https://akademik.upnvj.ac.id/app/uts"><i class="fa fa-calendar-o"></i>Jadwal UTS</a></li>
+<li><a href="https://akademik.upnvj.ac.id/app/uas"><i class="fa fa-calendar-o"></i>Jadwal UAS</a></li>
+</ul>
+</li>
+<li class='dropdown'>
+<a href="https://akademik.upnvj.ac.id/#" class="dropdown-toggle" data-toggle="dropdown"><i class="fa fa-bar-chart"></i>Evaluasi</a>
+<ul class='dropdown-menu' role='menu'>
+<li><a href="https://akademik.upnvj.ac.id/app/edom"><i class="fa fa-star"></i>Penilaian EDOM</a></li>
+<li><a href="https://akademik.upnvj.ac.id/app/evaluasi_diri_matakuliah"><i class="fa fa-check-square-o"></i>Instrumen Evaluasi Diri</a></li>
+<li><a href="https://akademik.upnvj.ac.id/app/nilai"><i class="fa fa-list-ol"></i>Nilai Semester</a></li>
+<li><a href="https://akademik.upnvj.ac.id/app/transkrip"><i class="fa fa-file-text-o"></i>Transkrip Nilai</a></li>
+</ul>
+</li>
+<li class='dropdown'>
+<a href="https://akademik.upnvj.ac.id/#" class="dropdown-toggle" data-toggle="dropdown"><i class="fa fa-folder-open"></i>Administrasi</a>
+<ul class='dropdown-menu' role='menu'>
+<li><a href="https://akademik.upnvj.ac.id/app/keuangan"><i class="fa fa-money"></i>Keuangan</a></li>
+<li><a href="https://akademik.upnvj.ac.id/app/sket"><i class="fa fa-file-text"></i>Pengajuan Surat Keterangan</a></li>
+<li><a href="https://akademik.upnvj.ac.id/app/konsultasi"><i class="fa fa-comments"></i>Konsultasi dengan Dosen PA</a></li>
+<li><a href="https://akademik.upnvj.ac.id/app/konsultasidikjar"><i class="fa fa-comments-o"></i>Konsultasi dengan MIKMAS</a></li>
+</ul>
+</li>
+<li class='dropdown'>
+<a href="https://akademik.upnvj.ac.id/#" class="dropdown-toggle" data-toggle="dropdown"><i class="fa fa-info-circle"></i>Informasi</a>
+<ul class='dropdown-menu' role='menu'>
+<li><a href="https://akademik.upnvj.ac.id/app/biodata"><i class="fa fa-user"></i>Data Pokok Mahasiswa</a></li>
+<li><a href="https://akademik.upnvj.ac.id/app/readnews/aab3238922bcc25a6f606eb525ffdc56"><i class="fa fa-external-link"></i>Akses E-Resources UPNVJ</a></li>
+</ul>
+</li>
+
+					</ul>
+
+
+
+					<ul class="nav navbar-nav navbar-right">
+
+						<li class="dropdown user user-menu">
+							<a href="#" class="dropdown-toggle" data-toggle="dropdown">
+								<img src="https://akademik.upnvj.ac.id/assets/dist/img/avatar-default-laki-laki.png" class="user-image" alt="Foto profil OneUPNVJ">
+								<span class="hidden-xs">Syamil Hafizh</span>
+							</a>
+							<ul class="dropdown-menu">
+								<!-- User image -->
+								<li class="user-header">
+									<img src="https://akademik.upnvj.ac.id/assets/dist/img/avatar-default-laki-laki.png" class="img-circle" alt="Foto profil OneUPNVJ" />
+
+									<p>
+										Syamil Hafizh										<small>Login terakhir: 2026-11-12 07:22:34</small>
+									</p>
+								</li>
+								<!-- Menu Body -->
+
+								<!-- Menu Footer-->
+								<li class="user-footer">
+									<div class="pull-left">
+										<a href="https://akademik.upnvj.ac.id/app/biodata" class="btn btn-default btn-flat">Profil</a>
+									</div>
+									<div class="pull-right">
+										<a href="https://akademik.upnvj.ac.id/myauth/logout" class="btn btn-default btn-flat">Logout</a>
+									</div>
+								</li>
+							</ul>
+						</li>
+
+					</ul>
+				</div><!-- /.navbar-collapse -->
+
+
+			</nav>
+		</header>
+
+		<!--- sidebar
+
+      <!-- Content Wrapper. Contains page content -->
+		<div class="content-wrapper">
+
+
+			<!-- Content Header (Page header) -->
+			<section class="content-header">
+
+									<div class="portal-breadcrumb">
+						<ol class="breadcrumb"><li><a href="https://akademik.upnvj.ac.id/app/index">Beranda</a> </li><li class="active">Jadwal Perkuliahan</li></ol>
+					</div>
+				
+				<div class="portal-context">
+					<div class="portal-student">
+						<img src="https://akademik.upnvj.ac.id/assets/dist/img/avatar-default-laki-laki.png" class="portal-student-avatar" width="40" height="40" alt="Foto profil OneUPNVJ">
+						<div>
+							<strong>Syamil Hafizh</strong>
+							<small>2410511042@mahasiswa.upnvj.ac.id</small>
+						</div>
+					</div>
+					<div class="portal-period">
+						<i class="fa fa-calendar-check-o" aria-hidden="true"></i>
+						<div>
+							<span class="portal-context-label">Periode Akademik</span>
+							<strong>2026/2027 GANJIL REGULER</strong>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<!-- Main content -->
+			<section class="content">
+				<!-- Info boxes -->
+	<div class="row">
+        <div class="col-xs-12">
+			<div class="box">
+				<div class="box-header with-border">
+					<h4> Jadwal Perkuliahan Yang Dibuka  </h4>
+					
+				</div><!-- /.box-header -->
+
+
+
+				<div class="box-body">
+					<div class="portal-content-summary">
+						<span class="portal-content-summary__label">Periode Akademik</span>
+						<strong>2026/2027 Ganjil Reguler</strong>
+						<small>Jadwal perkuliahan yang tersedia pada semester berjalan.</small>
+					</div>
+					<div class="table-responsive">
+					<table class="table table-hover table-striped">
+					<thead>
+					  <tr>
+						<th align="center">No</th>
+						<th align="center">Kodemk</th>
+						<th align="center">Matakuliah</th>
+						<th align="center">Kurikulum</th>
+						<th align="center">Kelas</th>
+						<th align="center">Kap/Peserta</th>
+						<th align="center">Sks</th>
+						<th align="center">Smt</th>
+						<th align="center">Jadwal Pertemuan</th>
+                                                						<th align="center">Dosen</th>
+                                                					  </tr>
+					</thead>
+					<tbody>
+															 <tr>
+									<td align="center">1</th>
+									<td nowrap="nowrap">MKW124103</td>
+									<td nowrap="nowrap">Bahasa Indonesia</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">A</td>
+									<td nowrap="nowrap" align="center">40 / 31</td>
+									<td align="center">2</td>
+									<td align="center">1</td>
+									<td nowrap="nowrap">Senin  - 08:50-10:30  ( FIK-301 )Senin  - 08:50-10:30  ( VCR-FIK-KB-1 )</td>
+																		<td>1. Ahmad Hidayatullah, M.Pd<br />
+2. Dr. Prima Dwi Yuliani, M.Pd<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">2</th>
+									<td nowrap="nowrap">MKW124103</td>
+									<td nowrap="nowrap">Bahasa Indonesia</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">B</td>
+									<td nowrap="nowrap" align="center">40 / 35</td>
+									<td align="center">2</td>
+									<td align="center">1</td>
+									<td nowrap="nowrap">Senin  - 08:50-10:30  ( FIK-302 )Senin  - 08:50-10:30  ( VCR-FIK-KB-1 )</td>
+																		<td>1. Rifa Atiyyah, S.S., M.Pd<br />
+2. Dr. Prima Dwi Yuliani, M.Pd<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">3</th>
+									<td nowrap="nowrap">MKW124103</td>
+									<td nowrap="nowrap">Bahasa Indonesia</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">C</td>
+									<td nowrap="nowrap" align="center">40 / 30</td>
+									<td align="center">2</td>
+									<td align="center">1</td>
+									<td nowrap="nowrap">Senin  - 08:50-10:30  ( VCR-FIK-KB-1 )Senin  - 10:30-12:10  ( FIK-203 )</td>
+																		<td>1. Ahmad Muzaki, M.Pd.<br />
+2. Dr. Prima Dwi Yuliani, M.Pd<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">4</th>
+									<td nowrap="nowrap">MKW124103</td>
+									<td nowrap="nowrap">Bahasa Indonesia</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">D</td>
+									<td nowrap="nowrap" align="center">40 / 33</td>
+									<td align="center">2</td>
+									<td align="center">1</td>
+									<td nowrap="nowrap">Senin  - 08:50-10:30  ( VCR-FIK-KB-1 )Senin  - 10:30-12:10  ( FIK-301 )</td>
+																		<td>1. Ahmad Hidayatullah, M.Pd<br />
+2. Dr. Prima Dwi Yuliani, M.Pd<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">5</th>
+									<td nowrap="nowrap">MKW124103</td>
+									<td nowrap="nowrap">Bahasa Indonesia</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">E</td>
+									<td nowrap="nowrap" align="center">40 / 35</td>
+									<td align="center">2</td>
+									<td align="center">1</td>
+									<td nowrap="nowrap">Senin  - 08:50-10:30  ( VCR-FIK-KB-1 )Senin  - 10:30-12:10  ( FIK-302 )</td>
+																		<td>1. Rifa Atiyyah, S.S., M.Pd<br />
+2. Dr. Prima Dwi Yuliani, M.Pd<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">6</th>
+									<td nowrap="nowrap">MKW124103</td>
+									<td nowrap="nowrap">Bahasa Indonesia</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">PBI</td>
+									<td nowrap="nowrap" align="center">40 / 35</td>
+									<td align="center">2</td>
+									<td align="center">1</td>
+									<td nowrap="nowrap">Senin  - 08:50-10:30  ( FIK-203 )Senin  - 08:50-10:30  ( VCR-FIK-KB-1 )</td>
+																		<td>1. Ahmad Muzaki, M.Pd.<br />
+2. Dr. Prima Dwi Yuliani, M.Pd<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">7</th>
+									<td nowrap="nowrap">INF124101</td>
+									<td nowrap="nowrap">Dasar Pemrograman</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">A</td>
+									<td nowrap="nowrap" align="center">40 / 31</td>
+									<td align="center">2</td>
+									<td align="center">1</td>
+									<td nowrap="nowrap">Rabu   - 13:00-14:40  ( VCR-FIK-KB-1 )Rabu   - 13:00-14:40  ( FIKLAB-303 )</td>
+																		<td>1. Dr. Desta Sandya Prasvita, M.Kom<br />
+2. Dr. Didit Widiyanto, S.Kom., M.Si.<br />
+3. Dr. Noor Falih, S.Kom., M.T.<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">8</th>
+									<td nowrap="nowrap">INF124101</td>
+									<td nowrap="nowrap">Dasar Pemrograman</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">B</td>
+									<td nowrap="nowrap" align="center">40 / 35</td>
+									<td align="center">2</td>
+									<td align="center">1</td>
+									<td nowrap="nowrap">Rabu   - 13:00-14:40  ( VCR-FIK-KB-1 )Rabu   - 13:00-14:40  ( FIKLAB-304 )</td>
+																		<td>1. Nurul Afifah Arifuddin, S.Pd., M.T<br />
+2. Ichsan Mardani, S.Kom., MSc.<br />
+3. Dr. Noor Falih, S.Kom., M.T.<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">9</th>
+									<td nowrap="nowrap">INF124101</td>
+									<td nowrap="nowrap">Dasar Pemrograman</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">C</td>
+									<td nowrap="nowrap" align="center">40 / 31</td>
+									<td align="center">2</td>
+									<td align="center">1</td>
+									<td nowrap="nowrap">Rabu   - 13:00-14:40  ( VCR-FIK-KB-1 )Rabu   - 15:30-17:10  ( FIKLAB-302 )</td>
+																		<td>1. Ichsan Mardani, S.Kom., MSc.<br />
+2. Nurul Afifah Arifuddin, S.Pd., M.T<br />
+3. Dr. Noor Falih, S.Kom., M.T.<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">10</th>
+									<td nowrap="nowrap">INF124101</td>
+									<td nowrap="nowrap">Dasar Pemrograman</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">D</td>
+									<td nowrap="nowrap" align="center">40 / 33</td>
+									<td align="center">2</td>
+									<td align="center">1</td>
+									<td nowrap="nowrap">Rabu   - 13:00-14:40  ( VCR-FIK-KB-1 )Rabu   - 15:30-17:10  ( FIKLAB-303 )</td>
+																		<td>1. Dr. Didit Widiyanto, S.Kom., M.Si.<br />
+2. Dr. Desta Sandya Prasvita, M.Kom<br />
+3. Dr. Noor Falih, S.Kom., M.T.<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">11</th>
+									<td nowrap="nowrap">INF124101</td>
+									<td nowrap="nowrap">Dasar Pemrograman</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">E</td>
+									<td nowrap="nowrap" align="center">40 / 35</td>
+									<td align="center">2</td>
+									<td align="center">1</td>
+									<td nowrap="nowrap">Rabu   - 13:00-14:40  ( VCR-FIK-KB-1 )Rabu   - 15:30-17:10  ( FIKLAB-304 )</td>
+																		<td>1. Nurul Afifah Arifuddin, S.Pd., M.T<br />
+2. Ichsan Mardani, S.Kom., MSc.<br />
+3. Dr. Noor Falih, S.Kom., M.T.<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">12</th>
+									<td nowrap="nowrap">INF124101</td>
+									<td nowrap="nowrap">Dasar Pemrograman</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">PBI</td>
+									<td nowrap="nowrap" align="center">40 / 35</td>
+									<td align="center">2</td>
+									<td align="center">1</td>
+									<td nowrap="nowrap">Rabu   - 13:00-14:40  ( VCR-FIK-KB-1 )Rabu   - 13:00-14:40  ( FIKLAB-302 )</td>
+																		<td>1. Ichsan Mardani, S.Kom., MSc.<br />
+2. Nurul Afifah Arifuddin, S.Pd., M.T<br />
+3. Dr. Noor Falih, S.Kom., M.T.<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">13</th>
+									<td nowrap="nowrap">INF124107</td>
+									<td nowrap="nowrap">Kalkulus</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">A</td>
+									<td nowrap="nowrap" align="center">40 / 30</td>
+									<td align="center">3</td>
+									<td align="center">1</td>
+									<td nowrap="nowrap">Jumat  - 08:50-11:20  ( VCR-FIK-KB-1 )Jumat  - 08:50-11:20  ( FIK-203 )</td>
+																		<td>1. Dr. Mayanda Mega Santoni, S.Kom., M.Kom.<br />
+2. Wildan Alrasyid, M.Si<br />
+3. Dr. Didit Widiyanto, S.Kom., M.Si.<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">14</th>
+									<td nowrap="nowrap">INF124107</td>
+									<td nowrap="nowrap">Kalkulus</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">B</td>
+									<td nowrap="nowrap" align="center">40 / 35</td>
+									<td align="center">3</td>
+									<td align="center">1</td>
+									<td nowrap="nowrap">Jumat  - 08:50-11:20  ( VCR-FIK-KB-1 )Rabu   - 15:30-18:00  ( FIK-203 )</td>
+																		<td>1. Dr. Hengki Tamando Sihotang, S.Kom., M.Kom<br />
+2. Dr. Mayanda Mega Santoni, S.Kom., M.Kom.<br />
+3. Dr. Didit Widiyanto, S.Kom., M.Si.<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">15</th>
+									<td nowrap="nowrap">INF124107</td>
+									<td nowrap="nowrap">Kalkulus</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">C</td>
+									<td nowrap="nowrap" align="center">40 / 30</td>
+									<td align="center">3</td>
+									<td align="center">1</td>
+									<td nowrap="nowrap">Jumat  - 08:50-11:20  ( VCR-FIK-KB-1 )Jumat  - 13:30-16:00  ( FIKLAB-203 )</td>
+																		<td>1. Wildan Alrasyid, M.Si<br />
+2. Dr. Hengki Tamando Sihotang, S.Kom., M.Kom<br />
+3. Dr. Didit Widiyanto, S.Kom., M.Si.<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">16</th>
+									<td nowrap="nowrap">INF124107</td>
+									<td nowrap="nowrap">Kalkulus</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">D</td>
+									<td nowrap="nowrap" align="center">40 / 33</td>
+									<td align="center">3</td>
+									<td align="center">1</td>
+									<td nowrap="nowrap">Jumat  - 08:50-11:20  ( VCR-FIK-KB-1 )Jumat  - 13:30-16:00  ( FIKLAB-202 )</td>
+																		<td>1. Dr. Mayanda Mega Santoni, S.Kom., M.Kom.<br />
+2. Wildan Alrasyid, M.Si<br />
+3. Dr. Didit Widiyanto, S.Kom., M.Si.<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">17</th>
+									<td nowrap="nowrap">INF124107</td>
+									<td nowrap="nowrap">Kalkulus</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">E</td>
+									<td nowrap="nowrap" align="center">40 / 36</td>
+									<td align="center">3</td>
+									<td align="center">1</td>
+									<td nowrap="nowrap">Jumat  - 08:50-11:20  ( VCR-FIK-KB-1 )Senin  - 14:40-17:10  ( FIK-203 )</td>
+																		<td>1. Dr. Hengki Tamando Sihotang, S.Kom., M.Kom<br />
+2. Dr. Mayanda Mega Santoni, S.Kom., M.Kom.<br />
+3. Dr. Didit Widiyanto, S.Kom., M.Si.<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">18</th>
+									<td nowrap="nowrap">INF124107</td>
+									<td nowrap="nowrap">Kalkulus</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">F</td>
+									<td nowrap="nowrap" align="center">40 / 26</td>
+									<td align="center">3</td>
+									<td align="center">1</td>
+									<td nowrap="nowrap">Rabu   - 08:00-10:30  ( FIK-403 )Jumat  - 08:50-11:20  ( VCR-FIK-KB-1 )</td>
+																		<td>1. Wendy Febrianty Mardhiyah, S.T.,M.T<br />
+2. Dr. Didit Widiyanto, S.Kom., M.Si.<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">19</th>
+									<td nowrap="nowrap">INF124107</td>
+									<td nowrap="nowrap">Kalkulus</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">G</td>
+									<td nowrap="nowrap" align="center">40 / 30</td>
+									<td align="center">3</td>
+									<td align="center">1</td>
+									<td nowrap="nowrap">Jumat  - 08:50-11:20  ( VCR-FIK-KB-1 )Kamis  - 15:30-18:00  ( FIKLAB-203 )</td>
+																		<td>1. Vina Sari Yosephine, S.T., M.Sc., Ph.D<br />
+2. Julin Arum Asih Nur Sarinindiyanti, S.T.,M.T<br />
+3. Dr. Didit Widiyanto, S.Kom., M.Si.<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">20</th>
+									<td nowrap="nowrap">INF124107</td>
+									<td nowrap="nowrap">Kalkulus</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">PBI</td>
+									<td nowrap="nowrap" align="center">40 / 35</td>
+									<td align="center">3</td>
+									<td align="center">1</td>
+									<td nowrap="nowrap">Jumat  - 08:50-11:20  ( VCR-FIK-KB-1 )Jumat  - 08:50-11:20  ( FIK-301 )</td>
+																		<td>1. Wildan Alrasyid, M.Si<br />
+2. Dr. Hengki Tamando Sihotang, S.Kom., M.Kom<br />
+3. Dr. Didit Widiyanto, S.Kom., M.Si.<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">21</th>
+									<td nowrap="nowrap">INF124105</td>
+									<td nowrap="nowrap">Konsep Basis Data </td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">A</td>
+									<td nowrap="nowrap" align="center">40 / 30</td>
+									<td align="center">2</td>
+									<td align="center">1</td>
+									<td nowrap="nowrap">Rabu   - 07:10-08:50  ( VCR-FIK-KB-1 )Rabu   - 07:10-08:50  ( FIKLAB-302 )</td>
+																		<td>1. Sanggi Bayu Ardika, S.Kom., M.Kom<br />
+2. Neny Rosmawarni, S.Kom., M.Kom<br />
+3. Dr. Ridwan Raafi&#039;udin, M.Kom<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">22</th>
+									<td nowrap="nowrap">INF124105</td>
+									<td nowrap="nowrap">Konsep Basis Data </td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">B</td>
+									<td nowrap="nowrap" align="center">40 / 36</td>
+									<td align="center">2</td>
+									<td align="center">1</td>
+									<td nowrap="nowrap">Rabu   - 07:10-08:50  ( VCR-FIK-KB-1 )Rabu   - 07:10-08:40  ( FIKLAB-201 )</td>
+																		<td>1. Kharisma Wiati Gusti, S.T, M.T.<br />
+2. Musthofa Galih Pradana, S.Kom., M.Kom<br />
+3. Dr. Ridwan Raafi&#039;udin, M.Kom<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">23</th>
+									<td nowrap="nowrap">INF124105</td>
+									<td nowrap="nowrap">Konsep Basis Data </td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">C</td>
+									<td nowrap="nowrap" align="center">40 / 30</td>
+									<td align="center">2</td>
+									<td align="center">1</td>
+									<td nowrap="nowrap">Rabu   - 07:10-08:50  ( VCR-FIK-KB-1 )Rabu   - 09:40-11:20  ( FIKLAB-301 )</td>
+																		<td>1. Muhammad Adrezo, MSc.<br />
+2. Sanggi Bayu Ardika, S.Kom., M.Kom<br />
+3. Dr. Ridwan Raafi&#039;udin, M.Kom<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">24</th>
+									<td nowrap="nowrap">INF124105</td>
+									<td nowrap="nowrap">Konsep Basis Data </td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">D</td>
+									<td nowrap="nowrap" align="center">40 / 33</td>
+									<td align="center">2</td>
+									<td align="center">1</td>
+									<td nowrap="nowrap">Rabu   - 07:10-08:50  ( VCR-FIK-KB-1 )Rabu   - 09:40-11:20  ( FIKLAB-302 )</td>
+																		<td>1. Sanggi Bayu Ardika, S.Kom., M.Kom<br />
+2. Muhammad Adrezo, MSc.<br />
+3. Dr. Ridwan Raafi&#039;udin, M.Kom<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">25</th>
+									<td nowrap="nowrap">INF124105</td>
+									<td nowrap="nowrap">Konsep Basis Data </td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">E</td>
+									<td nowrap="nowrap" align="center">40 / 36</td>
+									<td align="center">2</td>
+									<td align="center">1</td>
+									<td nowrap="nowrap">Rabu   - 07:10-08:50  ( VCR-FIK-KB-1 )Rabu   - 09:40-11:20  ( FIKLAB-201 )</td>
+																		<td>1. Kharisma Wiati Gusti, S.T, M.T.<br />
+2. Musthofa Galih Pradana, S.Kom., M.Kom<br />
+3. Dr. Ridwan Raafi&#039;udin, M.Kom<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">26</th>
+									<td nowrap="nowrap">INF124105</td>
+									<td nowrap="nowrap">Konsep Basis Data </td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">PBI</td>
+									<td nowrap="nowrap" align="center">40 / 35</td>
+									<td align="center">2</td>
+									<td align="center">1</td>
+									<td nowrap="nowrap">Rabu   - 07:10-08:50  ( VCR-FIK-KB-1 )Rabu   - 07:10-08:40  ( FIKLAB-301 )</td>
+																		<td>1. Neny Rosmawarni, S.Kom., M.Kom<br />
+2. Sanggi Bayu Ardika, S.Kom., M.Kom<br />
+3. Dr. Ridwan Raafi&#039;udin, M.Kom<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">27</th>
+									<td nowrap="nowrap">MKW124102</td>
+									<td nowrap="nowrap">Pancasila</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">A</td>
+									<td nowrap="nowrap" align="center">40 / 30</td>
+									<td align="center">2</td>
+									<td align="center">1</td>
+									<td nowrap="nowrap">Selasa - 07:10-08:50  ( FIK-401 )Selasa - 07:10-08:50  ( VCR-FIK-KB-1 )</td>
+																		<td>1. Handina Sulastrina Bakhtiar, SH,MH<br />
+2. Dr. Irawan, S.Pd.I, M.Pd.I<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">28</th>
+									<td nowrap="nowrap">MKW124102</td>
+									<td nowrap="nowrap">Pancasila</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">B</td>
+									<td nowrap="nowrap" align="center">40 / 35</td>
+									<td align="center">2</td>
+									<td align="center">1</td>
+									<td nowrap="nowrap">Selasa - 07:10-08:50  ( FIK-402 )Selasa - 07:10-08:50  ( VCR-FIK-KB-1 )</td>
+																		<td>1. Ahmad Yusup, SH,MH<br />
+2. Dr. Irawan, S.Pd.I, M.Pd.I<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">29</th>
+									<td nowrap="nowrap">MKW124102</td>
+									<td nowrap="nowrap">Pancasila</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">C</td>
+									<td nowrap="nowrap" align="center">40 / 30</td>
+									<td align="center">2</td>
+									<td align="center">1</td>
+									<td nowrap="nowrap">Selasa - 07:10-08:50  ( VCR-FIK-KB-1 )Selasa - 08:50-10:30  ( FIK-303 )</td>
+																		<td>1. Hairunnisa BR. Sagala, S.Sos.,MA<br />
+2. Dr. Irawan, S.Pd.I, M.Pd.I<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">30</th>
+									<td nowrap="nowrap">MKW124102</td>
+									<td nowrap="nowrap">Pancasila</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">D</td>
+									<td nowrap="nowrap" align="center">40 / 33</td>
+									<td align="center">2</td>
+									<td align="center">1</td>
+									<td nowrap="nowrap">Selasa - 07:10-08:50  ( VCR-FIK-KB-1 )Selasa - 08:50-10:30  ( FIK-401 )</td>
+																		<td>1. Handina Sulastrina Bakhtiar, SH,MH<br />
+2. Dr. Irawan, S.Pd.I, M.Pd.I<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">31</th>
+									<td nowrap="nowrap">MKW124102</td>
+									<td nowrap="nowrap">Pancasila</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">E</td>
+									<td nowrap="nowrap" align="center">40 / 35</td>
+									<td align="center">2</td>
+									<td align="center">1</td>
+									<td nowrap="nowrap">Selasa - 07:10-08:50  ( VCR-FIK-KB-1 )Selasa - 08:50-10:30  ( FIK-402 )</td>
+																		<td>1. Ahmad Yusup, SH,MH<br />
+2. Dr. Irawan, S.Pd.I, M.Pd.I<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">32</th>
+									<td nowrap="nowrap">MKW124102</td>
+									<td nowrap="nowrap">Pancasila</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">PBI</td>
+									<td nowrap="nowrap" align="center">40 / 35</td>
+									<td align="center">2</td>
+									<td align="center">1</td>
+									<td nowrap="nowrap">Selasa - 07:10-08:50  ( FIK-303 )Selasa - 07:10-08:50  ( VCR-FIK-KB-1 )</td>
+																		<td>1. Hairunnisa BR. Sagala, S.Sos.,MA<br />
+2. Dr. Irawan, S.Pd.I, M.Pd.I<br />
+3. Ridwan Harlan, SSos, SH, MH<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">33</th>
+									<td nowrap="nowrap">MKW124101</td>
+									<td nowrap="nowrap">Pendidikan Agama</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">02</td>
+									<td nowrap="nowrap" align="center">40 / 8</td>
+									<td align="center">2</td>
+									<td align="center">1</td>
+									<td nowrap="nowrap">Jumat  - 10:30-12:10  ( R301 UPTBAHASA )</td>
+																		<td>1. Dr. Ni Nyoman Sudiani, M.Fil.H<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">34</th>
+									<td nowrap="nowrap">MKW124101</td>
+									<td nowrap="nowrap">Pendidikan Agama</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">06</td>
+									<td nowrap="nowrap" align="center">50 / 50</td>
+									<td align="center">2</td>
+									<td align="center">1</td>
+									<td nowrap="nowrap">Jumat  - 11:20-13:00  ( FIK-401 )</td>
+																		<td>1. Oktavia Lendo, S.Th., M.Pd.K<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">35</th>
+									<td nowrap="nowrap">MKW124101</td>
+									<td nowrap="nowrap">Pendidikan Agama</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">A</td>
+									<td nowrap="nowrap" align="center">40 / 27</td>
+									<td align="center">2</td>
+									<td align="center">1</td>
+									<td nowrap="nowrap">Senin  - 10:30-12:10  ( FIK-201 )Senin  - 13:00-14:40  ( VCR-FIK-KB-1 )</td>
+																		<td>1. Dr. Hasan Basri, S.Sy. M.Pd.I<br />
+2. Dr. Nurjanah, MA<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">36</th>
+									<td nowrap="nowrap">MKW124101</td>
+									<td nowrap="nowrap">Pendidikan Agama</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">AK</td>
+									<td nowrap="nowrap" align="center">40 / 15</td>
+									<td align="center">2</td>
+									<td align="center">1</td>
+									<td nowrap="nowrap">Jumat  - 11:20-13:00  ( FIK-303 )</td>
+																		<td>1. Gregorius Duli Langobelen, S.Fil., M.Th<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">37</th>
+									<td nowrap="nowrap">MKW124101</td>
+									<td nowrap="nowrap">Pendidikan Agama</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">AO</td>
+									<td nowrap="nowrap" align="center">40 / 0</td>
+									<td align="center">2</td>
+									<td align="center">1</td>
+									<td nowrap="nowrap"></td>
+																		<td></td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">38</th>
+									<td nowrap="nowrap">MKW124101</td>
+									<td nowrap="nowrap">Pendidikan Agama</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">B</td>
+									<td nowrap="nowrap" align="center">40 / 28</td>
+									<td align="center">2</td>
+									<td align="center">1</td>
+									<td nowrap="nowrap">Senin  - 10:30-12:10  ( FIK-202 )Senin  - 13:00-14:40  ( VCR-FIK-KB-1 )</td>
+																		<td>1. Sunardin, M.PdI<br />
+2. Dr. Nurjanah, MA<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">39</th>
+									<td nowrap="nowrap">MKW124101</td>
+									<td nowrap="nowrap">Pendidikan Agama</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">C</td>
+									<td nowrap="nowrap" align="center">40 / 24</td>
+									<td align="center">2</td>
+									<td align="center">1</td>
+									<td nowrap="nowrap">Senin  - 13:00-14:40  ( FIK-202 )Senin  - 13:00-14:40  ( VCR-FIK-KB-1 )</td>
+																		<td>1. Dr. Nurjanah, MA<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">40</th>
+									<td nowrap="nowrap">MKW124101</td>
+									<td nowrap="nowrap">Pendidikan Agama</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">D</td>
+									<td nowrap="nowrap" align="center">40 / 28</td>
+									<td align="center">2</td>
+									<td align="center">1</td>
+									<td nowrap="nowrap">Senin  - 13:00-14:40  ( FIK-203 )Senin  - 13:00-14:40  ( VCR-FIK-KB-1 )</td>
+																		<td>1. Dr. Hasan Basri, S.Sy. M.Pd.I<br />
+2. Dr. Nurjanah, MA<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">41</th>
+									<td nowrap="nowrap">MKW124101</td>
+									<td nowrap="nowrap">Pendidikan Agama</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">E</td>
+									<td nowrap="nowrap" align="center">40 / 31</td>
+									<td align="center">2</td>
+									<td align="center">1</td>
+									<td nowrap="nowrap">Senin  - 13:00-14:40  ( FIK-401 )Senin  - 13:00-14:40  ( VCR-FIK-KB-1 )</td>
+																		<td>1. Sunardin, M.PdI<br />
+2. Dr. Nurjanah, MA<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">42</th>
+									<td nowrap="nowrap">MKW124101</td>
+									<td nowrap="nowrap">Pendidikan Agama</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">PBI</td>
+									<td nowrap="nowrap" align="center">40 / 31</td>
+									<td align="center">2</td>
+									<td align="center">1</td>
+									<td nowrap="nowrap">Senin  - 10:30-12:10  ( FIKLAB-203 )Senin  - 13:00-14:40  ( VCR-FIK-KB-1 )</td>
+																		<td>1. Dr. Nurjanah, MA<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">43</th>
+									<td nowrap="nowrap">INF124104</td>
+									<td nowrap="nowrap">Pengantar Teknologi Informasi</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">A</td>
+									<td nowrap="nowrap" align="center">40 / 30</td>
+									<td align="center">2</td>
+									<td align="center">1</td>
+									<td nowrap="nowrap">Selasa - 10:30-12:10  ( VCR-FIK-KB-1 )Selasa - 10:30-12:10  ( FIKLAB-202 )</td>
+																		<td>1. Neny Rosmawarni, S.Kom., M.Kom<br />
+2. Dr. Noor Falih, S.Kom., M.T.<br />
+3. Dr. Desta Sandya Prasvita, M.Kom<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">44</th>
+									<td nowrap="nowrap">INF124104</td>
+									<td nowrap="nowrap">Pengantar Teknologi Informasi</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">B</td>
+									<td nowrap="nowrap" align="center">40 / 35</td>
+									<td align="center">2</td>
+									<td align="center">1</td>
+									<td nowrap="nowrap">Selasa - 10:30-12:10  ( VCR-FIK-KB-1 )Selasa - 10:30-12:10  ( FIK-303 )</td>
+																		<td>1. Dr. Indra Permana Solihin, M.Kom<br />
+2. Neny Rosmawarni, S.Kom., M.Kom<br />
+3. Dr. Desta Sandya Prasvita, M.Kom<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">45</th>
+									<td nowrap="nowrap">INF124104</td>
+									<td nowrap="nowrap">Pengantar Teknologi Informasi</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">C</td>
+									<td nowrap="nowrap" align="center">40 / 30</td>
+									<td align="center">2</td>
+									<td align="center">1</td>
+									<td nowrap="nowrap">Selasa - 10:30-12:10  ( VCR-FIK-KB-1 )Selasa - 13:00-14:40  ( FIK-203 )</td>
+																		<td>1. Sanggi Bayu Ardika, S.Kom., M.Kom<br />
+2. Nurul Afifah Arifuddin, S.Pd., M.T<br />
+3. Dr. Desta Sandya Prasvita, M.Kom<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">46</th>
+									<td nowrap="nowrap">INF124104</td>
+									<td nowrap="nowrap">Pengantar Teknologi Informasi</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">D</td>
+									<td nowrap="nowrap" align="center">40 / 33</td>
+									<td align="center">2</td>
+									<td align="center">1</td>
+									<td nowrap="nowrap">Selasa - 10:30-12:10  ( VCR-FIK-KB-1 )Selasa - 13:00-14:40  ( FIK-303 )</td>
+																		<td>1. Nurhuda Maulana, S.T., M.T.<br />
+2. Sanggi Bayu Ardika, S.Kom., M.Kom<br />
+3. Dr. Desta Sandya Prasvita, M.Kom<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">47</th>
+									<td nowrap="nowrap">INF124104</td>
+									<td nowrap="nowrap">Pengantar Teknologi Informasi</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">E</td>
+									<td nowrap="nowrap" align="center">40 / 36</td>
+									<td align="center">2</td>
+									<td align="center">1</td>
+									<td nowrap="nowrap">Selasa - 10:30-12:10  ( VCR-FIK-KB-1 )Selasa - 10:30-12:10  ( FIKLAB-304 )</td>
+																		<td>1. Nurul Afifah Arifuddin, S.Pd., M.T<br />
+2. Nurhuda Maulana, S.T., M.T.<br />
+3. Dr. Desta Sandya Prasvita, M.Kom<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">48</th>
+									<td nowrap="nowrap">INF124104</td>
+									<td nowrap="nowrap">Pengantar Teknologi Informasi</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">PBI</td>
+									<td nowrap="nowrap" align="center">40 / 35</td>
+									<td align="center">2</td>
+									<td align="center">1</td>
+									<td nowrap="nowrap">Selasa - 10:30-12:10  ( VCR-FIK-KB-1 )Selasa - 10:30-12:10  ( FIK-302 )</td>
+																		<td>1. Dr. Noor Falih, S.Kom., M.T.<br />
+2. Dr. Indra Permana Solihin, M.Kom<br />
+3. Dr. Desta Sandya Prasvita, M.Kom<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">49</th>
+									<td nowrap="nowrap">INF124102</td>
+									<td nowrap="nowrap">Praktikum Dasar Pemrograman</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">A</td>
+									<td nowrap="nowrap" align="center">40 / 30</td>
+									<td align="center">1</td>
+									<td align="center">1</td>
+									<td nowrap="nowrap">Rabu   - 14:40-15:30  ( FIKLAB-303 )</td>
+																		<td>1. Dr. Desta Sandya Prasvita, M.Kom<br />
+2. Dr. Didit Widiyanto, S.Kom., M.Si.<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">50</th>
+									<td nowrap="nowrap">INF124102</td>
+									<td nowrap="nowrap">Praktikum Dasar Pemrograman</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">B</td>
+									<td nowrap="nowrap" align="center">40 / 35</td>
+									<td align="center">1</td>
+									<td align="center">1</td>
+									<td nowrap="nowrap">Rabu   - 14:40-15:30  ( FIKLAB-304 )</td>
+																		<td>1. Nurul Afifah Arifuddin, S.Pd., M.T<br />
+2. Ichsan Mardani, S.Kom., MSc.<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">51</th>
+									<td nowrap="nowrap">INF124102</td>
+									<td nowrap="nowrap">Praktikum Dasar Pemrograman</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">C</td>
+									<td nowrap="nowrap" align="center">40 / 31</td>
+									<td align="center">1</td>
+									<td align="center">1</td>
+									<td nowrap="nowrap">Rabu   - 17:10-18:00  ( FIKLAB-302 )</td>
+																		<td>1. Ichsan Mardani, S.Kom., MSc.<br />
+2. Nurul Afifah Arifuddin, S.Pd., M.T<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">52</th>
+									<td nowrap="nowrap">INF124102</td>
+									<td nowrap="nowrap">Praktikum Dasar Pemrograman</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">D</td>
+									<td nowrap="nowrap" align="center">40 / 33</td>
+									<td align="center">1</td>
+									<td align="center">1</td>
+									<td nowrap="nowrap">Rabu   - 17:10-18:00  ( FIKLAB-303 )</td>
+																		<td>1. Dr. Didit Widiyanto, S.Kom., M.Si.<br />
+2. Dr. Desta Sandya Prasvita, M.Kom<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">53</th>
+									<td nowrap="nowrap">INF124102</td>
+									<td nowrap="nowrap">Praktikum Dasar Pemrograman</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">E</td>
+									<td nowrap="nowrap" align="center">40 / 35</td>
+									<td align="center">1</td>
+									<td align="center">1</td>
+									<td nowrap="nowrap">Rabu   - 17:10-18:00  ( FIKLAB-304 )</td>
+																		<td>1. Nurul Afifah Arifuddin, S.Pd., M.T<br />
+2. Ichsan Mardani, S.Kom., MSc.<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">54</th>
+									<td nowrap="nowrap">INF124102</td>
+									<td nowrap="nowrap">Praktikum Dasar Pemrograman</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">PBI</td>
+									<td nowrap="nowrap" align="center">40 / 35</td>
+									<td align="center">1</td>
+									<td align="center">1</td>
+									<td nowrap="nowrap">Rabu   - 14:40-15:30  ( FIKLAB-302 )</td>
+																		<td>1. Ichsan Mardani, S.Kom., MSc.<br />
+2. Nurul Afifah Arifuddin, S.Pd., M.T<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">55</th>
+									<td nowrap="nowrap">INF124106</td>
+									<td nowrap="nowrap">Praktikum Konsep Basis Data </td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">A</td>
+									<td nowrap="nowrap" align="center">40 / 30</td>
+									<td align="center">1</td>
+									<td align="center">1</td>
+									<td nowrap="nowrap">Rabu   - 08:50-09:40  ( FIKLAB-302 )</td>
+																		<td>1. Sanggi Bayu Ardika, S.Kom., M.Kom<br />
+2. Neny Rosmawarni, S.Kom., M.Kom<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">56</th>
+									<td nowrap="nowrap">INF124106</td>
+									<td nowrap="nowrap">Praktikum Konsep Basis Data </td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">B</td>
+									<td nowrap="nowrap" align="center">40 / 36</td>
+									<td align="center">1</td>
+									<td align="center">1</td>
+									<td nowrap="nowrap">Rabu   - 08:50-09:40  ( FIKLAB-201 )</td>
+																		<td>1. Kharisma Wiati Gusti, S.T, M.T.<br />
+2. Musthofa Galih Pradana, S.Kom., M.Kom<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">57</th>
+									<td nowrap="nowrap">INF124106</td>
+									<td nowrap="nowrap">Praktikum Konsep Basis Data </td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">C</td>
+									<td nowrap="nowrap" align="center">40 / 30</td>
+									<td align="center">1</td>
+									<td align="center">1</td>
+									<td nowrap="nowrap">Rabu   - 11:20-12:10  ( FIKLAB-301 )</td>
+																		<td>1. Muhammad Adrezo, MSc.<br />
+2. Sanggi Bayu Ardika, S.Kom., M.Kom<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">58</th>
+									<td nowrap="nowrap">INF124106</td>
+									<td nowrap="nowrap">Praktikum Konsep Basis Data </td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">D</td>
+									<td nowrap="nowrap" align="center">40 / 33</td>
+									<td align="center">1</td>
+									<td align="center">1</td>
+									<td nowrap="nowrap">Rabu   - 11:20-12:10  ( FIKLAB-302 )</td>
+																		<td>1. Sanggi Bayu Ardika, S.Kom., M.Kom<br />
+2. Muhammad Adrezo, MSc.<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">59</th>
+									<td nowrap="nowrap">INF124106</td>
+									<td nowrap="nowrap">Praktikum Konsep Basis Data </td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">E</td>
+									<td nowrap="nowrap" align="center">40 / 36</td>
+									<td align="center">1</td>
+									<td align="center">1</td>
+									<td nowrap="nowrap">Rabu   - 11:20-12:10  ( FIKLAB-201 )</td>
+																		<td>1. Kharisma Wiati Gusti, S.T, M.T.<br />
+2. Musthofa Galih Pradana, S.Kom., M.Kom<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">60</th>
+									<td nowrap="nowrap">INF124106</td>
+									<td nowrap="nowrap">Praktikum Konsep Basis Data </td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">PBI</td>
+									<td nowrap="nowrap" align="center">40 / 35</td>
+									<td align="center">1</td>
+									<td align="center">1</td>
+									<td nowrap="nowrap">Rabu   - 08:50-09:40  ( FIKLAB-301 )</td>
+																		<td>1. Neny Rosmawarni, S.Kom., M.Kom<br />
+2. Sanggi Bayu Ardika, S.Kom., M.Kom<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">61</th>
+									<td nowrap="nowrap">INF124103</td>
+									<td nowrap="nowrap">Statistika dan Probabilitas</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">A</td>
+									<td nowrap="nowrap" align="center">40 / 33</td>
+									<td align="center">3</td>
+									<td align="center">1</td>
+									<td nowrap="nowrap">Kamis  - 09:40-12:10  ( VCR-FIK-KB-1 )Kamis  - 09:40-12:10  ( FIK-301 )</td>
+																		<td>1. Dr. Nurul Chamidah, S.Kom., M.Kom.<br />
+2. Anis Fitri Nur Masruriyah, S.Kom., M.Kom.<br />
+3. Dr. Hengki Tamando Sihotang, S.Kom., M.Kom<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">62</th>
+									<td nowrap="nowrap">INF124103</td>
+									<td nowrap="nowrap">Statistika dan Probabilitas</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">B</td>
+									<td nowrap="nowrap" align="center">40 / 37</td>
+									<td align="center">3</td>
+									<td align="center">1</td>
+									<td nowrap="nowrap">Kamis  - 09:40-12:10  ( VCR-FIK-KB-1 )Kamis  - 09:40-12:10  ( FIK-401 )</td>
+																		<td>1. Wildan Alrasyid, M.Si<br />
+2. Dr. Nurul Chamidah, S.Kom., M.Kom.<br />
+3. Dr. Hengki Tamando Sihotang, S.Kom., M.Kom<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">63</th>
+									<td nowrap="nowrap">INF124103</td>
+									<td nowrap="nowrap">Statistika dan Probabilitas</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">C</td>
+									<td nowrap="nowrap" align="center">40 / 31</td>
+									<td align="center">3</td>
+									<td align="center">1</td>
+									<td nowrap="nowrap">Kamis  - 09:40-12:10  ( VCR-FIK-KB-1 )Kamis  - 13:00-15:30  ( FIKLAB-203 )</td>
+																		<td>1. Anis Fitri Nur Masruriyah, S.Kom., M.Kom.<br />
+2. Wildan Alrasyid, M.Si<br />
+3. Dr. Hengki Tamando Sihotang, S.Kom., M.Kom<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">64</th>
+									<td nowrap="nowrap">INF124103</td>
+									<td nowrap="nowrap">Statistika dan Probabilitas</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">D</td>
+									<td nowrap="nowrap" align="center">40 / 33</td>
+									<td align="center">3</td>
+									<td align="center">1</td>
+									<td nowrap="nowrap">Kamis  - 09:40-12:10  ( VCR-FIK-KB-1 )Kamis  - 13:00-15:30  ( FIK-201 )</td>
+																		<td>1. Dr. Nurul Chamidah, S.Kom., M.Kom.<br />
+2. Anis Fitri Nur Masruriyah, S.Kom., M.Kom.<br />
+3. Dr. Hengki Tamando Sihotang, S.Kom., M.Kom<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">65</th>
+									<td nowrap="nowrap">INF124103</td>
+									<td nowrap="nowrap">Statistika dan Probabilitas</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">E</td>
+									<td nowrap="nowrap" align="center">40 / 35</td>
+									<td align="center">3</td>
+									<td align="center">1</td>
+									<td nowrap="nowrap">Kamis  - 09:40-12:10  ( VCR-FIK-KB-1 )Kamis  - 13:00-15:30  ( FIK-401 )</td>
+																		<td>1. Wildan Alrasyid, M.Si<br />
+2. Dr. Nurul Chamidah, S.Kom., M.Kom.<br />
+3. Dr. Hengki Tamando Sihotang, S.Kom., M.Kom<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">66</th>
+									<td nowrap="nowrap">INF124103</td>
+									<td nowrap="nowrap">Statistika dan Probabilitas</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">PBI</td>
+									<td nowrap="nowrap" align="center">40 / 35</td>
+									<td align="center">3</td>
+									<td align="center">1</td>
+									<td nowrap="nowrap">Kamis  - 09:40-12:10  ( VCR-FIK-KB-1 )Kamis  - 09:40-12:10  ( FIKLAB-203 )</td>
+																		<td>1. Anis Fitri Nur Masruriyah, S.Kom., M.Kom.<br />
+2. Wildan Alrasyid, M.Si<br />
+3. Dr. Hengki Tamando Sihotang, S.Kom., M.Kom<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">67</th>
+									<td nowrap="nowrap">INF124209</td>
+									<td nowrap="nowrap">Etika Profesi Teknologi Informasi</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">A</td>
+									<td nowrap="nowrap" align="center">40 / 26</td>
+									<td align="center">2</td>
+									<td align="center">2</td>
+									<td nowrap="nowrap">Rabu   - 15:30-17:10  ( VCR-FIK-KK )</td>
+																		<td>1. Dr. Ridwan Raafi&#039;udin, M.Kom<br />
+2. Rido Zulfahmi, S.Kom., M.TI<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">68</th>
+									<td nowrap="nowrap">INF124209</td>
+									<td nowrap="nowrap">Etika Profesi Teknologi Informasi</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">B</td>
+									<td nowrap="nowrap" align="center">40 / 25</td>
+									<td align="center">2</td>
+									<td align="center">2</td>
+									<td nowrap="nowrap">Rabu   - 15:30-17:10  ( VCR-FIK-KK )</td>
+																		<td>1. Rido Zulfahmi, S.Kom., M.TI<br />
+2. Dr. Ridwan Raafi&#039;udin, M.Kom<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">69</th>
+									<td nowrap="nowrap">INF124310</td>
+									<td nowrap="nowrap">Interaksi Manusia dan Komputer</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">A</td>
+									<td nowrap="nowrap" align="center">40 / 35</td>
+									<td align="center">3</td>
+									<td align="center">3</td>
+									<td nowrap="nowrap">Selasa - 07:10-09:40  ( FIK-201 )Selasa - 07:10-09:40  ( VCR-FIK-KK )Kamis  - 15:30-18:00  ( VCR-FIK-KB-1 )</td>
+																		<td>1. Sanggi Bayu Ardika, S.Kom., M.Kom<br />
+2. I Wayan Rangga Pinastawa, S.Kom., M.Kom.<br />
+3. Dr. Susanto, M. Kom<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">70</th>
+									<td nowrap="nowrap">INF124310</td>
+									<td nowrap="nowrap">Interaksi Manusia dan Komputer</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">B</td>
+									<td nowrap="nowrap" align="center">40 / 33</td>
+									<td align="center">3</td>
+									<td align="center">3</td>
+									<td nowrap="nowrap">Rabu   - 13:00-15:30  ( VCR-FIK-KK )Kamis  - 15:30-18:00  ( VCR-FIK-KB-1 )</td>
+																		<td>1. Dr. Widya Cholil, M.I.T<br />
+2. Dr. Azim Zaliha Binti Abd Aziz<br />
+3. Dr. Susanto, M. Kom<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">71</th>
+									<td nowrap="nowrap">INF124310</td>
+									<td nowrap="nowrap">Interaksi Manusia dan Komputer</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">C</td>
+									<td nowrap="nowrap" align="center">40 / 32</td>
+									<td align="center">3</td>
+									<td align="center">3</td>
+									<td nowrap="nowrap">Senin  - 09:40-12:10  ( FIKLAB-303 )Rabu   - 13:00-15:30  ( VCR-FIK-KK )Kamis  - 15:30-18:00  ( VCR-FIK-KB-1 )</td>
+																		<td>1. I Wayan Rangga Pinastawa, S.Kom., M.Kom.<br />
+2. Sanggi Bayu Ardika, S.Kom., M.Kom<br />
+3. Dr. Susanto, M. Kom<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">72</th>
+									<td nowrap="nowrap">INF124310</td>
+									<td nowrap="nowrap">Interaksi Manusia dan Komputer</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">D</td>
+									<td nowrap="nowrap" align="center">40 / 34</td>
+									<td align="center">3</td>
+									<td align="center">3</td>
+									<td nowrap="nowrap">Kamis  - 07:10-09:40  ( FIKLAB-401 )Kamis  - 07:10-09:40  ( VCR-FIK-KK )Kamis  - 15:30-18:00  ( VCR-FIK-KB-1 )</td>
+																		<td>1. Kharisma Wiati Gusti, S.T, M.T.<br />
+2. Nur Hafifah Matondang, S.Kom, M.T.I.<br />
+3. Dr. Susanto, M. Kom<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">73</th>
+									<td nowrap="nowrap">INF124310</td>
+									<td nowrap="nowrap">Interaksi Manusia dan Komputer</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">E</td>
+									<td nowrap="nowrap" align="center">40 / 33</td>
+									<td align="center">3</td>
+									<td align="center">3</td>
+									<td nowrap="nowrap">Senin  - 07:10-09:40  ( FIKLAB-303 )Rabu   - 09:40-12:10  ( VCR-FIK-KK )Kamis  - 15:30-18:00  ( VCR-FIK-KB-1 )</td>
+																		<td>1. I Wayan Rangga Pinastawa, S.Kom., M.Kom.<br />
+2. Dr. Widya Cholil, M.I.T<br />
+3. Dr. Susanto, M. Kom<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">74</th>
+									<td nowrap="nowrap">INF124310</td>
+									<td nowrap="nowrap">Interaksi Manusia dan Komputer</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">F</td>
+									<td nowrap="nowrap" align="center">40 / 34</td>
+									<td align="center">3</td>
+									<td align="center">3</td>
+									<td nowrap="nowrap">Senin  - 07:10-09:40  ( FIKLAB-304 )Selasa - 09:40-12:10  ( VCR-FIK-KK )Kamis  - 15:30-18:00  ( VCR-FIK-KB-1 )</td>
+																		<td>1. Kharisma Wiati Gusti, S.T, M.T.<br />
+2. Bobby Suryo Prakoso, ST., M.Kom.<br />
+3. Dr. Susanto, M. Kom<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">75</th>
+									<td nowrap="nowrap">INF124302</td>
+									<td nowrap="nowrap">Jaringan Komputer</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">A</td>
+									<td nowrap="nowrap" align="center">40 / 40</td>
+									<td align="center">2</td>
+									<td align="center">3</td>
+									<td nowrap="nowrap">Kamis  - 07:10-08:50  ( VCR-FIK-KB-1 )Kamis  - 07:10-08:50  ( FIKLAB-301 )</td>
+																		<td>1. Dr. Indra Permana Solihin, M.Kom<br />
+2. Novi Trisman Hadi, S.Pd., M.Kom<br />
+3. Prof. Dr. Ir. Supriyanto, S.T., M.Sc., IPM<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">76</th>
+									<td nowrap="nowrap">INF124302</td>
+									<td nowrap="nowrap">Jaringan Komputer</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">B</td>
+									<td nowrap="nowrap" align="center">40 / 32</td>
+									<td align="center">2</td>
+									<td align="center">3</td>
+									<td nowrap="nowrap">Kamis  - 07:10-08:50  ( VCR-FIK-KB-1 )Kamis  - 07:10-08:50  ( FIKLAB-303 )</td>
+																		<td>1. Nurhuda Maulana, S.T., M.T.<br />
+2. Henki Bayu Seta, S.Kom., MTI.<br />
+3. Prof. Dr. Ir. Supriyanto, S.T., M.Sc., IPM<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">77</th>
+									<td nowrap="nowrap">INF124302</td>
+									<td nowrap="nowrap">Jaringan Komputer</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">C</td>
+									<td nowrap="nowrap" align="center">40 / 32</td>
+									<td align="center">2</td>
+									<td align="center">3</td>
+									<td nowrap="nowrap">Kamis  - 07:10-08:50  ( VCR-FIK-KB-1 )Kamis  - 07:10-08:50  ( FIKLAB-201 )</td>
+																		<td>1. Henki Bayu Seta, S.Kom., MTI.<br />
+2. Nurhuda Maulana, S.T., M.T.<br />
+3. Prof. Dr. Ir. Supriyanto, S.T., M.Sc., IPM<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">78</th>
+									<td nowrap="nowrap">INF124302</td>
+									<td nowrap="nowrap">Jaringan Komputer</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">D</td>
+									<td nowrap="nowrap" align="center">40 / 33</td>
+									<td align="center">2</td>
+									<td align="center">3</td>
+									<td nowrap="nowrap">Kamis  - 07:10-08:50  ( VCR-FIK-KB-1 )Kamis  - 09:40-11:20  ( FIKLAB-301 )</td>
+																		<td>1. Nurhuda Maulana, S.T., M.T.<br />
+2. Henki Bayu Seta, S.Kom., MTI.<br />
+3. Prof. Dr. Ir. Supriyanto, S.T., M.Sc., IPM<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">79</th>
+									<td nowrap="nowrap">INF124302</td>
+									<td nowrap="nowrap">Jaringan Komputer</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">E</td>
+									<td nowrap="nowrap" align="center">40 / 33</td>
+									<td align="center">2</td>
+									<td align="center">3</td>
+									<td nowrap="nowrap">Kamis  - 07:10-08:50  ( VCR-FIK-KB-1 )Kamis  - 09:40-11:20  ( FIKLAB-303 )</td>
+																		<td>1. Novi Trisman Hadi, S.Pd., M.Kom<br />
+2. Dr. Indra Permana Solihin, M.Kom<br />
+3. Prof. Dr. Ir. Supriyanto, S.T., M.Sc., IPM<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">80</th>
+									<td nowrap="nowrap">INF124302</td>
+									<td nowrap="nowrap">Jaringan Komputer</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">F</td>
+									<td nowrap="nowrap" align="center">40 / 34</td>
+									<td align="center">2</td>
+									<td align="center">3</td>
+									<td nowrap="nowrap">Kamis  - 07:10-08:50  ( VCR-FIK-KB-1 )Kamis  - 13:00-14:40  ( FIKLAB-201 )</td>
+																		<td>1. Henki Bayu Seta, S.Kom., MTI.<br />
+2. Nurhuda Maulana, S.T., M.T.<br />
+3. Prof. Dr. Ir. Supriyanto, S.T., M.Sc., IPM<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">81</th>
+									<td nowrap="nowrap">INF124311</td>
+									<td nowrap="nowrap">Keamanan Siber (CE.1)</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">A</td>
+									<td nowrap="nowrap" align="center">45 / 43</td>
+									<td align="center">3</td>
+									<td align="center">3</td>
+									<td nowrap="nowrap">Selasa - 13:00-15:30  ( FIKLAB-202 )</td>
+																		<td>1. Dr. Widya Cholil, M.I.T<br />
+2. Henki Bayu Seta, S.Kom., MTI.<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">82</th>
+									<td nowrap="nowrap">INF124311</td>
+									<td nowrap="nowrap">Keamanan Siber (CE.1)</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">B</td>
+									<td nowrap="nowrap" align="center">46 / 45</td>
+									<td align="center">3</td>
+									<td align="center">3</td>
+									<td nowrap="nowrap">Selasa - 13:00-15:30  ( FIK-201 )</td>
+																		<td>1. Hamonangan Kinantan Prabu, M.T.<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">83</th>
+									<td nowrap="nowrap">INF124307</td>
+									<td nowrap="nowrap">Kompleksitas Algoritma</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">A</td>
+									<td nowrap="nowrap" align="center">40 / 40</td>
+									<td align="center">3</td>
+									<td align="center">3</td>
+									<td nowrap="nowrap">Rabu   - 09:40-12:10  ( VCR-FIK-KB-1 )Rabu   - 09:40-12:10  ( FIK-303 )</td>
+																		<td>1. Dr. Mayanda Mega Santoni, S.Kom., M.Kom.<br />
+2. Dr. Hengki Tamando Sihotang, S.Kom., M.Kom<br />
+3. Dr. Susanto, M. Kom<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">84</th>
+									<td nowrap="nowrap">INF124307</td>
+									<td nowrap="nowrap">Kompleksitas Algoritma</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">B</td>
+									<td nowrap="nowrap" align="center">40 / 32</td>
+									<td align="center">3</td>
+									<td align="center">3</td>
+									<td nowrap="nowrap">Rabu   - 09:40-12:10  ( VCR-FIK-KB-1 )Rabu   - 09:40-12:10  ( FIK-302 )</td>
+																		<td>1. Anis Fitri Nur Masruriyah, S.Kom., M.Kom.<br />
+2. Dr. Mayanda Mega Santoni, S.Kom., M.Kom.<br />
+3. Dr. Susanto, M. Kom<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">85</th>
+									<td nowrap="nowrap">INF124307</td>
+									<td nowrap="nowrap">Kompleksitas Algoritma</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">C</td>
+									<td nowrap="nowrap" align="center">40 / 33</td>
+									<td align="center">3</td>
+									<td align="center">3</td>
+									<td nowrap="nowrap">Rabu   - 09:40-12:10  ( VCR-FIK-KB-1 )Rabu   - 09:40-12:10  ( FIK-401 )</td>
+																		<td>1. Dr. Hengki Tamando Sihotang, S.Kom., M.Kom<br />
+2. Anis Fitri Nur Masruriyah, S.Kom., M.Kom.<br />
+3. Dr. Susanto, M. Kom<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">86</th>
+									<td nowrap="nowrap">INF124307</td>
+									<td nowrap="nowrap">Kompleksitas Algoritma</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">D</td>
+									<td nowrap="nowrap" align="center">40 / 33</td>
+									<td align="center">3</td>
+									<td align="center">3</td>
+									<td nowrap="nowrap">Rabu   - 09:40-12:10  ( VCR-FIK-KB-1 )Rabu   - 13:00-15:30  ( FIK-301 )</td>
+																		<td>1. Dr. Mayanda Mega Santoni, S.Kom., M.Kom.<br />
+2. Dr. Hengki Tamando Sihotang, S.Kom., M.Kom<br />
+3. Dr. Susanto, M. Kom<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">87</th>
+									<td nowrap="nowrap">INF124307</td>
+									<td nowrap="nowrap">Kompleksitas Algoritma</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">E</td>
+									<td nowrap="nowrap" align="center">40 / 35</td>
+									<td align="center">3</td>
+									<td align="center">3</td>
+									<td nowrap="nowrap">Rabu   - 09:40-12:10  ( VCR-FIK-KB-1 )Rabu   - 13:00-15:30  ( FIK-203 )</td>
+																		<td>1. Anis Fitri Nur Masruriyah, S.Kom., M.Kom.<br />
+2. Dr. Mayanda Mega Santoni, S.Kom., M.Kom.<br />
+3. Dr. Susanto, M. Kom<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">88</th>
+									<td nowrap="nowrap">INF124307</td>
+									<td nowrap="nowrap">Kompleksitas Algoritma</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">F</td>
+									<td nowrap="nowrap" align="center">40 / 33</td>
+									<td align="center">3</td>
+									<td align="center">3</td>
+									<td nowrap="nowrap">Rabu   - 09:40-12:10  ( VCR-FIK-KB-1 )Rabu   - 13:00-15:30  ( FIK-302 )</td>
+																		<td>1. Dr. Hengki Tamando Sihotang, S.Kom., M.Kom<br />
+2. Anis Fitri Nur Masruriyah, S.Kom., M.Kom.<br />
+3. Dr. Susanto, M. Kom<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">89</th>
+									<td nowrap="nowrap">INF124313</td>
+									<td nowrap="nowrap">Komputasi Awan (NE.1)</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">A</td>
+									<td nowrap="nowrap" align="center">40 / 23</td>
+									<td align="center">3</td>
+									<td align="center">3</td>
+									<td nowrap="nowrap">Selasa - 15:30-18:00  ( FIK-201 )</td>
+																		<td>1. Hamonangan Kinantan Prabu, M.T.<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">90</th>
+									<td nowrap="nowrap">INF124304</td>
+									<td nowrap="nowrap">Manajemen Proyek Perangkat Lunak</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">A</td>
+									<td nowrap="nowrap" align="center">40 / 36</td>
+									<td align="center">3</td>
+									<td align="center">3</td>
+									<td nowrap="nowrap">Rabu   - 07:10-09:40  ( VCR-FIK-KB-1 )Rabu   - 07:10-09:40  ( FIKLAB-304 )</td>
+																		<td>1. Dr. Widya Cholil, M.I.T<br />
+2. Dr. Indra Permana Solihin, M.Kom<br />
+3. Dr. Tjahjanto, S.Kom., M.M.<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">91</th>
+									<td nowrap="nowrap">INF124304</td>
+									<td nowrap="nowrap">Manajemen Proyek Perangkat Lunak</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">B</td>
+									<td nowrap="nowrap" align="center">40 / 32</td>
+									<td align="center">3</td>
+									<td align="center">3</td>
+									<td nowrap="nowrap">Rabu   - 07:10-09:40  ( VCR-FIK-KB-1 )Senin  - 15:30-18:00  ( FIKLAB-302 )</td>
+																		<td>1. Dr. Noor Falih, S.Kom., M.T.<br />
+2. Dr. Widya Cholil, M.I.T<br />
+3. Dr. Tjahjanto, S.Kom., M.M.<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">92</th>
+									<td nowrap="nowrap">INF124304</td>
+									<td nowrap="nowrap">Manajemen Proyek Perangkat Lunak</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">C</td>
+									<td nowrap="nowrap" align="center">40 / 32</td>
+									<td align="center">3</td>
+									<td align="center">3</td>
+									<td nowrap="nowrap">Rabu   - 07:10-09:40  ( VCR-FIK-KB-1 )Rabu   - 07:10-09:40  ( FIKLAB-401 )</td>
+																		<td>1. Dr. Indra Permana Solihin, M.Kom<br />
+2. Dr. Noor Falih, S.Kom., M.T.<br />
+3. Dr. Tjahjanto, S.Kom., M.M.<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">93</th>
+									<td nowrap="nowrap">INF124304</td>
+									<td nowrap="nowrap">Manajemen Proyek Perangkat Lunak</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">D</td>
+									<td nowrap="nowrap" align="center">40 / 33</td>
+									<td align="center">3</td>
+									<td align="center">3</td>
+									<td nowrap="nowrap">Rabu   - 07:10-09:40  ( VCR-FIK-KB-1 )Jumat  - 08:00-10:30  ( FIKLAB-304 )</td>
+																		<td>1. Dr. Widya Cholil, M.I.T<br />
+2. Dr. Ridwan Raafi&#039;udin, M.Kom<br />
+3. Dr. Tjahjanto, S.Kom., M.M.<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">94</th>
+									<td nowrap="nowrap">INF124304</td>
+									<td nowrap="nowrap">Manajemen Proyek Perangkat Lunak</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">E</td>
+									<td nowrap="nowrap" align="center">40 / 33</td>
+									<td align="center">3</td>
+									<td align="center">3</td>
+									<td nowrap="nowrap">Rabu   - 07:10-09:40  ( VCR-FIK-KB-1 )Senin  - 13:00-15:30  ( FIKLAB-301 )</td>
+																		<td>1. Dr. Noor Falih, S.Kom., M.T.<br />
+2. Neny Rosmawarni, S.Kom., M.Kom<br />
+3. Dr. Tjahjanto, S.Kom., M.M.<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">95</th>
+									<td nowrap="nowrap">INF124304</td>
+									<td nowrap="nowrap">Manajemen Proyek Perangkat Lunak</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">F</td>
+									<td nowrap="nowrap" align="center">40 / 34</td>
+									<td align="center">3</td>
+									<td align="center">3</td>
+									<td nowrap="nowrap">Rabu   - 07:10-09:40  ( VCR-FIK-KB-1 )Jumat  - 08:00-10:30  ( FIKLAB-401 )</td>
+																		<td>1. Neny Rosmawarni, S.Kom., M.Kom<br />
+2. Dr. Noor Falih, S.Kom., M.T.<br />
+3. Dr. Tjahjanto, S.Kom., M.M.<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">96</th>
+									<td nowrap="nowrap">INF124301</td>
+									<td nowrap="nowrap">Metode Penelitian</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">A</td>
+									<td nowrap="nowrap" align="center">40 / 38</td>
+									<td align="center">3</td>
+									<td align="center">3</td>
+									<td nowrap="nowrap">Senin  - 13:00-15:30  ( FIK-301 )</td>
+																		<td>1. Dr. Desta Sandya Prasvita, M.Kom<br />
+2. Nurul Afifah Arifuddin, S.Pd., M.T<br />
+3. Dr. Widya Cholil, M.I.T<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">97</th>
+									<td nowrap="nowrap">INF124301</td>
+									<td nowrap="nowrap">Metode Penelitian</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">B</td>
+									<td nowrap="nowrap" align="center">40 / 32</td>
+									<td align="center">3</td>
+									<td align="center">3</td>
+									<td nowrap="nowrap">Senin  - 13:00-15:30  ( FIK-302 )</td>
+																		<td>1. Dr. Indra Permana Solihin, M.Kom<br />
+2. Dr. Ridwan Raafi&#039;udin, M.Kom<br />
+3. Dr. Widya Cholil, M.I.T<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">98</th>
+									<td nowrap="nowrap">INF124301</td>
+									<td nowrap="nowrap">Metode Penelitian</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">C</td>
+									<td nowrap="nowrap" align="center">40 / 32</td>
+									<td align="center">3</td>
+									<td align="center">3</td>
+									<td nowrap="nowrap">Senin  - 13:00-15:30  ( FIK-303 )</td>
+																		<td>1. Nurul Afifah Arifuddin, S.Pd., M.T<br />
+2. Dr. Desta Sandya Prasvita, M.Kom<br />
+3. Dr. Widya Cholil, M.I.T<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">99</th>
+									<td nowrap="nowrap">INF124301</td>
+									<td nowrap="nowrap">Metode Penelitian</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">D</td>
+									<td nowrap="nowrap" align="center">40 / 34</td>
+									<td align="center">3</td>
+									<td align="center">3</td>
+									<td nowrap="nowrap">Senin  - 15:30-18:00  ( FIK-202 )</td>
+																		<td>1. Dr. Desta Sandya Prasvita, M.Kom<br />
+2. Nurul Afifah Arifuddin, S.Pd., M.T<br />
+3. Dr. Widya Cholil, M.I.T<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">100</th>
+									<td nowrap="nowrap">INF124301</td>
+									<td nowrap="nowrap">Metode Penelitian</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">E</td>
+									<td nowrap="nowrap" align="center">40 / 34</td>
+									<td align="center">3</td>
+									<td align="center">3</td>
+									<td nowrap="nowrap">Senin  - 15:30-18:00  ( FIKLAB-202 )</td>
+																		<td>1. Dr. Ridwan Raafi&#039;udin, M.Kom<br />
+2. Dr. Indra Permana Solihin, M.Kom<br />
+3. Dr. Widya Cholil, M.I.T<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">101</th>
+									<td nowrap="nowrap">INF124301</td>
+									<td nowrap="nowrap">Metode Penelitian</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">F</td>
+									<td nowrap="nowrap" align="center">40 / 34</td>
+									<td align="center">3</td>
+									<td align="center">3</td>
+									<td nowrap="nowrap">Senin  - 15:30-18:00  ( FIKLAB-203 )</td>
+																		<td>1. Nurul Afifah Arifuddin, S.Pd., M.T<br />
+2. Dr. Desta Sandya Prasvita, M.Kom<br />
+3. Dr. Widya Cholil, M.I.T<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">102</th>
+									<td nowrap="nowrap">INF124308</td>
+									<td nowrap="nowrap">Pemrograman Berorientasi Objek</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">A</td>
+									<td nowrap="nowrap" align="center">40 / 34</td>
+									<td align="center">2</td>
+									<td align="center">3</td>
+									<td nowrap="nowrap">Jumat  - 08:00-09:40  ( FIKLAB-201 )Jumat  - 13:30-15:10  ( VCR-FIK-KB-1 )</td>
+																		<td>1. Dr. Desta Sandya Prasvita, M.Kom<br />
+2. Ichsan Mardani, S.Kom., MSc.<br />
+3. Dr. Tjahjanto, S.Kom., M.M.<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">103</th>
+									<td nowrap="nowrap">INF124308</td>
+									<td nowrap="nowrap">Pemrograman Berorientasi Objek</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">B</td>
+									<td nowrap="nowrap" align="center">40 / 32</td>
+									<td align="center">2</td>
+									<td align="center">3</td>
+									<td nowrap="nowrap">Jumat  - 08:00-09:40  ( FIKLAB-302 )Jumat  - 13:30-15:10  ( VCR-FIK-KB-1 )</td>
+																		<td>1. Dr. Noor Falih, S.Kom., M.T.<br />
+2. Dr. Desta Sandya Prasvita, M.Kom<br />
+3. Dr. Tjahjanto, S.Kom., M.M.<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">104</th>
+									<td nowrap="nowrap">INF124308</td>
+									<td nowrap="nowrap">Pemrograman Berorientasi Objek</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">C</td>
+									<td nowrap="nowrap" align="center">40 / 32</td>
+									<td align="center">2</td>
+									<td align="center">3</td>
+									<td nowrap="nowrap">Jumat  - 08:00-09:40  ( FIKLAB-301 )Jumat  - 13:30-15:10  ( VCR-FIK-KB-1 )</td>
+																		<td>1. Ichsan Mardani, S.Kom., MSc.<br />
+2. Dr. Noor Falih, S.Kom., M.T.<br />
+3. Dr. Tjahjanto, S.Kom., M.M.<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">105</th>
+									<td nowrap="nowrap">INF124308</td>
+									<td nowrap="nowrap">Pemrograman Berorientasi Objek</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">D</td>
+									<td nowrap="nowrap" align="center">40 / 33</td>
+									<td align="center">2</td>
+									<td align="center">3</td>
+									<td nowrap="nowrap">Jumat  - 13:30-15:10  ( VCR-FIK-KB-1 )Jumat  - 13:30-15:10  ( FIKLAB-201 )</td>
+																		<td>1. Dr. Desta Sandya Prasvita, M.Kom<br />
+2. Ichsan Mardani, S.Kom., MSc.<br />
+3. Dr. Tjahjanto, S.Kom., M.M.<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">106</th>
+									<td nowrap="nowrap">INF124308</td>
+									<td nowrap="nowrap">Pemrograman Berorientasi Objek</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">E</td>
+									<td nowrap="nowrap" align="center">40 / 33</td>
+									<td align="center">2</td>
+									<td align="center">3</td>
+									<td nowrap="nowrap">Jumat  - 13:30-15:10  ( VCR-FIK-KB-1 )Jumat  - 13:30-15:10  ( FIKLAB-302 )</td>
+																		<td>1. Dr. Noor Falih, S.Kom., M.T.<br />
+2. Dr. Desta Sandya Prasvita, M.Kom<br />
+3. Dr. Tjahjanto, S.Kom., M.M.<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">107</th>
+									<td nowrap="nowrap">INF124308</td>
+									<td nowrap="nowrap">Pemrograman Berorientasi Objek</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">F</td>
+									<td nowrap="nowrap" align="center">40 / 34</td>
+									<td align="center">2</td>
+									<td align="center">3</td>
+									<td nowrap="nowrap">Jumat  - 13:30-15:10  ( VCR-FIK-KB-1 )Jumat  - 13:30-15:10  ( FIKLAB-301 )</td>
+																		<td>1. Ichsan Mardani, S.Kom., MSc.<br />
+2. Dr. Noor Falih, S.Kom., M.T.<br />
+3. Dr. Tjahjanto, S.Kom., M.M.<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">108</th>
+									<td nowrap="nowrap">INF124303</td>
+									<td nowrap="nowrap">Praktikum Jaringan Komputer</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">A</td>
+									<td nowrap="nowrap" align="center">40 / 40</td>
+									<td align="center">1</td>
+									<td align="center">3</td>
+									<td nowrap="nowrap">Kamis  - 08:50-09:40  ( FIKLAB-301 )</td>
+																		<td>1. Dr. Indra Permana Solihin, M.Kom<br />
+2. Novi Trisman Hadi, S.Pd., M.Kom<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">109</th>
+									<td nowrap="nowrap">INF124303</td>
+									<td nowrap="nowrap">Praktikum Jaringan Komputer</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">B</td>
+									<td nowrap="nowrap" align="center">40 / 32</td>
+									<td align="center">1</td>
+									<td align="center">3</td>
+									<td nowrap="nowrap">Kamis  - 08:50-09:40  ( FIKLAB-303 )</td>
+																		<td>1. Nurhuda Maulana, S.T., M.T.<br />
+2. Henki Bayu Seta, S.Kom., MTI.<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">110</th>
+									<td nowrap="nowrap">INF124303</td>
+									<td nowrap="nowrap">Praktikum Jaringan Komputer</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">C</td>
+									<td nowrap="nowrap" align="center">40 / 33</td>
+									<td align="center">1</td>
+									<td align="center">3</td>
+									<td nowrap="nowrap">Kamis  - 08:50-09:40  ( FIKLAB-201 )</td>
+																		<td>1. Henki Bayu Seta, S.Kom., MTI.<br />
+2. Nurhuda Maulana, S.T., M.T.<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">111</th>
+									<td nowrap="nowrap">INF124303</td>
+									<td nowrap="nowrap">Praktikum Jaringan Komputer</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">D</td>
+									<td nowrap="nowrap" align="center">40 / 33</td>
+									<td align="center">1</td>
+									<td align="center">3</td>
+									<td nowrap="nowrap">Kamis  - 11:20-12:10  ( FIKLAB-301 )</td>
+																		<td>1. Nurhuda Maulana, S.T., M.T.<br />
+2. Henki Bayu Seta, S.Kom., MTI.<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">112</th>
+									<td nowrap="nowrap">INF124303</td>
+									<td nowrap="nowrap">Praktikum Jaringan Komputer</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">E</td>
+									<td nowrap="nowrap" align="center">40 / 34</td>
+									<td align="center">1</td>
+									<td align="center">3</td>
+									<td nowrap="nowrap">Kamis  - 11:20-12:10  ( FIKLAB-303 )</td>
+																		<td>1. Novi Trisman Hadi, S.Pd., M.Kom<br />
+2. Dr. Indra Permana Solihin, M.Kom<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">113</th>
+									<td nowrap="nowrap">INF124303</td>
+									<td nowrap="nowrap">Praktikum Jaringan Komputer</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">F</td>
+									<td nowrap="nowrap" align="center">40 / 34</td>
+									<td align="center">1</td>
+									<td align="center">3</td>
+									<td nowrap="nowrap">Kamis  - 14:40-15:30  ( FIKLAB-201 )</td>
+																		<td>1. Henki Bayu Seta, S.Kom., MTI.<br />
+2. Nurhuda Maulana, S.T., M.T.<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">114</th>
+									<td nowrap="nowrap">INF124309</td>
+									<td nowrap="nowrap">Praktikum Pemrograman Berorientasi Objek</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">A</td>
+									<td nowrap="nowrap" align="center">40 / 33</td>
+									<td align="center">1</td>
+									<td align="center">3</td>
+									<td nowrap="nowrap">Jumat  - 09:40-10:30  ( FIKLAB-201 )</td>
+																		<td>1. Dr. Desta Sandya Prasvita, M.Kom<br />
+2. Ichsan Mardani, S.Kom., MSc.<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">115</th>
+									<td nowrap="nowrap">INF124309</td>
+									<td nowrap="nowrap">Praktikum Pemrograman Berorientasi Objek</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">B</td>
+									<td nowrap="nowrap" align="center">40 / 32</td>
+									<td align="center">1</td>
+									<td align="center">3</td>
+									<td nowrap="nowrap">Jumat  - 09:40-10:30  ( FIKLAB-302 )</td>
+																		<td>1. Dr. Noor Falih, S.Kom., M.T.<br />
+2. Dr. Desta Sandya Prasvita, M.Kom<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">116</th>
+									<td nowrap="nowrap">INF124309</td>
+									<td nowrap="nowrap">Praktikum Pemrograman Berorientasi Objek</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">C</td>
+									<td nowrap="nowrap" align="center">40 / 32</td>
+									<td align="center">1</td>
+									<td align="center">3</td>
+									<td nowrap="nowrap">Jumat  - 09:40-10:30  ( FIKLAB-301 )</td>
+																		<td>1. Ichsan Mardani, S.Kom., MSc.<br />
+2. Dr. Noor Falih, S.Kom., M.T.<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">117</th>
+									<td nowrap="nowrap">INF124309</td>
+									<td nowrap="nowrap">Praktikum Pemrograman Berorientasi Objek</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">D</td>
+									<td nowrap="nowrap" align="center">40 / 33</td>
+									<td align="center">1</td>
+									<td align="center">3</td>
+									<td nowrap="nowrap">Jumat  - 15:10-16:00  ( FIKLAB-201 )</td>
+																		<td>1. Dr. Desta Sandya Prasvita, M.Kom<br />
+2. Ichsan Mardani, S.Kom., MSc.<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">118</th>
+									<td nowrap="nowrap">INF124309</td>
+									<td nowrap="nowrap">Praktikum Pemrograman Berorientasi Objek</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">E</td>
+									<td nowrap="nowrap" align="center">40 / 33</td>
+									<td align="center">1</td>
+									<td align="center">3</td>
+									<td nowrap="nowrap">Jumat  - 15:10-16:00  ( FIKLAB-302 )</td>
+																		<td>1. Dr. Noor Falih, S.Kom., M.T.<br />
+2. Dr. Desta Sandya Prasvita, M.Kom<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">119</th>
+									<td nowrap="nowrap">INF124309</td>
+									<td nowrap="nowrap">Praktikum Pemrograman Berorientasi Objek</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">F</td>
+									<td nowrap="nowrap" align="center">40 / 34</td>
+									<td align="center">1</td>
+									<td align="center">3</td>
+									<td nowrap="nowrap">Jumat  - 15:10-16:00  ( FIKLAB-301 )</td>
+																		<td>1. Ichsan Mardani, S.Kom., MSc.<br />
+2. Dr. Noor Falih, S.Kom., M.T.<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">120</th>
+									<td nowrap="nowrap">INF124306</td>
+									<td nowrap="nowrap">Praktikum Sistem Operasi</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">A</td>
+									<td nowrap="nowrap" align="center">40 / 36</td>
+									<td align="center">1</td>
+									<td align="center">3</td>
+									<td nowrap="nowrap">Selasa - 11:20-12:10  ( FIKLAB-301 )</td>
+																		<td>1. I Wayan Rangga Pinastawa, S.Kom., M.Kom.<br />
+2. Dr. Didit Widiyanto, S.Kom., M.Si.<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">121</th>
+									<td nowrap="nowrap">INF124306</td>
+									<td nowrap="nowrap">Praktikum Sistem Operasi</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">B</td>
+									<td nowrap="nowrap" align="center">40 / 32</td>
+									<td align="center">1</td>
+									<td align="center">3</td>
+									<td nowrap="nowrap">Selasa - 11:20-12:10  ( FIKLAB-302 )</td>
+																		<td>1. Nurhuda Maulana, S.T., M.T.<br />
+2. I Wayan Rangga Pinastawa, S.Kom., M.Kom.<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">122</th>
+									<td nowrap="nowrap">INF124306</td>
+									<td nowrap="nowrap">Praktikum Sistem Operasi</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">C</td>
+									<td nowrap="nowrap" align="center">40 / 32</td>
+									<td align="center">1</td>
+									<td align="center">3</td>
+									<td nowrap="nowrap">Selasa - 11:20-12:10  ( FIKLAB-303 )</td>
+																		<td>1. Dr. Didit Widiyanto, S.Kom., M.Si.<br />
+2. Nurhuda Maulana, S.T., M.T.<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">123</th>
+									<td nowrap="nowrap">INF124306</td>
+									<td nowrap="nowrap">Praktikum Sistem Operasi</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">D</td>
+									<td nowrap="nowrap" align="center">40 / 33</td>
+									<td align="center">1</td>
+									<td align="center">3</td>
+									<td nowrap="nowrap">Selasa - 08:50-09:40  ( FIKLAB-301 )</td>
+																		<td>1. I Wayan Rangga Pinastawa, S.Kom., M.Kom.<br />
+2. Dr. Didit Widiyanto, S.Kom., M.Si.<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">124</th>
+									<td nowrap="nowrap">INF124306</td>
+									<td nowrap="nowrap">Praktikum Sistem Operasi</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">E</td>
+									<td nowrap="nowrap" align="center">40 / 34</td>
+									<td align="center">1</td>
+									<td align="center">3</td>
+									<td nowrap="nowrap">Selasa - 08:50-09:40  ( FIKLAB-302 )</td>
+																		<td>1. Nurhuda Maulana, S.T., M.T.<br />
+2. I Wayan Rangga Pinastawa, S.Kom., M.Kom.<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">125</th>
+									<td nowrap="nowrap">INF124306</td>
+									<td nowrap="nowrap">Praktikum Sistem Operasi</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">F</td>
+									<td nowrap="nowrap" align="center">40 / 34</td>
+									<td align="center">1</td>
+									<td align="center">3</td>
+									<td nowrap="nowrap">Selasa - 08:50-09:40  ( FIKLAB-303 )</td>
+																		<td>1. Dr. Didit Widiyanto, S.Kom., M.Si.<br />
+2. Nurhuda Maulana, S.T., M.T.<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">126</th>
+									<td nowrap="nowrap">INF124312</td>
+									<td nowrap="nowrap">Realitas Virtual dan Realitas Augmentasi (SE.1)</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">A</td>
+									<td nowrap="nowrap" align="center">40 / 36</td>
+									<td align="center">3</td>
+									<td align="center">3</td>
+									<td nowrap="nowrap">Kamis  - 15:30-18:00  ( FIKLAB-303 )</td>
+																		<td>1. Muhammad Panji Muslim, S.Pd., M.Kom<br />
+2. Dr. Ridwan Raafi&#039;udin, M.Kom<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">127</th>
+									<td nowrap="nowrap">INF124312</td>
+									<td nowrap="nowrap">Realitas Virtual dan Realitas Augmentasi (SE.1)</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">B</td>
+									<td nowrap="nowrap" align="center">40 / 38</td>
+									<td align="center">3</td>
+									<td align="center">3</td>
+									<td nowrap="nowrap">Kamis  - 15:30-18:00  ( FIKLAB-402 )</td>
+																		<td>1. Dr. Ridwan Raafi&#039;udin, M.Kom<br />
+2. Galih Prakoso Rizky A, MMSI.<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">128</th>
+									<td nowrap="nowrap">INF124312</td>
+									<td nowrap="nowrap">Realitas Virtual dan Realitas Augmentasi (SE.1)</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">C</td>
+									<td nowrap="nowrap" align="center">40 / 31</td>
+									<td align="center">3</td>
+									<td align="center">3</td>
+									<td nowrap="nowrap">Senin  - 15:30-18:00  ( FIKLAB-303 )</td>
+																		<td>1. Galih Prakoso Rizky A, MMSI.<br />
+2. Muhammad Panji Muslim, S.Pd., M.Kom<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">129</th>
+									<td nowrap="nowrap">INF124305</td>
+									<td nowrap="nowrap">Sistem Operasi</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">A</td>
+									<td nowrap="nowrap" align="center">40 / 37</td>
+									<td align="center">2</td>
+									<td align="center">3</td>
+									<td nowrap="nowrap">Selasa - 07:10-08:50  ( VCR-FIK-KB-1 )Selasa - 09:40-11:20  ( FIKLAB-301 )</td>
+																		<td>1. I Wayan Rangga Pinastawa, S.Kom., M.Kom.<br />
+2. Dr. Didit Widiyanto, S.Kom., M.Si.<br />
+3. Dr. Indra Permana Solihin, M.Kom<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">130</th>
+									<td nowrap="nowrap">INF124305</td>
+									<td nowrap="nowrap">Sistem Operasi</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">B</td>
+									<td nowrap="nowrap" align="center">40 / 32</td>
+									<td align="center">2</td>
+									<td align="center">3</td>
+									<td nowrap="nowrap">Selasa - 07:10-08:50  ( VCR-FIK-KB-1 )Selasa - 09:40-11:20  ( FIKLAB-302 )</td>
+																		<td>1. Nurhuda Maulana, S.T., M.T.<br />
+2. I Wayan Rangga Pinastawa, S.Kom., M.Kom.<br />
+3. Dr. Indra Permana Solihin, M.Kom<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">131</th>
+									<td nowrap="nowrap">INF124305</td>
+									<td nowrap="nowrap">Sistem Operasi</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">C</td>
+									<td nowrap="nowrap" align="center">40 / 32</td>
+									<td align="center">2</td>
+									<td align="center">3</td>
+									<td nowrap="nowrap">Selasa - 07:10-08:50  ( VCR-FIK-KB-1 )Selasa - 09:40-11:20  ( FIKLAB-303 )</td>
+																		<td>1. Dr. Didit Widiyanto, S.Kom., M.Si.<br />
+2. Nurhuda Maulana, S.T., M.T.<br />
+3. Dr. Indra Permana Solihin, M.Kom<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">132</th>
+									<td nowrap="nowrap">INF124305</td>
+									<td nowrap="nowrap">Sistem Operasi</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">D</td>
+									<td nowrap="nowrap" align="center">40 / 33</td>
+									<td align="center">2</td>
+									<td align="center">3</td>
+									<td nowrap="nowrap">Selasa - 07:10-08:50  ( VCR-FIK-KB-1 )Selasa - 07:10-08:50  ( FIKLAB-301 )</td>
+																		<td>1. I Wayan Rangga Pinastawa, S.Kom., M.Kom.<br />
+2. Dr. Didit Widiyanto, S.Kom., M.Si.<br />
+3. Dr. Indra Permana Solihin, M.Kom<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">133</th>
+									<td nowrap="nowrap">INF124305</td>
+									<td nowrap="nowrap">Sistem Operasi</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">E</td>
+									<td nowrap="nowrap" align="center">40 / 34</td>
+									<td align="center">2</td>
+									<td align="center">3</td>
+									<td nowrap="nowrap">Selasa - 07:10-08:50  ( VCR-FIK-KB-1 )Selasa - 07:10-08:50  ( FIKLAB-302 )</td>
+																		<td>1. Nurhuda Maulana, S.T., M.T.<br />
+2. I Wayan Rangga Pinastawa, S.Kom., M.Kom.<br />
+3. Dr. Indra Permana Solihin, M.Kom<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">134</th>
+									<td nowrap="nowrap">INF124305</td>
+									<td nowrap="nowrap">Sistem Operasi</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">F</td>
+									<td nowrap="nowrap" align="center">40 / 34</td>
+									<td align="center">2</td>
+									<td align="center">3</td>
+									<td nowrap="nowrap">Selasa - 07:10-08:50  ( VCR-FIK-KB-1 )Selasa - 07:10-08:50  ( FIKLAB-303 )</td>
+																		<td>1. Dr. Didit Widiyanto, S.Kom., M.Si.<br />
+2. Nurhuda Maulana, S.T., M.T.<br />
+3. Dr. Indra Permana Solihin, M.Kom<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">135</th>
+									<td nowrap="nowrap">INF124406</td>
+									<td nowrap="nowrap">Kecerdasan Buatan</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">B</td>
+									<td nowrap="nowrap" align="center">40 / 39</td>
+									<td align="center">3</td>
+									<td align="center">4</td>
+									<td nowrap="nowrap">Jumat  - 13:30-16:00  ( FIKLAB-403 )</td>
+																		<td>1. Anis Fitri Nur Masruriyah, S.Kom., M.Kom.<br />
+2. Dr. Nurul Chamidah, S.Kom., M.Kom.<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">136</th>
+									<td nowrap="nowrap">INF124501</td>
+									<td nowrap="nowrap">Analisis dan Desain Perangkat Lunak</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">A</td>
+									<td nowrap="nowrap" align="center">40 / 39</td>
+									<td align="center">3</td>
+									<td align="center">5</td>
+									<td nowrap="nowrap">Rabu   - 13:00-15:30  ( VCR-FIK-KK )</td>
+																		<td>1. Kharisma Wiati Gusti, S.T, M.T.<br />
+2. Sanggi Bayu Ardika, S.Kom., M.Kom<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">137</th>
+									<td nowrap="nowrap">INF124501</td>
+									<td nowrap="nowrap">Analisis dan Desain Perangkat Lunak</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">B</td>
+									<td nowrap="nowrap" align="center">40 / 38</td>
+									<td align="center">3</td>
+									<td align="center">5</td>
+									<td nowrap="nowrap">Jumat  - 08:50-11:20  ( VCR-FIK-KK )</td>
+																		<td>1. Kharisma Wiati Gusti, S.T, M.T.<br />
+2. Sanggi Bayu Ardika, S.Kom., M.Kom<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">138</th>
+									<td nowrap="nowrap">INF124504</td>
+									<td nowrap="nowrap">Bahasa Inggris</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">A</td>
+									<td nowrap="nowrap" align="center">45 / 43</td>
+									<td align="center">3</td>
+									<td align="center">5</td>
+									<td nowrap="nowrap">Senin  - 13:00-15:30  ( R304-UPTBAHASA )</td>
+																		<td>1. Rachmi, S.Pd.,M.Pd<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">139</th>
+									<td nowrap="nowrap">INF124504</td>
+									<td nowrap="nowrap">Bahasa Inggris</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">B</td>
+									<td nowrap="nowrap" align="center">40 / 38</td>
+									<td align="center">3</td>
+									<td align="center">5</td>
+									<td nowrap="nowrap">Senin  - 13:00-15:30  ( R305 UPT BAHASA )</td>
+																		<td>1. Aditya Chandra Nugroho, M.Pd<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">140</th>
+									<td nowrap="nowrap">INF124505</td>
+									<td nowrap="nowrap">Forensik Digital (CE.3)</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">A</td>
+									<td nowrap="nowrap" align="center">40 / 28</td>
+									<td align="center">3</td>
+									<td align="center">5</td>
+									<td nowrap="nowrap">Kamis  - 09:40-12:10  ( FIKLAB-202 )</td>
+																		<td>1. Henki Bayu Seta, S.Kom., MTI.<br />
+2. Hamonangan Kinantan Prabu, M.T.<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">141</th>
+									<td nowrap="nowrap">INF124505</td>
+									<td nowrap="nowrap">Forensik Digital (CE.3)</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">B</td>
+									<td nowrap="nowrap" align="center">40 / 18</td>
+									<td align="center">3</td>
+									<td align="center">5</td>
+									<td nowrap="nowrap">Kamis  - 13:00-15:30  ( FIKLAB-304 )</td>
+																		<td>1. Hamonangan Kinantan Prabu, M.T.<br />
+2. Henki Bayu Seta, S.Kom., MTI.<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">142</th>
+									<td nowrap="nowrap">INF124502</td>
+									<td nowrap="nowrap">Komputasi Paralel dan Terdistribusi</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">A</td>
+									<td nowrap="nowrap" align="center">46 / 46</td>
+									<td align="center">3</td>
+									<td align="center">5</td>
+									<td nowrap="nowrap">Selasa - 15:30-18:00  ( FIK-203 )</td>
+																		<td>1. Novi Trisman Hadi, S.Pd., M.Kom<br />
+2. Dr. Indra Permana Solihin, M.Kom<br />
+3. Dr. Ridwan Raafi&#039;udin, M.Kom<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">143</th>
+									<td nowrap="nowrap">INF124502</td>
+									<td nowrap="nowrap">Komputasi Paralel dan Terdistribusi</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">B</td>
+									<td nowrap="nowrap" align="center">40 / 38</td>
+									<td align="center">3</td>
+									<td align="center">5</td>
+									<td nowrap="nowrap">Selasa - 15:30-18:00  ( FIKLAB-203 )</td>
+																		<td>1. Dr. Indra Permana Solihin, M.Kom<br />
+2. Novi Trisman Hadi, S.Pd., M.Kom<br />
+3. Dr. Ridwan Raafi&#039;udin, M.Kom<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">144</th>
+									<td nowrap="nowrap">INFMBKM05</td>
+									<td nowrap="nowrap">MBKM Aktualisasi Bela Negera</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">MAGA1</td>
+									<td nowrap="nowrap" align="center">150 / 0</td>
+									<td align="center">17</td>
+									<td align="center">5</td>
+									<td nowrap="nowrap"></td>
+																		<td></td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">145</th>
+									<td nowrap="nowrap">INFMBKM03</td>
+									<td nowrap="nowrap">MBKM Magang/Praktik Kerja</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">MAGA1</td>
+									<td nowrap="nowrap" align="center">150 / 78</td>
+									<td align="center">17</td>
+									<td align="center">5</td>
+									<td nowrap="nowrap"></td>
+																		<td></td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">146</th>
+									<td nowrap="nowrap">INFMBKM02</td>
+									<td nowrap="nowrap">MBKM Magang/Studi Independen</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">MAGA1</td>
+									<td nowrap="nowrap" align="center">150 / 4</td>
+									<td align="center">17</td>
+									<td align="center">5</td>
+									<td nowrap="nowrap"></td>
+																		<td></td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">147</th>
+									<td nowrap="nowrap">SDT124307</td>
+									<td nowrap="nowrap">Pembelajaran Mesin</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">A</td>
+									<td nowrap="nowrap" align="center">40 / 39</td>
+									<td align="center">3</td>
+									<td align="center">5</td>
+									<td nowrap="nowrap">Jumat  - 13:30-16:00  ( FIKLAB-303 )</td>
+																		<td>1. Dr. Nurul Chamidah, S.Kom., M.Kom.<br />
+2. Anis Fitri Nur Masruriyah, S.Kom., M.Kom.<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">148</th>
+									<td nowrap="nowrap">SDT124307</td>
+									<td nowrap="nowrap">Pembelajaran Mesin</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">B</td>
+									<td nowrap="nowrap" align="center">40 / 39</td>
+									<td align="center">3</td>
+									<td align="center">5</td>
+									<td nowrap="nowrap">Jumat  - 13:30-16:00  ( FIKLAB-403 )</td>
+																		<td>1. Anis Fitri Nur Masruriyah, S.Kom., M.Kom.<br />
+2. Dr. Nurul Chamidah, S.Kom., M.Kom.<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">149</th>
+									<td nowrap="nowrap">INF124506</td>
+									<td nowrap="nowrap">Pengembangan Aplikasi Permainan (SE.3)</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">A</td>
+									<td nowrap="nowrap" align="center">40 / 32</td>
+									<td align="center">3</td>
+									<td align="center">5</td>
+									<td nowrap="nowrap">Kamis  - 13:00-15:30  ( FIKLAB-301 )</td>
+																		<td>1. I Wayan Rangga Pinastawa, S.Kom., M.Kom.<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">150</th>
+									<td nowrap="nowrap">INF124503</td>
+									<td nowrap="nowrap">Teori Bahasa dan Automata</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">A</td>
+									<td nowrap="nowrap" align="center">42 / 41</td>
+									<td align="center">3</td>
+									<td align="center">5</td>
+									<td nowrap="nowrap">Selasa - 13:00-15:30  ( FIK-301 )</td>
+																		<td>1. Dr. Didit Widiyanto, S.Kom., M.Si.<br />
+2. Dr. Ridwan Raafi&#039;udin, M.Kom<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">151</th>
+									<td nowrap="nowrap">INF124503</td>
+									<td nowrap="nowrap">Teori Bahasa dan Automata</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">B</td>
+									<td nowrap="nowrap" align="center">41 / 40</td>
+									<td align="center">3</td>
+									<td align="center">5</td>
+									<td nowrap="nowrap">Kamis  - 07:10-09:40  ( FIKLAB-202 )</td>
+																		<td>1. Dr. Didit Widiyanto, S.Kom., M.Si.<br />
+2. Dr. Ridwan Raafi&#039;udin, M.Kom<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">152</th>
+									<td nowrap="nowrap">INF124507</td>
+									<td nowrap="nowrap">Wireless Network (NE.3)</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">A</td>
+									<td nowrap="nowrap" align="center">40 / 12</td>
+									<td align="center">3</td>
+									<td align="center">5</td>
+									<td nowrap="nowrap">Kamis  - 15:30-18:00  ( FIKLAB-301 )</td>
+																		<td>1. Rido Zulfahmi, S.Kom., M.TI<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">153</th>
+									<td nowrap="nowrap">INF124630</td>
+									<td nowrap="nowrap">Deep Learning</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">A</td>
+									<td nowrap="nowrap" align="center">40 / 36</td>
+									<td align="center">3</td>
+									<td align="center">6</td>
+									<td nowrap="nowrap">Jumat  - 08:50-11:20  ( FIKLAB-303 )</td>
+																		<td>1. Dr. Nurul Chamidah, S.Kom., M.Kom.<br />
+2. Budi Arif Dermawan, M.Kom<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">154</th>
+									<td nowrap="nowrap">INF124630</td>
+									<td nowrap="nowrap">Deep Learning</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">B</td>
+									<td nowrap="nowrap" align="center">40 / 38</td>
+									<td align="center">3</td>
+									<td align="center">6</td>
+									<td nowrap="nowrap">Selasa - 07:10-09:40  ( FIKLAB-201 )</td>
+																		<td>1. Budi Arif Dermawan, M.Kom<br />
+2. Dr. Nurul Chamidah, S.Kom., M.Kom.<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">155</th>
+									<td nowrap="nowrap">INF124603</td>
+									<td nowrap="nowrap">Disseminasi Luaran</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">A</td>
+									<td nowrap="nowrap" align="center">40 / 1</td>
+									<td align="center">1</td>
+									<td align="center">6</td>
+									<td nowrap="nowrap"></td>
+																		<td></td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">156</th>
+									<td nowrap="nowrap">INF124603</td>
+									<td nowrap="nowrap">Disseminasi Luaran</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">MAGA1</td>
+									<td nowrap="nowrap" align="center">150 / 82</td>
+									<td align="center">1</td>
+									<td align="center">6</td>
+									<td nowrap="nowrap"></td>
+																		<td></td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">157</th>
+									<td nowrap="nowrap">INF124602</td>
+									<td nowrap="nowrap">Kerja Praktik</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">MAGA1</td>
+									<td nowrap="nowrap" align="center">150 / 81</td>
+									<td align="center">2</td>
+									<td align="center">6</td>
+									<td nowrap="nowrap"></td>
+																		<td></td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">158</th>
+									<td nowrap="nowrap">INF124628</td>
+									<td nowrap="nowrap">Pengolahan Citra Digital</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">A</td>
+									<td nowrap="nowrap" align="center">40 / 32</td>
+									<td align="center">2</td>
+									<td align="center">6</td>
+									<td nowrap="nowrap">Kamis  - 09:40-11:20  ( FIKLAB-401 )</td>
+																		<td>1. Dr. Mayanda Mega Santoni, S.Kom., M.Kom.<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">159</th>
+									<td nowrap="nowrap">INF124629</td>
+									<td nowrap="nowrap">Praktikum Pengolahan Citra Digital</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">A</td>
+									<td nowrap="nowrap" align="center">40 / 32</td>
+									<td align="center">1</td>
+									<td align="center">6</td>
+									<td nowrap="nowrap">Kamis  - 11:20-12:10  ( FIKLAB-401 )</td>
+																		<td>1. Dr. Mayanda Mega Santoni, S.Kom., M.Kom.<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">160</th>
+									<td nowrap="nowrap">INF124620</td>
+									<td nowrap="nowrap">Temu Kembali Informasi</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">A</td>
+									<td nowrap="nowrap" align="center">41 / 41</td>
+									<td align="center">3</td>
+									<td align="center">6</td>
+									<td nowrap="nowrap">Kamis  - 13:00-15:30  ( FIK-402 )</td>
+																		<td>1. Neny Rosmawarni, S.Kom., M.Kom<br />
+2. Dr. Nurul Chamidah, S.Kom., M.Kom.<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">161</th>
+									<td nowrap="nowrap">INF124620</td>
+									<td nowrap="nowrap">Temu Kembali Informasi</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">B</td>
+									<td nowrap="nowrap" align="center">40 / 31</td>
+									<td align="center">3</td>
+									<td align="center">6</td>
+									<td nowrap="nowrap">Selasa - 13:00-15:30  ( FIKLAB-302 )</td>
+																		<td>1. Dr. Nurul Chamidah, S.Kom., M.Kom.<br />
+2. Neny Rosmawarni, S.Kom., M.Kom<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">162</th>
+									<td nowrap="nowrap">INF124620</td>
+									<td nowrap="nowrap">Temu Kembali Informasi</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">C</td>
+									<td nowrap="nowrap" align="center">40 / 36</td>
+									<td align="center">3</td>
+									<td align="center">6</td>
+									<td nowrap="nowrap">Kamis  - 15:30-18:00  ( FIK-201 )</td>
+																		<td>1. Neny Rosmawarni, S.Kom., M.Kom<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">163</th>
+									<td nowrap="nowrap">MKW124706</td>
+									<td nowrap="nowrap">Filsafat Ilmu dan Logika</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">A</td>
+									<td nowrap="nowrap" align="center">40 / 36</td>
+									<td align="center">2</td>
+									<td align="center">7</td>
+									<td nowrap="nowrap">Senin  - 07:10-08:50  ( VCR-FIK-KB-1 )Senin  - 07:10-08:50  ( FIKLAB-202 )</td>
+																		<td>1. Dr. Agam Ibnu Asa, S.Fil., SH., M.Phil<br />
+2. Dr. Lutfi Hardiyanto, S.Sos, MM<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">164</th>
+									<td nowrap="nowrap">MKW124706</td>
+									<td nowrap="nowrap">Filsafat Ilmu dan Logika</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">B</td>
+									<td nowrap="nowrap" align="center">40 / 36</td>
+									<td align="center">2</td>
+									<td align="center">7</td>
+									<td nowrap="nowrap">Senin  - 07:10-08:50  ( FIKLAB-203 )Senin  - 07:10-08:50  ( VCR-FIK-KB-1 )</td>
+																		<td>1. Dr. Nurjanah, MA<br />
+2. Dr. Lutfi Hardiyanto, S.Sos, MM<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">165</th>
+									<td nowrap="nowrap">MKW124706</td>
+									<td nowrap="nowrap">Filsafat Ilmu dan Logika</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">C</td>
+									<td nowrap="nowrap" align="center">40 / 34</td>
+									<td align="center">2</td>
+									<td align="center">7</td>
+									<td nowrap="nowrap">Senin  - 07:10-08:50  ( FIK-203 )Senin  - 07:10-08:50  ( VCR-FIK-KB-1 )</td>
+																		<td>1. Rusfian Effendi, S.M, S.Ag, M.M<br />
+2. Dr. Lutfi Hardiyanto, S.Sos, MM<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">166</th>
+									<td nowrap="nowrap">MKW124706</td>
+									<td nowrap="nowrap">Filsafat Ilmu dan Logika</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">D</td>
+									<td nowrap="nowrap" align="center">40 / 38</td>
+									<td align="center">2</td>
+									<td align="center">7</td>
+									<td nowrap="nowrap">Senin  - 07:10-08:50  ( VCR-FIK-KB-1 )Senin  - 07:10-08:50  ( FIK-301 )</td>
+																		<td>1. Dr. Zakaria Husin Lubis, MA.Hum<br />
+2. Dr. Lutfi Hardiyanto, S.Sos, MM<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">167</th>
+									<td nowrap="nowrap">MKW124705</td>
+									<td nowrap="nowrap">Kepemimpinan</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">A</td>
+									<td nowrap="nowrap" align="center">40 / 37</td>
+									<td align="center">2</td>
+									<td align="center">7</td>
+									<td nowrap="nowrap">Senin  - 08:50-10:30  ( FIKLAB-202 )Senin  - 08:50-10:30  ( VCR-FIK-KB-1 )</td>
+																		<td>1. Intan Hesti Indriana, SE., MM.<br />
+2. Prof. Dr. Sri Desti Purwatiningsih, M.Si.<br />
+3. Dra. Marina Ery Setiyawati, MM<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">168</th>
+									<td nowrap="nowrap">MKW124705</td>
+									<td nowrap="nowrap">Kepemimpinan</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">B</td>
+									<td nowrap="nowrap" align="center">40 / 36</td>
+									<td align="center">2</td>
+									<td align="center">7</td>
+									<td nowrap="nowrap">Senin  - 08:50-10:30  ( FIKLAB-203 )Senin  - 08:50-10:30  ( VCR-FIK-KB-1 )</td>
+																		<td>1. Drs. Subakdi, MM.<br />
+2. Prof. Dr. Sri Desti Purwatiningsih, M.Si.<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">169</th>
+									<td nowrap="nowrap">MKW124705</td>
+									<td nowrap="nowrap">Kepemimpinan</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">C</td>
+									<td nowrap="nowrap" align="center">40 / 34</td>
+									<td align="center">2</td>
+									<td align="center">7</td>
+									<td nowrap="nowrap">Senin  - 08:50-10:30  ( VCR-FIK-KB-1 )Senin  - 10:30-12:10  ( FIKLAB-202 )</td>
+																		<td>1. Intan Hesti Indriana, SE., MM.<br />
+2. Prof. Dr. Sri Desti Purwatiningsih, M.Si.<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">170</th>
+									<td nowrap="nowrap">MKW124705</td>
+									<td nowrap="nowrap">Kepemimpinan</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">D</td>
+									<td nowrap="nowrap" align="center">40 / 38</td>
+									<td align="center">2</td>
+									<td align="center">7</td>
+									<td nowrap="nowrap">Senin  - 08:50-10:30  ( VCR-FIK-KB-1 )Senin  - 10:30-12:10  ( FIKLAB-201 )</td>
+																		<td>1. Drs. Subakdi, MM.<br />
+2. Prof. Dr. Sri Desti Purwatiningsih, M.Si.<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">171</th>
+									<td nowrap="nowrap">INF124701</td>
+									<td nowrap="nowrap">Proposal</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">A</td>
+									<td nowrap="nowrap" align="center">200 / 181</td>
+									<td align="center">2</td>
+									<td align="center">7</td>
+									<td nowrap="nowrap"></td>
+																		<td>1. TIM DOSEN FIK<br />
+</td>
+                                                                        								  </tr>
+															 <tr>
+									<td align="center">172</th>
+									<td nowrap="nowrap">INF124801</td>
+									<td nowrap="nowrap">Tugas Akhir</td>
+									<td nowrap="nowrap">511.2024</td>
+									<td align="center">A</td>
+									<td nowrap="nowrap" align="center">200 / 106</td>
+									<td align="center">4</td>
+									<td align="center">8</td>
+									<td nowrap="nowrap"></td>
+																		<td></td>
+                                                                        								  </tr>
+												</tbody>
+				</table>
+					</div>
+				</div><!-- /.box-body -->
+			</div><!-- /.box -->
+		</div><!-- /.box-body -->
+	</div><!-- /.box -->
+
+
+
+
+
+</section><!-- /.content -->
+</div><!-- /.content-wrapper -->
+
+<footer class="main-footer">
+  <div class="pull-right hidden-xs">
+    Halaman ini dimuat dalam 0.1712 detik, Penggunaan memory 3.5MB , resolusi minimal 1280x720
+  </div>
+  <strong>Copyright &copy; 2026 UPN Veteran Jakarta.</strong> All rights reserved.
+  <span class="label label-info">5 Online.</span>
+</footer>
+</div><!-- ./wrapper -->
+</body>
+
+</html>

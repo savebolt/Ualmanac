@@ -1,0 +1,76 @@
+# Build LeADS untuk Linux dari host Windows/macOS.
+#
+# Tauri tidak bisa di-cross-compile dari Windows ke Linux (butuh webkit2gtk,
+# GTK, dan glib yang tidak punya padanan MSVC), jadi build dijalankan di dalam
+# container Debian dan hasilnya dikeluarkan sebagai artefak:
+#
+#   npm run build:linux        -> app/dist-linux/
+#
+# Pakai:
+#   docker build --target export --output type=local,dest=dist-linux -f Dockerfile.linux .
+
+FROM node:22-bookworm AS build
+
+ENV DEBIAN_FRONTEND=noninteractive \
+    CARGO_TERM_COLOR=always \
+    # AppImage bundler menjalankan linuxdeploy (AppImage) di dalam container
+    # yang tidak punya FUSE; mode ini mengekstrak lalu menjalankannya langsung.
+    APPIMAGE_EXTRACT_AND_RUN=1
+
+RUN apt-get update && apt-get install -y --no-install-recommends \
+        build-essential \
+        ca-certificates \
+        curl \
+        file \
+        git \
+        libayatana-appindicator3-dev \
+        libgtk-3-dev \
+        libjavascriptcoregtk-4.1-dev \
+        librsvg2-dev \
+        libssl-dev \
+        libsoup-3.0-dev \
+        libwebkit2gtk-4.1-dev \
+        libxdo-dev \
+        patchelf \
+        pkg-config \
+        rpm \
+        wget \
+    && rm -rf /var/lib/apt/lists/*
+
+# Rust stable: Cargo.toml memakai edition 2024 (butuh 1.85+).
+RUN curl -sSf https://sh.rustup.rs \
+        | sh -s -- -y --profile minimal --default-toolchain stable --no-modify-path
+ENV PATH=/root/.cargo/bin:$PATH
+
+WORKDIR /app
+
+# Layer dependency dulu supaya `npm ci` tidak diulang setiap kali source berubah.
+COPY package.json package-lock.json ./
+RUN npm ci
+
+COPY . .
+
+# `tauri build` menjalankan `beforeBuildCommand` (vite build) sendiri, lalu
+# mengompilasi Rust dan membungkus deb/rpm/AppImage.
+RUN --mount=type=cache,target=/root/.cargo/registry \
+    --mount=type=cache,target=/root/.cargo/git \
+    --mount=type=cache,target=/app/src-tauri/target \
+    npm run tauri build -- --bundles deb,rpm,appimage \
+    && mkdir -p /out \
+    # Hanya file artefaknya yang disalin, bukan seluruh pohon bundle. Direktori
+    # bundle (mis. appimage/LeADS.AppDir) penuh symlink, dan exporter `local`
+    # gagal di Windows karena membuat symlink butuh privilege khusus
+    # ("failed to symlink .DirIcon").
+    && cp -a src-tauri/target/release/bundle/deb/*.deb /out/ \
+    && cp -a src-tauri/target/release/bundle/rpm/*.rpm /out/ \
+    && cp -a src-tauri/target/release/bundle/appimage/*.AppImage /out/ \
+    # Salinan binary mentah, berguna kalau mau dijalankan tanpa install paket.
+    && for bin in src-tauri/target/release/LeADS src-tauri/target/release/app; do \
+           [ -f "$bin" ] && cp -a "$bin" /out/leads-linux-x86_64 && break; \
+       done \
+    && ls -l /out
+
+# Stage akhir hanya berisi hasil build, sehingga `--output type=local` tidak
+# menyalin seluruh image (toolchain + target dir) ke host.
+FROM scratch AS export
+COPY --from=build /out/ /

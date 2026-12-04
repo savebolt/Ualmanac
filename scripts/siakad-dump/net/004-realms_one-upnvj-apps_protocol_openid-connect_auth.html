@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en" class="layout-wide customizer-hide" dir="ltr" data-skin="default" data-bs-theme="light" data-assets-path="/resources/c11ng/login/myauth-keycloak-theme/" data-template="vertical-menu-template">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no, minimum-scale=1.0, maximum-scale=1.0" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>Sign in to One UPNVJ</title>
+    <meta name="description" content="" />
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="/resources/c11ng/login/myauth-keycloak-theme/img/favicon/favicon.ico" />
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&ampdisplay=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/resources/c11ng/login/myauth-keycloak-theme/vendor/fonts/iconify-icons.css" />
+    
+    <!-- Core CSS -->
+    <link rel="stylesheet" href="/resources/c11ng/login/myauth-keycloak-theme/vendor/libs/node-waves/node-waves.css" />
+    <link rel="stylesheet" href="/resources/c11ng/login/myauth-keycloak-theme/vendor/libs/pickr/pickr-themes.css" />
+    <link rel="stylesheet" href="/resources/c11ng/login/myauth-keycloak-theme/vendor/css/core.css" />
+    <link rel="stylesheet" href="/resources/c11ng/login/myauth-keycloak-theme/css/demo.css" />
+    <link rel="stylesheet" href="/resources/c11ng/login/myauth-keycloak-theme/vendor/libs/perfect-scrollbar/perfect-scrollbar.css" />
+    <link rel="stylesheet" href="/resources/c11ng/login/myauth-keycloak-theme/vendor/libs/@form-validation/form-validation.css" />
+    <link rel="stylesheet" href="/resources/c11ng/login/myauth-keycloak-theme/vendor/css/pages/page-auth.css" />
+    <link rel="stylesheet" href="/resources/c11ng/login/myauth-keycloak-theme/css/login.css" />
+    
+    <!-- Helpers -->
+    <script src="/resources/c11ng/login/myauth-keycloak-theme/vendor/js/helpers.js"></script>
+    <script src="/resources/c11ng/login/myauth-keycloak-theme/vendor/js/template-customizer.js"></script>
+    <script src="/resources/c11ng/login/myauth-keycloak-theme/js/config.js"></script>
+    <style>
+        .footer-link {
+            color: var(--bs-secondary-color);
+            text-decoration: underline;
+            transition: color 0.2s ease, opacity 0.2s ease;
+        }
+        .footer-link:hover {
+            color: var(--bs-body-color);
+            opacity: 1;
+            text-decoration: underline;
+        }
+
+        /* Desktop: full height sidebar card */
+        @media (min-width: 768px) {
+            .authentication-wrapper {
+                min-height: 100vh;
+            }
+            .authentication-inner {
+                min-height: 100vh;
+            }
+            .login-card {
+                width: 400px;
+                min-height: 100vh;
+                margin: 0;
+                border-radius: 0 !important;
+                box-shadow: none !important;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+            }
+        }
+
+        /* Mobile: center card, auto height, show background */
+        @media (max-width: 767.98px) {
+            .authentication-wrapper {
+                justify-content: center !important;
+                align-items: center !important;
+                padding: 2rem 1.25rem !important;
+            }
+            .authentication-inner {
+                justify-content: center !important;
+                align-items: center !important;
+                padding: 0 !important;
+            }
+            .login-card {
+                width: 100% !important;
+                max-width: 400px !important;
+                border-radius: 16px !important;
+                margin: 1.5rem .75rem !important;
+                box-shadow: 0 4px 24px rgba(0,0,0,0.15) !important;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+<body style="background-image: url('https://files.upnvj.ac.id/my-auth-dev/static/images/bg-main.webp');background-color: transparent;--bs-scrollbar-width: 0px;background-size: cover;background-repeat: no-repeat;background-position: center;">
+    <!-- Content -->
+    <div class="position-relative">
+        <div class="authentication-wrapper authentication-basic container-p-y p-4 p-sm-0" style="justify-content: flex-end !important;align-items: stretch;padding: 0 !important;">
+            <div class="authentication-inner py-6" style="display: flex;justify-content: flex-end;width: 100%;padding: 0 !important;">
+                <!-- Login -->
+                <div class="card p-md-7 p-1 login-card">
+                    <!-- Logo -->
+                    <div class="app-brand justify-content-center mt-5">
+                        <a href="#" class="app-brand-link gap-2">
+                            <span class="app-brand-logo demo">
+                                <img src="/resources/c11ng/login/myauth-keycloak-theme/img/illustrations/myAuth-logo-finger-v1.png" alt="Logo" style="height: 75px; width: auto;">
+                            </span>
+                        </a>
+                    </div>
+                    <!-- /Logo -->
+                    
+                    <div class="card-body mt-1" style="flex: none !important">
+                        <h4 class="mb-1">Login Sekali. Akses Segalanya.</h4>
+                        <p class="mb-5">One UPNVJ menyatukan seluruh layanan kampus sehingga kamu tidak perlu ingat banyak akun atau banyak tautan.</p>
+                        
+                        
+                        <!-- Google Sign-in Button -->
+                        <div class="d-flex justify-content-center mb-5">
+                                    <a id="social-google" href="/realms/one-upnvj-apps/broker/google/login?client_id=siakad-mahasiswa&amp;tab_id=aFlJn7tV9Gc&amp;client_data=eyJydSI6Imh0dHBzOi8vYWthZGVtaWsudXBudmouYWMuaWQvbXlhdXRoL29uZXVwbnZqIiwicnQiOiJjb2RlIiwic3QiOiI5ZWIxNjI4ZTBkMGQzNTc1YTRiODQ0MDNmMzExMDUyMTQxYzE4MWVlZWYxZjY5MzlmMWY0MzJiODlhNWQ4YWY3In0&amp;session_code=hTFDzhDEqOaYuPN0KK5BtHTiJQjJ2mFYNuaJWl0AEY0" class="btn btn-primary d-flex align-items-center justify-content-center gap-2 px-4 py-3" style="min-width: 280px;">
+                                        <i class="icon-base ri ri-google-fill icon-20px"></i>
+                                        <span class="fw-medium" style="font-size: 11px">Lanjutkan dengan Akun Email UPNVJ</span>
+                                    </a>
+                        </div>
+                        
+                        
+                        <p class="text-center text-muted small">
+                            Dengan melanjutkan, kamu menyetujui <a href="#" class="footer-link">Syarat &amp; Ketentuan</a> serta <a href="#" class="footer-link">Kebijakan Privasi</a> yang berlaku.
+                        </p>
+                    </div>
+                </div>
+                <!-- /Login -->
+            </div>
+        </div>
+    </div>
+    
+    <!-- Core JS -->
+    <script src="/resources/c11ng/login/myauth-keycloak-theme/vendor/libs/jquery/jquery.js"></script>
+    <script src="/resources/c11ng/login/myauth-keycloak-theme/vendor/libs/popper/popper.js"></script>
+    <script src="/resources/c11ng/login/myauth-keycloak-theme/vendor/js/bootstrap.js"></script>
+    <script src="/resources/c11ng/login/myauth-keycloak-theme/vendor/libs/node-waves/node-waves.js"></script>
+    <script src="/resources/c11ng/login/myauth-keycloak-theme/vendor/libs/@algolia/autocomplete-js.js"></script>
+    <script src="/resources/c11ng/login/myauth-keycloak-theme/vendor/libs/pickr/pickr.js"></script>
+    <script src="/resources/c11ng/login/myauth-keycloak-theme/vendor/libs/perfect-scrollbar/perfect-scrollbar.js"></script>
+    <script src="/resources/c11ng/login/myauth-keycloak-theme/vendor/libs/hammer/hammer.js"></script>
+    <script src="/resources/c11ng/login/myauth-keycloak-theme/vendor/libs/i18n/i18n.js"></script>
+    <script src="/resources/c11ng/login/myauth-keycloak-theme/vendor/js/menu.js"></script>
+    <script src="/resources/c11ng/login/myauth-keycloak-theme/vendor/libs/@form-validation/popular.js"></script>
+    <script src="/resources/c11ng/login/myauth-keycloak-theme/vendor/libs/@form-validation/bootstrap5.js"></script>
+    <script src="/resources/c11ng/login/myauth-keycloak-theme/vendor/libs/@form-validation/auto-focus.js"></script>
+    <script src="/resources/c11ng/login/myauth-keycloak-theme/js/main.js"></script>
+    <script src="/resources/c11ng/login/myauth-keycloak-theme/js/pages-auth.js"></script>
+</body>
+</html>

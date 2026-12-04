@@ -1,0 +1,657 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+	<meta charset="UTF-8">
+	<title>Portal Akademik Mahasiswa</title>
+	<meta content='width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no' name='viewport'>
+	<meta name="theme-color" content="#0b5138">
+	<meta name="csrf-token-name" content="siakad_production_csrf_token">
+	<meta name="csrf-token-value" content="0aade1f976e02cfe5279dfbc79e558db">
+	<link rel="icon" type="image/x-icon" href="https://akademik.upnvj.ac.id/favicon.ico">
+	<!-- Bootstrap 3.3.2 -->
+	<link href="https://akademik.upnvj.ac.id/assets/bootstrap/css/bootstrap.min.css" rel="stylesheet" type="text/css" />
+	<!-- Font Awesome Icons -->
+	<link href="https://akademik.upnvj.ac.id/assets/plugins/fontawesome/css/font-awesome.min.css" rel="stylesheet" type="text/css" />
+	<!-- Ionicons -->
+	<link href="https://akademik.upnvj.ac.id/assets/plugins/ionicons/css/ionicons.min.css" rel="stylesheet" type="text/css" />
+	<!-- bootstrap datepicker -->
+	<link href="https://akademik.upnvj.ac.id/assets/plugins/datepicker/datepicker3.css" rel="stylesheet" type="text/css" />
+	<!-- bootstrap timepicer -->
+	<link href="https://akademik.upnvj.ac.id/assets/plugins/timepicker/bootstrap-timepicker.css" rel="stylesheet" type="text/css" />
+
+	<!-- DATA TABLES -->
+	<link href="https://akademik.upnvj.ac.id/assets/plugins/datatables/dataTables.bootstrap.css" rel="stylesheet" type="text/css" />
+	<!-- AUTOCOMPLETE -->
+	<link href="https://akademik.upnvj.ac.id/assets/plugins/autocomplete/autocomplete.css" rel="stylesheet" type="text/css" />
+
+
+
+	<!-- Theme style -->
+	<link href="https://akademik.upnvj.ac.id/assets/dist/css/AdminLTE.min.css" rel="stylesheet" type="text/css" />
+
+	<link href="https://akademik.upnvj.ac.id/assets/dist/css/ekko-lightbox.min.css" rel="stylesheet" type="text/css" />
+
+	<link href="https://akademik.upnvj.ac.id/assets/dist/css/Pace.css" rel="stylesheet" type="text/css" />
+
+	<link href="https://akademik.upnvj.ac.id/assets/plugins/bootstrap-wysihtml5/bootstrap3-wysihtml5.css" rel="stylesheet" type="text/css" />
+
+
+
+	<link href="https://akademik.upnvj.ac.id/assets/dist/css/skins/_all-skins.min.css" rel="stylesheet" type="text/css" />
+	<link href="https://akademik.upnvj.ac.id/assets/plugins/colorbox/colorbox.css" rel="stylesheet" type="text/css" />
+	<link href="https://akademik.upnvj.ac.id/assets/dist/css/portal.css?v=0" rel="stylesheet" type="text/css" />
+
+
+
+	<!-- HTML5 Shim and Respond.js IE8 support of HTML5 elements and media queries -->
+	<!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
+	<!--[if lt IE 9]>
+        <script src="https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js"></script>
+        <script src="https://oss.maxcdn.com/libs/respond.js/1.3.0/respond.min.js"></script>
+    <![endif]-->
+
+	<!-- jQuery 2.1.3 -->
+	<script src="https://akademik.upnvj.ac.id/assets/plugins/jQuery/jQuery-2.1.3.min.js"></script>
+	<!-- jQuery UI 1.10.3-->
+	<script src="https://akademik.upnvj.ac.id/assets/plugins/jQueryUI/jquery-ui-1.10.3.min.js"></script>
+
+	<!-- Bootstrap 3.3.2 JS -->
+	<script src="https://akademik.upnvj.ac.id/assets/bootstrap/js/bootstrap.min.js" type="text/javascript"></script>
+	<!-- SlimScroll 1.3.0 -->
+	<script src="https://akademik.upnvj.ac.id/assets/plugins/slimScroll/jquery.slimscroll.min.js" type="text/javascript"></script>
+	<!-- FastClick -->
+	<script src='https://akademik.upnvj.ac.id/assets/plugins/fastclick/fastclick.min.js'></script>
+
+	<!-- AdminLTE App -->
+	<script src="https://akademik.upnvj.ac.id/assets/dist/js/app.min.js" type="text/javascript"></script>
+	<!-- DATA TABES SCRIPT -->
+	<script src="https://akademik.upnvj.ac.id/assets/plugins/datatables/jquery.dataTables.js" type="text/javascript"></script>
+
+	<script src="https://akademik.upnvj.ac.id/assets/plugins/datatables/dataTables.bootstrap.js" type="text/javascript"></script>
+
+	<script src="https://akademik.upnvj.ac.id/assets/dist/js/ekko-lightbox.min.js" type="text/javascript"></script>
+
+	<script src="https://akademik.upnvj.ac.id/assets/plugins/pace/pace.js" type="text/javascript"></script>
+
+	<script src="https://akademik.upnvj.ac.id/assets/plugins/autocomplete/jquery.ui.autocomplete.html.js" type="text/javascript"></script>
+
+	<script src="https://akademik.upnvj.ac.id/assets/plugins/bootstrap-wysihtml5/bootstrap3-wysihtml5.all.min.js" type="text/javascript"></script>
+	<script src="https://akademik.upnvj.ac.id/assets/plugins/colorbox/jquery.colorbox-min.js" type="text/javascript"></script>
+	<script src="https://akademik.upnvj.ac.id/assets/dist/js/custom.js?v=0" type="text/javascript"></script>
+	<script src="https://akademik.upnvj.ac.id/assets/plugins/noty/jquery.noty.js" type="text/javascript"></script>
+	<script src="https://akademik.upnvj.ac.id/assets/plugins/noty/layouts/bottomRight.js" type="text/javascript"></script>
+	<script src="https://akademik.upnvj.ac.id/assets/plugins/noty/themes/default.js" type="text/javascript"></script>
+
+
+
+	<script>
+		$(document).on('click', '[data-toggle="lightbox"]', function(event) {
+			event.preventDefault();
+			$(this).ekkoLightbox();
+		});
+	</script>
+	<style>
+		.rating {
+			display: inline-block;
+			position: relative;
+			height: 30px;
+			line-height: 30px;
+			font-size: 30px;
+		}
+
+		.rating label {
+			position: absolute;
+			top: 0;
+			left: 0;
+			height: 100%;
+			cursor: pointer;
+		}
+
+		.rating label:last-child {
+			position: static;
+		}
+
+		.rating label:nth-child(1) {
+			z-index: 5;
+		}
+
+		.rating label:nth-child(2) {
+			z-index: 4;
+		}
+
+		.rating label:nth-child(3) {
+			z-index: 3;
+		}
+
+		.rating label:nth-child(4) {
+			z-index: 2;
+		}
+
+		.rating label:nth-child(5) {
+			z-index: 1;
+		}
+
+		.rating label input {
+			position: absolute;
+			top: 0;
+			left: 0;
+			opacity: 0;
+		}
+
+		.rating label .icon {
+			float: left;
+			color: transparent;
+		}
+
+		.rating label:last-child .icon {
+			color: #d2d2d2;
+		}
+
+		.rating:not(:hover) label input:checked~.icon,
+		.rating:hover label:hover input~.icon {
+			color: #ffe234;
+		}
+
+		.rating label input:focus:not(:checked)~.icon:last-child {
+			color: #d2d2d2;
+			text-shadow: 0 0 5px #ffe234;
+		}
+		.keterangan label .icon.israte{
+			color: #ffe234;
+		}
+		.number-rating{font-weight: bold;}
+		.stars-outer {
+		position: relative;
+		display: inline-block;
+		font-size: 20px;
+		}
+
+		.stars-inner {
+		position: absolute;
+		top: 0;
+		left: 0;
+		white-space: nowrap;
+		overflow: hidden;
+		width: 0;
+		}
+
+		.stars-outer::before {
+		content: "\f005 \f005 \f005 \f005 \f005";
+		font: normal normal normal 18px/1 FontAwesome;
+		font-weight: 900;
+		color: #d2d2d2;
+		}
+
+		.stars-inner::before {
+		content: "\f005 \f005 \f005 \f005 \f005";
+		font: normal normal normal 18px/1 FontAwesome;
+		font-weight: 900;
+		color: #FFD700;
+		}
+
+	</style>
+	<style>
+		form.cb .form-group {
+			border-bottom: 1px dotted #ddd;
+			padding-top: 5px;
+			padding-bottom: 10px;
+			margin-bottom: 0px;
+		}
+		.btn.form-buttons {
+			margin-right: 6px;
+			padding-right: 18px;
+			padding-left: 18px;
+		}
+		form.cb span.red{
+			color: red;
+		}
+	</style>
+
+	<!-- Matomo -->
+	<!--<script type="text/javascript">
+  var _paq = window._paq || [];
+  /* tracker methods like "setCustomDimension" should be called before "trackPageView" */
+  _paq.push(['trackPageView']);
+  _paq.push(['enableLinkTracking']);
+  (function() {
+    var u="//analytics.upnvj.ac.id/";
+    _paq.push(['setTrackerUrl', u+'matomo.php']);
+    _paq.push(['setSiteId', '1']);
+    var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
+    g.type='text/javascript'; g.async=true; g.defer=true; g.src=u+'matomo.js'; s.parentNode.insertBefore(g,s);
+  })();
+</script>-->
+	<!-- End Matomo Code -->
+
+
+
+</head>
+
+<body class="skin-blue fixed layout-top-nav portal-shell">
+	<div class="wrapper">
+
+		<header class="main-header">
+			<!-- Header Navbar: style can be found in header.less -->
+			<nav class="navbar navbar-static-top" role="navigation">
+
+				<div class="navbar-header">
+					<a href="https://akademik.upnvj.ac.id/" class="logo portal-logo">
+						<span class="portal-logo-mark">
+							<img src="https://akademik.upnvj.ac.id/images/logo.png" alt="Logo UPN Veteran Jakarta" width="30" height="34">
+						</span>
+						<span class="portal-logo-copy">
+							<strong>MAHASISWA</strong>
+							<small>Portal Akademik Mahasiswa</small>
+						</span>
+					</a>
+					<button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#navbar-collapse">
+						<i class="fa fa-bars"></i>
+					</button>
+				</div>
+
+
+				<!-- Collect the nav links, forms, and other content for toggling -->
+				<div class="collapse navbar-collapse" id="navbar-collapse">
+					<ul class="nav navbar-nav">
+
+
+
+
+						<li class='dropdown'>
+<a href="https://akademik.upnvj.ac.id/#" class="dropdown-toggle" data-toggle="dropdown"><i class="fa fa-graduation-cap"></i>Perkuliahan</a>
+<ul class='dropdown-menu' role='menu'>
+<li><a href="https://akademik.upnvj.ac.id/app/jadwal"><i class="fa fa-calendar"></i>Jadwal Perkuliahan</a></li>
+<li><a href="https://akademik.upnvj.ac.id/app/krs"><i class="fa fa-pencil-square-o"></i>Pengisian KRS</a></li>
+<li><a href="https://akademik.upnvj.ac.id/app/kelas_kuliah"><i class="fa fa-users"></i>Kelas Perkuliahan</a></li>
+<li><a href="https://akademik.upnvj.ac.id/app/rps_matakuliah"><i class="fa fa-book"></i>RPS Mata Kuliah</a></li>
+<li><a href="https://akademik.upnvj.ac.id/app/uts"><i class="fa fa-calendar-o"></i>Jadwal UTS</a></li>
+<li><a href="https://akademik.upnvj.ac.id/app/uas"><i class="fa fa-calendar-o"></i>Jadwal UAS</a></li>
+</ul>
+</li>
+<li class='dropdown'>
+<a href="https://akademik.upnvj.ac.id/#" class="dropdown-toggle" data-toggle="dropdown"><i class="fa fa-bar-chart"></i>Evaluasi</a>
+<ul class='dropdown-menu' role='menu'>
+<li><a href="https://akademik.upnvj.ac.id/app/edom"><i class="fa fa-star"></i>Penilaian EDOM</a></li>
+<li><a href="https://akademik.upnvj.ac.id/app/evaluasi_diri_matakuliah"><i class="fa fa-check-square-o"></i>Instrumen Evaluasi Diri</a></li>
+<li><a href="https://akademik.upnvj.ac.id/app/nilai"><i class="fa fa-list-ol"></i>Nilai Semester</a></li>
+<li><a href="https://akademik.upnvj.ac.id/app/transkrip"><i class="fa fa-file-text-o"></i>Transkrip Nilai</a></li>
+</ul>
+</li>
+<li class='dropdown'>
+<a href="https://akademik.upnvj.ac.id/#" class="dropdown-toggle" data-toggle="dropdown"><i class="fa fa-folder-open"></i>Administrasi</a>
+<ul class='dropdown-menu' role='menu'>
+<li><a href="https://akademik.upnvj.ac.id/app/keuangan"><i class="fa fa-money"></i>Keuangan</a></li>
+<li><a href="https://akademik.upnvj.ac.id/app/sket"><i class="fa fa-file-text"></i>Pengajuan Surat Keterangan</a></li>
+<li><a href="https://akademik.upnvj.ac.id/app/konsultasi"><i class="fa fa-comments"></i>Konsultasi dengan Dosen PA</a></li>
+<li><a href="https://akademik.upnvj.ac.id/app/konsultasidikjar"><i class="fa fa-comments-o"></i>Konsultasi dengan MIKMAS</a></li>
+</ul>
+</li>
+<li class='dropdown'>
+<a href="https://akademik.upnvj.ac.id/#" class="dropdown-toggle" data-toggle="dropdown"><i class="fa fa-info-circle"></i>Informasi</a>
+<ul class='dropdown-menu' role='menu'>
+<li><a href="https://akademik.upnvj.ac.id/app/biodata"><i class="fa fa-user"></i>Data Pokok Mahasiswa</a></li>
+<li><a href="https://akademik.upnvj.ac.id/app/readnews/aab3238922bcc25a6f606eb525ffdc56"><i class="fa fa-external-link"></i>Akses E-Resources UPNVJ</a></li>
+</ul>
+</li>
+
+					</ul>
+
+
+
+					<ul class="nav navbar-nav navbar-right">
+
+						<li class="dropdown user user-menu">
+							<a href="#" class="dropdown-toggle" data-toggle="dropdown">
+								<img src="https://akademik.upnvj.ac.id/assets/dist/img/avatar-default-laki-laki.png" class="user-image" alt="Foto profil OneUPNVJ">
+								<span class="hidden-xs">Syamil Hafizh</span>
+							</a>
+							<ul class="dropdown-menu">
+								<!-- User image -->
+								<li class="user-header">
+									<img src="https://akademik.upnvj.ac.id/assets/dist/img/avatar-default-laki-laki.png" class="img-circle" alt="Foto profil OneUPNVJ" />
+
+									<p>
+										Syamil Hafizh										<small>Login terakhir: 2026-11-12 07:22:34</small>
+									</p>
+								</li>
+								<!-- Menu Body -->
+
+								<!-- Menu Footer-->
+								<li class="user-footer">
+									<div class="pull-left">
+										<a href="https://akademik.upnvj.ac.id/app/biodata" class="btn btn-default btn-flat">Profil</a>
+									</div>
+									<div class="pull-right">
+										<a href="https://akademik.upnvj.ac.id/myauth/logout" class="btn btn-default btn-flat">Logout</a>
+									</div>
+								</li>
+							</ul>
+						</li>
+
+					</ul>
+				</div><!-- /.navbar-collapse -->
+
+
+			</nav>
+		</header>
+
+		<!--- sidebar
+
+      <!-- Content Wrapper. Contains page content -->
+		<div class="content-wrapper">
+
+
+			<!-- Content Header (Page header) -->
+			<section class="content-header">
+
+									<div class="portal-breadcrumb">
+						<ol class="breadcrumb"><li><a href="https://akademik.upnvj.ac.id/app/index">Beranda</a> </li><li class="active">Pengisian KRS</li></ol>
+					</div>
+				
+				<div class="portal-context">
+					<div class="portal-student">
+						<img src="https://akademik.upnvj.ac.id/assets/dist/img/avatar-default-laki-laki.png" class="portal-student-avatar" width="40" height="40" alt="Foto profil OneUPNVJ">
+						<div>
+							<strong>Syamil Hafizh</strong>
+							<small>2410511042@mahasiswa.upnvj.ac.id</small>
+						</div>
+					</div>
+					<div class="portal-period">
+						<i class="fa fa-calendar-check-o" aria-hidden="true"></i>
+						<div>
+							<span class="portal-context-label">Periode Akademik</span>
+							<strong>2026/2027 GANJIL REGULER</strong>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<!-- Main content -->
+			<section class="content">
+				<!-- Info boxes -->
+
+    <!-- Main content -->
+
+
+      <div class="row">
+
+        <div class="col-md-3">
+
+
+          <div class="box box-solid">
+				<div class="box-header with-border">
+				  <h3 class="box-title">SYAMIL HAFIZH</h3>
+
+				  <div class="box-tools">
+					<button type="button" class="btn btn-box-tool" data-widget="collapse"><i class="fa fa-minus"></i>
+					</button>
+				  </div>
+				</div>
+
+				<div class="box-body">
+
+					<div class="form-group">
+						<p align="center">
+						  <img src='https://akademik.upnvj.ac.id/app/get_foto_mahasiswa' class="img-thumbnail" width='120' height='150'>
+					   </p>
+					</div>
+
+
+					<div class="table-responsive">
+					<table class="table table-hover table-striped">
+						<thead>
+                           <tr>
+							<th colspan="2" class="text-center">INFORMASI</th>
+						  </tr>
+						</thead>
+						<tbody>
+						    <tr><td>Nama</td><td>Syamil Hafizh</td></tr>
+						    <tr><td>NPM</td><td>2410511042</td></tr>
+						    <tr><td>Angkatan</td><td>2024</td></tr>
+						    <tr><td>Program Studi</td><td>Informatika S.1</td></tr>
+						    <tr><td>Kurikulum</td><td>511.2024</td></tr>
+						    <tr><td>Konsentrasi</td><td></td></tr>
+						    <tr><td>Beban SKS</td><td>144</td></tr>
+						    <tr><td>SKS Tempuh</td><td></td></tr>
+						    <tr><td>IPK</td><td>3.82</td></tr>
+						</tbody>
+					</table>
+					</div>
+
+					<p></p>
+					<div class="table-responsive">
+					<table class="table table-hover table-striped">
+						<thead>
+                           <tr>
+							<th colspan="2" class="text-center">STATUS KRS</th>
+						  </tr>
+						</thead>
+						<tbody>
+						    <tr><td>SKS PROGRAM</td><td>20 Sks</td></tr>
+						    <tr><td>MAKS SKS PROGRAM</td><td>24 Sks</td></tr>
+							<tr><td>STATUS BUKA KRS OLEH PA</td><td><span class="label label-success">Dibuka</span></td></tr>
+											<tr><td>STATUS CETAK KST</td><td>Sudah DiCetak</td></tr>
+							<tr><td>CETAK KHS</td><td><form action="https://akademik.upnvj.ac.id/app/khs_cetak/2026/1/1" target="_blank" style="display:inline-block" class="js-report-pdf" data-report-name="Kartu Hasil Studi (KHS)" data-report-logo="https://akademik.upnvj.ac.id/images/logo.png" method="post" accept-charset="utf-8">
+<input type="hidden" name="siakad_production_csrf_token" value="0aade1f976e02cfe5279dfbc79e558db" />                                     
+<button type="submit" class="btn btn-success">CETAK KHS</button></form></td></tr>
+							<tr><td>CETAK KRS</td><td><form action="https://akademik.upnvj.ac.id/app/krs_cetak/2026/1/1" target="_blank" style="display:inline-block" class="js-report-pdf" data-report-name="Kartu Studi Tetap (KST)" data-report-logo="https://akademik.upnvj.ac.id/images/logo.png" method="post" accept-charset="utf-8">
+<input type="hidden" name="siakad_production_csrf_token" value="0aade1f976e02cfe5279dfbc79e558db" />                                                                                
+<button type="submit" class="btn btn-primary">CETAK KST</button></form></td></tr>
+
+						    <tr><td>SAH KRS OLEH PA</td><td>Sah</td></tr>
+							<tr><td colspan="2">
+							</td></tr>
+						</tbody>
+					</table>
+					</div>
+
+				</div>
+
+				<!-- /.box-body -->
+				<div class="box-footer">
+
+
+
+
+				</div>
+				<!-- /.box-footer -->
+          </div>
+          <!-- /. box -->
+
+
+
+          <!-- /. box -->
+
+        </div>
+        <!-- /.col -->
+
+	<div class="col-md-9">
+		<div class="nav-tabs-custom">
+            <ul class="nav nav-tabs">
+              <li class="active"><a href="#tab_1" data-toggle="tab" aria-expanded="false">Kartu Rencana Studi</a></li>
+
+
+            </ul>
+            <div class="tab-content">
+              <div class="tab-pane active" id="tab_1">
+
+
+
+				<div>
+
+<div class="alert alert-info alert-dismissible">
+					<h4><i class="icon fa fa-ban"></i> Informasi!</h4>
+				Bagi anda penerima Beasiswa BIDIKMISI Atau KJMU Untuk Melakukan registrasi dan pengisian KRS, silahkan Cetak KHS Terlebih dahulu.
+                </div>
+					<div class="table-responsive">
+					<table class="table table-hover table-striped">
+					    <caption><h3>Periode Pengisian KRS :: 2026/2027 Ganjil Reguler ::</h3>
+						<h4>04 Aug 2026 Pukul 15:00 WIB s/d 06 Aug 2026 Pukul 23:59 WIB</h4>
+						</caption>
+						<thead>
+                           <tr>
+							<th class="text-center">No</th>
+							<th class="text-center">Hapus</th>
+							<th class="text-center">Kodemk</th>
+							<th class="text-center">Matakuliah</th>
+							<th class="text-center">Kelas</th>
+							<th class="text-center">Sks</th>
+							<th class="text-center">Jadwal Pertemuan</th>
+							
+							<th class="text-center">Dosen</th>
+														<th class="text-center">User Entri </th>
+							<th class="text-center">Update Terakhir </th>
+						  </tr>
+						</thead>
+						<tbody>
+					 <tr>
+						<td align="center">1</th>
+						<td align="center"> </th>
+						<td nowrap="nowrap">INF124603</td>
+						<td nowrap="nowrap">Disseminasi Luaran</td>
+						<td align="center">MAGA1</td>
+						<td align="center">1</td>
+											<td style="max-width: 270px;"></td>
+						
+						<td></td>
+												<td>2410511042</td>
+						<td>05/08/2026 04:46:21</td>
+					  </tr>
+					 <tr>
+						<td align="center">2</th>
+						<td align="center"> </th>
+						<td nowrap="nowrap">INF124602</td>
+						<td nowrap="nowrap">Kerja Praktik</td>
+						<td align="center">MAGA1</td>
+						<td align="center">2</td>
+											<td style="max-width: 270px;"></td>
+						
+						<td></td>
+												<td>2410511042</td>
+						<td>05/08/2026 04:46:14</td>
+					  </tr>
+					 <tr>
+						<td align="center">3</th>
+						<td align="center"> </th>
+						<td nowrap="nowrap">INFMBKM03</td>
+						<td nowrap="nowrap">MBKM Magang/Praktik Kerja</td>
+						<td align="center">MAGA1</td>
+						<td align="center">17</td>
+											<td style="max-width: 270px;"></td>
+						
+						<td></td>
+												<td>2410511042</td>
+						<td>05/08/2026 04:46:05</td>
+					  </tr>
+
+						</tbody>
+
+						<tfoot>
+							<tr>
+							  <td colspan="10">
+									<ul>
+									    <li>Anda tidak diperkenankan menghapus record kelas yang timbul secara otomatis pada saat mengisi krs, hal ini dikarenakan anda diwajibkan untuk mengambil matakuliah yang belum Lulus disemester sebelumnya  </li>
+										<li>KRS yang sudah memiliki Nilai tidak dapat dihapus, pastikan anda mengisi KRS di Tahun Akademik yang benar, laporkan apabila ada kejanggalan Tahun Akademik yang salah  </li>
+										<li>Anda hanya dapat mengisi krs pada periode pengisian sesuai dengan range waktu yang ditampilkan</li>
+										<li>Syarat Pengisian KRS, anda sudah melakukan pembayaran kewajiban mahasiswa</li>
+										<li>Syarat Pengisian KRS, anda sudah melakukan pengisian EDOM Periode Sebelumnya</li>
+										<li>Pembayaran Kewajiban Mahasiswa Hanya Melalui SPC (Student Payment Center) Bank BNI46, Pastikan anda sudah mengecek Nominal tagihan pada Data Keuangan</li>
+										<li>Tidak Ada Pengisian KRS yang dilakukan oleh Staff Akademik, KRS hanya dapat dientri Mhs pada masa Pengisian Saja</li>
+										<li>Bagi Mhs yang telat melakukan Pengisian maka Status Akademik Akan Diubah Menjadi Non Aktif </li>
+									</ul>
+							  </td>
+							</tr>
+
+						</tfoot>
+
+
+
+					</table>
+					</div>
+
+
+					<p></p>
+
+
+				<div class='alert alert-danger alert-dismissible'>
+					<h4><i class='icon fa fa-ban'></i> Error!</h4>
+				ANDA TIDAK BERADA DALAM MASA PENGISIAN KRS,  
+JADWAL PENGISIAN KRS ANDA DIBUKA MULAI 04/08/2026 15:00 s/d 06/08/2026 23:59&lt;br /&gt;
+                </div>
+		  
+
+
+				</div>
+				<!-- /.box-body -->
+
+
+
+              </div>
+              <!-- /.tab-pane -->
+
+            </div>
+            <!-- /.tab-content -->
+          </div>
+          <!-- nav-tabs-custom -->
+	</div>
+
+
+
+
+      </div>
+      <!-- /.row -->
+
+
+
+<script type="text/javascript">
+	$(document).on("change", "#jadwal", function () {
+		 var search = $("#jadwal").val();
+
+
+        $.ajax({
+            url: "https://akademik.upnvj.ac.id/app/get_jadwalinfo/"+search,
+            type: "GET",
+            success: function (resp) {
+			    $("#_hasil").html(resp);
+            },
+            error:function(event, textStatus, errorThrown) {
+                $("#_hasil").html('Error Message: '+ textStatus + ' , HTTP Error: '+errorThrown);
+            },
+			timeout: 20000
+        });
+
+	});
+
+        $(document).on("change", "#jadwal_pbi", function () {
+		 var search = $("#jadwal_pbi").val();
+
+
+        $.ajax({
+            url: "https://akademik.upnvj.ac.id/app/get_jadwalinfo/"+search,
+            type: "GET",
+            success: function (resp) {
+			    $("#_hasil_pbi").html(resp);
+            },
+            error:function(event, textStatus, errorThrown) {
+                $("#_hasil_pbi").html('Error Message: '+ textStatus + ' , HTTP Error: '+errorThrown);
+            },
+			timeout: 20000
+        });
+
+	});
+</script>
+</section><!-- /.content -->
+</div><!-- /.content-wrapper -->
+
+<footer class="main-footer">
+  <div class="pull-right hidden-xs">
+    Halaman ini dimuat dalam 0.2899 detik, Penggunaan memory 3.22MB , resolusi minimal 1280x720
+  </div>
+  <strong>Copyright &copy; 2026 UPN Veteran Jakarta.</strong> All rights reserved.
+  <span class="label label-info">5 Online.</span>
+</footer>
+</div><!-- ./wrapper -->
+</body>
+
+</html>

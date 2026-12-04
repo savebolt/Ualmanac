@@ -1,0 +1,44 @@
+{
+  "name": "app",
+  "version": "0.2.0",
+  "description": "",
+  "type": "module",
+  "scripts": {
+    "dev": "vite dev",
+    "build": "vite build",
+    "preview": "vite preview",
+    "prepare": "svelte-kit sync || echo ''",
+    "check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
+    "check:watch": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json --watch",
+    "tauri": "tauri",
+    "dev:app": "tauri dev",
+    "build:fast": "vite build && cargo build --manifest-path src-tauri/Cargo.toml --profile fast --features custom-protocol",
+    "build:quick": "npm run build:fast && node scripts/copy-dist.mjs fast",
+    "build:release": "tauri build --no-bundle -- --features custom-protocol",
+    "build:dist": "npm run build:release && node scripts/copy-dist.mjs release",
+    "build:linux": "docker build --target export --output type=local,dest=dist-linux -f Dockerfile.linux .",
+    "test:linux": "docker build --target build -t leads-linux-test -f Dockerfile.linux . && docker build -f Dockerfile.test -t leads-linux-run . && docker run --rm --shm-size=1g --security-opt seccomp=unconfined -v \"%CD%/dist-linux:/pkg:ro\" -v \"%CD%/test-out:/out\" leads-linux-run",
+    "android:build": "node scripts/android-build.mjs",
+    "statecheck": "node scripts/statecheck.mjs",
+    "themecheck": "node scripts/themecheck.mjs",
+    "siakad:crawl": "node scripts/siakad-crawl.mjs",
+    "siakad:redact": "node scripts/siakad-redact.mjs",
+    "siakad:audit": "node scripts/siakad-audit.mjs"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@tauri-apps/api": "^2",
+    "@tauri-apps/plugin-deep-link": "^2.6.3",
+    "@tauri-apps/plugin-opener": "^2"
+  },
+  "devDependencies": {
+    "@sveltejs/adapter-static": "^3.0.10",
+    "@sveltejs/kit": "^2.65.1",
+    "@sveltejs/vite-plugin-svelte": "^7.1.2",
+    "@tauri-apps/cli": "^2",
+    "svelte": "^5.56.3",
+    "svelte-check": "^4.6.0",
+    "typescript": "~6.0.3",
+    "vite": "^8.0.16"
+  }
+}

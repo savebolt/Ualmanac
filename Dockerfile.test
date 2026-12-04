@@ -1,0 +1,15 @@
+FROM leads-linux-test
+
+RUN apt-get update && apt-get install -y --no-install-recommends \
+        xvfb \
+        x11-utils \
+        imagemagick \
+        dbus-x11 \
+    && rm -rf /var/lib/apt/lists/*
+
+# .deb dipasang saat runtime lewat volume /pkg, karena `.dockerignore`
+# mengecualikan dist-linux dari build context.
+COPY test-linux.sh /test-linux.sh
+RUN chmod +x /test-linux.sh
+
+CMD ["/test-linux.sh"]

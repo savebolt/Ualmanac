@@ -1,0 +1,4008 @@
+{
+  "capturedAt": "2026-11-12T07:23:32.908Z",
+  "host": "akademik.upnvj.ac.id",
+  "routes": [
+    "/app",
+    "/app/biodata",
+    "/app/jadwal",
+    "/app/kelas_kuliah",
+    "/app/krs",
+    "/app/transkrip",
+    "/app/nilai",
+    "/app/keuangan",
+    "/app/edom",
+    "/app/evaluasi_diri_matakuliah",
+    "/app/konsultasi",
+    "/app/konsultasidikjar",
+    "/app/rps_matakuliah",
+    "/app/sket",
+    "/app/uts",
+    "/app/uas"
+  ],
+  "responses": [
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/fontawesome/css/font-awesome.min.css?v=0",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 23739,
+      "file": "net/001-assets_plugins_fontawesome_css_font-awesome.min.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/css/login.css?v=0",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 7301,
+      "file": "net/002-assets_dist_css_login.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/bootstrap/css/bootstrap.min.css?v=0",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 117150,
+      "file": "net/003-assets_bootstrap_css_bootstrap.min.css.css"
+    },
+    {
+      "url": "https://myauth.upnvj.ac.id/realms/one-upnvj-apps/protocol/openid-connect/auth?client_id=siakad-mahasiswa&redirect_uri=https%3A%2F%2Fakademik.upnvj.ac.id%2Fmyauth%2Foneupnvj&response_type=code&scope=openid+profile+email&state=9eb1628e0d0d3575a4b84403f311052141c181eeef1f6939f1f432b89a5d8af7&nonce=55761797c664fa506121489f7d91b4f81e58ed8ecdc758a87cb78c471ec1af98&code_challenge=ObROSg3C77PWsgQo4YbPG0-9W24k01CBT8g9QZe9KMw&code_challenge_method=S256",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/html",
+      "bytes": 8913,
+      "file": "net/004-realms_one-upnvj-apps_protocol_openid-connect_auth.html"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/app",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/html",
+      "bytes": 21430,
+      "file": "net/005-app.html"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/bootstrap/css/bootstrap.min.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 117150,
+      "file": "net/006-assets_bootstrap_css_bootstrap.min.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/fontawesome/css/font-awesome.min.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 23739,
+      "file": "net/007-assets_plugins_fontawesome_css_font-awesome.min.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/datepicker/datepicker3.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 33745,
+      "file": "net/009-assets_plugins_datepicker_datepicker3.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/ionicons/css/ionicons.min.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 51284,
+      "file": "net/008-assets_plugins_ionicons_css_ionicons.min.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/timepicker/bootstrap-timepicker.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 2780,
+      "file": "net/010-assets_plugins_timepicker_bootstrap-timepicker.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/datatables/dataTables.bootstrap.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 4752,
+      "file": "net/011-assets_plugins_datatables_dataTables.bootstrap.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/autocomplete/autocomplete.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 1421,
+      "file": "net/012-assets_plugins_autocomplete_autocomplete.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/css/AdminLTE.min.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 75844,
+      "file": "net/013-assets_dist_css_AdminLTE.min.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/css/ekko-lightbox.min.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 924,
+      "file": "net/014-assets_dist_css_ekko-lightbox.min.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/bootstrap-wysihtml5/bootstrap3-wysihtml5.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 2334,
+      "file": "net/016-assets_plugins_bootstrap-wysihtml5_bootstrap3-wysihtml5.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/css/Pace.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 9388,
+      "file": "net/015-assets_dist_css_Pace.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/css/skins/_all-skins.min.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 20081,
+      "file": "net/017-assets_dist_css_skins__all-skins.min.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/colorbox/colorbox.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 4474,
+      "file": "net/018-assets_plugins_colorbox_colorbox.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/css/portal.css?v=0",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 28777,
+      "file": "net/019-assets_dist_css_portal.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/jQuery/jQuery-2.1.3.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 84319,
+      "file": "net/020-assets_plugins_jQuery_jQuery-2.1.3.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/jQueryUI/jquery-ui-1.10.3.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 131019,
+      "file": "net/021-assets_plugins_jQueryUI_jquery-ui-1.10.3.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/bootstrap/js/bootstrap.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 35452,
+      "file": "net/022-assets_bootstrap_js_bootstrap.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/slimScroll/jquery.slimscroll.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 6230,
+      "file": "net/023-assets_plugins_slimScroll_jquery.slimscroll.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/fastclick/fastclick.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 8776,
+      "file": "net/024-assets_plugins_fastclick_fastclick.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/js/app.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 6268,
+      "file": "net/025-assets_dist_js_app.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/js/ekko-lightbox.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 12561,
+      "file": "net/028-assets_dist_js_ekko-lightbox.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/datatables/dataTables.bootstrap.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 6858,
+      "file": "net/027-assets_plugins_datatables_dataTables.bootstrap.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/datatables/jquery.dataTables.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 377497,
+      "file": "net/026-assets_plugins_datatables_jquery.dataTables.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/pace/pace.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 12363,
+      "file": "net/029-assets_plugins_pace_pace.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/autocomplete/jquery.ui.autocomplete.html.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 1104,
+      "file": "net/030-assets_plugins_autocomplete_jquery.ui.autocomplete.html.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/bootstrap-wysihtml5/bootstrap3-wysihtml5.all.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 137448,
+      "file": "net/031-assets_plugins_bootstrap-wysihtml5_bootstrap3-wysihtml5.all.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/colorbox/jquery.colorbox-min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 11960,
+      "file": "net/032-assets_plugins_colorbox_jquery.colorbox-min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/js/custom.js?v=0",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 19829,
+      "file": "net/033-assets_dist_js_custom.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/noty/layouts/bottomRight.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 719,
+      "file": "net/035-assets_plugins_noty_layouts_bottomRight.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/noty/themes/default.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 9389,
+      "file": "net/036-assets_plugins_noty_themes_default.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/app",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/html",
+      "bytes": 21430,
+      "file": "net/037-app.html"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/noty/jquery.noty.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 16478,
+      "file": "net/034-assets_plugins_noty_jquery.noty.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/app",
+      "mime": "text/html",
+      "bytes": 22359,
+      "file": "html/app.html"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/bootstrap/css/bootstrap.min.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 117150,
+      "file": "net/038-assets_bootstrap_css_bootstrap.min.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/fontawesome/css/font-awesome.min.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 23739,
+      "file": "net/039-assets_plugins_fontawesome_css_font-awesome.min.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/datepicker/datepicker3.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 33745,
+      "file": "net/041-assets_plugins_datepicker_datepicker3.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/ionicons/css/ionicons.min.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 51284,
+      "file": "net/040-assets_plugins_ionicons_css_ionicons.min.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/timepicker/bootstrap-timepicker.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 2780,
+      "file": "net/042-assets_plugins_timepicker_bootstrap-timepicker.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/datatables/dataTables.bootstrap.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 4752,
+      "file": "net/043-assets_plugins_datatables_dataTables.bootstrap.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/autocomplete/autocomplete.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 1421,
+      "file": "net/044-assets_plugins_autocomplete_autocomplete.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/css/ekko-lightbox.min.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 924,
+      "file": "net/046-assets_dist_css_ekko-lightbox.min.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/css/AdminLTE.min.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 75844,
+      "file": "net/045-assets_dist_css_AdminLTE.min.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/css/Pace.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 9388,
+      "file": "net/047-assets_dist_css_Pace.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/colorbox/colorbox.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 4474,
+      "file": "net/050-assets_plugins_colorbox_colorbox.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/css/skins/_all-skins.min.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 20081,
+      "file": "net/049-assets_dist_css_skins__all-skins.min.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/css/portal.css?v=0",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 28777,
+      "file": "net/051-assets_dist_css_portal.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/bootstrap-wysihtml5/bootstrap3-wysihtml5.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 2334,
+      "file": "net/048-assets_plugins_bootstrap-wysihtml5_bootstrap3-wysihtml5.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/jQuery/jQuery-2.1.3.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 84319,
+      "file": "net/052-assets_plugins_jQuery_jQuery-2.1.3.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/bootstrap/js/bootstrap.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 35452,
+      "file": "net/054-assets_bootstrap_js_bootstrap.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/jQueryUI/jquery-ui-1.10.3.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 131019,
+      "file": "net/053-assets_plugins_jQueryUI_jquery-ui-1.10.3.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/slimScroll/jquery.slimscroll.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 6230,
+      "file": "net/055-assets_plugins_slimScroll_jquery.slimscroll.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/fastclick/fastclick.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 8776,
+      "file": "net/056-assets_plugins_fastclick_fastclick.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/js/app.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 6268,
+      "file": "net/057-assets_dist_js_app.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/datatables/jquery.dataTables.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 377497,
+      "file": "net/058-assets_plugins_datatables_jquery.dataTables.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/js/ekko-lightbox.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 12561,
+      "file": "net/060-assets_dist_js_ekko-lightbox.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/datatables/dataTables.bootstrap.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 6858,
+      "file": "net/059-assets_plugins_datatables_dataTables.bootstrap.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/pace/pace.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 12363,
+      "file": "net/061-assets_plugins_pace_pace.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/autocomplete/jquery.ui.autocomplete.html.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 1104,
+      "file": "net/062-assets_plugins_autocomplete_jquery.ui.autocomplete.html.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/bootstrap-wysihtml5/bootstrap3-wysihtml5.all.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 137448,
+      "file": "net/063-assets_plugins_bootstrap-wysihtml5_bootstrap3-wysihtml5.all.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/colorbox/jquery.colorbox-min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 11960,
+      "file": "net/064-assets_plugins_colorbox_jquery.colorbox-min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/js/custom.js?v=0",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 19829,
+      "file": "net/065-assets_dist_js_custom.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/noty/jquery.noty.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 16478,
+      "file": "net/066-assets_plugins_noty_jquery.noty.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/noty/themes/default.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 9389,
+      "file": "net/068-assets_plugins_noty_themes_default.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/noty/layouts/bottomRight.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 719,
+      "file": "net/067-assets_plugins_noty_layouts_bottomRight.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/app/biodata",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/html",
+      "bytes": 18999,
+      "file": "net/069-app_biodata.html"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/app/biodata",
+      "mime": "text/html",
+      "bytes": 20051,
+      "file": "html/app_biodata.html"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/bootstrap/css/bootstrap.min.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 117150,
+      "file": "net/070-assets_bootstrap_css_bootstrap.min.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/ionicons/css/ionicons.min.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 51284,
+      "file": "net/072-assets_plugins_ionicons_css_ionicons.min.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/fontawesome/css/font-awesome.min.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 23739,
+      "file": "net/071-assets_plugins_fontawesome_css_font-awesome.min.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/datepicker/datepicker3.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 33745,
+      "file": "net/073-assets_plugins_datepicker_datepicker3.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/timepicker/bootstrap-timepicker.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 2780,
+      "file": "net/074-assets_plugins_timepicker_bootstrap-timepicker.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/datatables/dataTables.bootstrap.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 4752,
+      "file": "net/075-assets_plugins_datatables_dataTables.bootstrap.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/autocomplete/autocomplete.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 1421,
+      "file": "net/076-assets_plugins_autocomplete_autocomplete.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/css/AdminLTE.min.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 75844,
+      "file": "net/077-assets_dist_css_AdminLTE.min.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/css/ekko-lightbox.min.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 924,
+      "file": "net/078-assets_dist_css_ekko-lightbox.min.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/css/Pace.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 9388,
+      "file": "net/079-assets_dist_css_Pace.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/bootstrap-wysihtml5/bootstrap3-wysihtml5.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 2334,
+      "file": "net/080-assets_plugins_bootstrap-wysihtml5_bootstrap3-wysihtml5.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/css/skins/_all-skins.min.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 20081,
+      "file": "net/081-assets_dist_css_skins__all-skins.min.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/colorbox/colorbox.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 4474,
+      "file": "net/082-assets_plugins_colorbox_colorbox.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/css/portal.css?v=0",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 28777,
+      "file": "net/083-assets_dist_css_portal.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/jQuery/jQuery-2.1.3.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 84319,
+      "file": "net/084-assets_plugins_jQuery_jQuery-2.1.3.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/jQueryUI/jquery-ui-1.10.3.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 131019,
+      "file": "net/085-assets_plugins_jQueryUI_jquery-ui-1.10.3.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/bootstrap/js/bootstrap.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 35452,
+      "file": "net/086-assets_bootstrap_js_bootstrap.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/slimScroll/jquery.slimscroll.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 6230,
+      "file": "net/087-assets_plugins_slimScroll_jquery.slimscroll.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/fastclick/fastclick.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 8776,
+      "file": "net/088-assets_plugins_fastclick_fastclick.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/js/app.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 6268,
+      "file": "net/089-assets_dist_js_app.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/datatables/jquery.dataTables.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 377497,
+      "file": "net/090-assets_plugins_datatables_jquery.dataTables.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/datatables/dataTables.bootstrap.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 6858,
+      "file": "net/091-assets_plugins_datatables_dataTables.bootstrap.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/js/ekko-lightbox.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 12561,
+      "file": "net/092-assets_dist_js_ekko-lightbox.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/pace/pace.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 12363,
+      "file": "net/093-assets_plugins_pace_pace.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/autocomplete/jquery.ui.autocomplete.html.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 1104,
+      "file": "net/094-assets_plugins_autocomplete_jquery.ui.autocomplete.html.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/js/custom.js?v=0",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 19829,
+      "file": "net/097-assets_dist_js_custom.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/bootstrap-wysihtml5/bootstrap3-wysihtml5.all.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 137448,
+      "file": "net/095-assets_plugins_bootstrap-wysihtml5_bootstrap3-wysihtml5.all.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/colorbox/jquery.colorbox-min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 11960,
+      "file": "net/096-assets_plugins_colorbox_jquery.colorbox-min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/noty/jquery.noty.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 16478,
+      "file": "net/098-assets_plugins_noty_jquery.noty.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/noty/layouts/bottomRight.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 719,
+      "file": "net/099-assets_plugins_noty_layouts_bottomRight.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/noty/themes/default.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 9389,
+      "file": "net/100-assets_plugins_noty_themes_default.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/app/jadwal",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/html",
+      "bytes": 132278,
+      "file": "net/101-app_jadwal.html"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/app/jadwal",
+      "mime": "text/html",
+      "bytes": 129978,
+      "file": "html/app_jadwal.html"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/bootstrap/css/bootstrap.min.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 117150,
+      "file": "net/102-assets_bootstrap_css_bootstrap.min.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/fontawesome/css/font-awesome.min.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 23739,
+      "file": "net/103-assets_plugins_fontawesome_css_font-awesome.min.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/ionicons/css/ionicons.min.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 51284,
+      "file": "net/104-assets_plugins_ionicons_css_ionicons.min.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/datepicker/datepicker3.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 33745,
+      "file": "net/105-assets_plugins_datepicker_datepicker3.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/timepicker/bootstrap-timepicker.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 2780,
+      "file": "net/106-assets_plugins_timepicker_bootstrap-timepicker.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/datatables/dataTables.bootstrap.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 4752,
+      "file": "net/107-assets_plugins_datatables_dataTables.bootstrap.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/autocomplete/autocomplete.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 1421,
+      "file": "net/108-assets_plugins_autocomplete_autocomplete.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/css/AdminLTE.min.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 75844,
+      "file": "net/109-assets_dist_css_AdminLTE.min.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/css/ekko-lightbox.min.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 924,
+      "file": "net/110-assets_dist_css_ekko-lightbox.min.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/css/Pace.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 9388,
+      "file": "net/111-assets_dist_css_Pace.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/bootstrap-wysihtml5/bootstrap3-wysihtml5.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 2334,
+      "file": "net/112-assets_plugins_bootstrap-wysihtml5_bootstrap3-wysihtml5.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/css/skins/_all-skins.min.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 20081,
+      "file": "net/113-assets_dist_css_skins__all-skins.min.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/colorbox/colorbox.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 4474,
+      "file": "net/114-assets_plugins_colorbox_colorbox.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/css/portal.css?v=0",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 28777,
+      "file": "net/115-assets_dist_css_portal.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/jQuery/jQuery-2.1.3.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 84319,
+      "file": "net/116-assets_plugins_jQuery_jQuery-2.1.3.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/jQueryUI/jquery-ui-1.10.3.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 131019,
+      "file": "net/117-assets_plugins_jQueryUI_jquery-ui-1.10.3.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/bootstrap/js/bootstrap.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 35452,
+      "file": "net/118-assets_bootstrap_js_bootstrap.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/slimScroll/jquery.slimscroll.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 6230,
+      "file": "net/119-assets_plugins_slimScroll_jquery.slimscroll.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/js/app.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 6268,
+      "file": "net/121-assets_dist_js_app.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/fastclick/fastclick.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 8776,
+      "file": "net/120-assets_plugins_fastclick_fastclick.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/datatables/jquery.dataTables.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 377497,
+      "file": "net/122-assets_plugins_datatables_jquery.dataTables.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/js/ekko-lightbox.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 12561,
+      "file": "net/124-assets_dist_js_ekko-lightbox.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/datatables/dataTables.bootstrap.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 6858,
+      "file": "net/123-assets_plugins_datatables_dataTables.bootstrap.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/autocomplete/jquery.ui.autocomplete.html.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 1104,
+      "file": "net/126-assets_plugins_autocomplete_jquery.ui.autocomplete.html.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/pace/pace.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 12363,
+      "file": "net/125-assets_plugins_pace_pace.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/bootstrap-wysihtml5/bootstrap3-wysihtml5.all.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 137448,
+      "file": "net/127-assets_plugins_bootstrap-wysihtml5_bootstrap3-wysihtml5.all.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/colorbox/jquery.colorbox-min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 11960,
+      "file": "net/128-assets_plugins_colorbox_jquery.colorbox-min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/js/custom.js?v=0",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 19829,
+      "file": "net/129-assets_dist_js_custom.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/noty/layouts/bottomRight.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 719,
+      "file": "net/131-assets_plugins_noty_layouts_bottomRight.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/noty/jquery.noty.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 16478,
+      "file": "net/130-assets_plugins_noty_jquery.noty.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/noty/themes/default.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 9389,
+      "file": "net/132-assets_plugins_noty_themes_default.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/app/kelas_kuliah",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/html",
+      "bytes": 18412,
+      "file": "net/133-app_kelas_kuliah.html"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/app/kelas_kuliah",
+      "mime": "text/html",
+      "bytes": 19440,
+      "file": "html/app_kelas_kuliah.html"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/bootstrap/css/bootstrap.min.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 117150,
+      "file": "net/134-assets_bootstrap_css_bootstrap.min.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/fontawesome/css/font-awesome.min.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 23739,
+      "file": "net/135-assets_plugins_fontawesome_css_font-awesome.min.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/ionicons/css/ionicons.min.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 51284,
+      "file": "net/136-assets_plugins_ionicons_css_ionicons.min.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/datepicker/datepicker3.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 33745,
+      "file": "net/137-assets_plugins_datepicker_datepicker3.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/timepicker/bootstrap-timepicker.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 2780,
+      "file": "net/138-assets_plugins_timepicker_bootstrap-timepicker.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/autocomplete/autocomplete.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 1421,
+      "file": "net/140-assets_plugins_autocomplete_autocomplete.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/datatables/dataTables.bootstrap.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 4752,
+      "file": "net/139-assets_plugins_datatables_dataTables.bootstrap.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/css/ekko-lightbox.min.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 924,
+      "file": "net/142-assets_dist_css_ekko-lightbox.min.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/css/AdminLTE.min.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 75844,
+      "file": "net/141-assets_dist_css_AdminLTE.min.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/css/Pace.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 9388,
+      "file": "net/143-assets_dist_css_Pace.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/bootstrap-wysihtml5/bootstrap3-wysihtml5.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 2334,
+      "file": "net/144-assets_plugins_bootstrap-wysihtml5_bootstrap3-wysihtml5.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/css/skins/_all-skins.min.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 20081,
+      "file": "net/145-assets_dist_css_skins__all-skins.min.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/css/portal.css?v=0",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 28777,
+      "file": "net/147-assets_dist_css_portal.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/colorbox/colorbox.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 4474,
+      "file": "net/146-assets_plugins_colorbox_colorbox.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/jQuery/jQuery-2.1.3.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 84319,
+      "file": "net/148-assets_plugins_jQuery_jQuery-2.1.3.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/bootstrap/js/bootstrap.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 35452,
+      "file": "net/150-assets_bootstrap_js_bootstrap.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/jQueryUI/jquery-ui-1.10.3.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 131019,
+      "file": "net/149-assets_plugins_jQueryUI_jquery-ui-1.10.3.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/slimScroll/jquery.slimscroll.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 6230,
+      "file": "net/151-assets_plugins_slimScroll_jquery.slimscroll.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/fastclick/fastclick.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 8776,
+      "file": "net/152-assets_plugins_fastclick_fastclick.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/js/app.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 6268,
+      "file": "net/153-assets_dist_js_app.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/datatables/jquery.dataTables.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 377497,
+      "file": "net/154-assets_plugins_datatables_jquery.dataTables.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/datatables/dataTables.bootstrap.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 6858,
+      "file": "net/155-assets_plugins_datatables_dataTables.bootstrap.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/pace/pace.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 12363,
+      "file": "net/157-assets_plugins_pace_pace.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/autocomplete/jquery.ui.autocomplete.html.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 1104,
+      "file": "net/158-assets_plugins_autocomplete_jquery.ui.autocomplete.html.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/js/ekko-lightbox.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 12561,
+      "file": "net/156-assets_dist_js_ekko-lightbox.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/colorbox/jquery.colorbox-min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 11960,
+      "file": "net/160-assets_plugins_colorbox_jquery.colorbox-min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/js/custom.js?v=0",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 19829,
+      "file": "net/161-assets_dist_js_custom.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/bootstrap-wysihtml5/bootstrap3-wysihtml5.all.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 137448,
+      "file": "net/159-assets_plugins_bootstrap-wysihtml5_bootstrap3-wysihtml5.all.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/noty/jquery.noty.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 16478,
+      "file": "net/162-assets_plugins_noty_jquery.noty.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/noty/layouts/bottomRight.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 719,
+      "file": "net/163-assets_plugins_noty_layouts_bottomRight.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/noty/themes/default.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 9389,
+      "file": "net/164-assets_plugins_noty_themes_default.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/app/krs",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/html",
+      "bytes": 23310,
+      "file": "net/165-app_krs.html"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/app/krs",
+      "mime": "text/html",
+      "bytes": 24357,
+      "file": "html/app_krs.html"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/bootstrap/css/bootstrap.min.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 117150,
+      "file": "net/166-assets_bootstrap_css_bootstrap.min.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/fontawesome/css/font-awesome.min.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 23739,
+      "file": "net/167-assets_plugins_fontawesome_css_font-awesome.min.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/ionicons/css/ionicons.min.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 51284,
+      "file": "net/168-assets_plugins_ionicons_css_ionicons.min.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/datepicker/datepicker3.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 33745,
+      "file": "net/169-assets_plugins_datepicker_datepicker3.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/autocomplete/autocomplete.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 1421,
+      "file": "net/172-assets_plugins_autocomplete_autocomplete.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/timepicker/bootstrap-timepicker.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 2780,
+      "file": "net/170-assets_plugins_timepicker_bootstrap-timepicker.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/datatables/dataTables.bootstrap.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 4752,
+      "file": "net/171-assets_plugins_datatables_dataTables.bootstrap.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/css/Pace.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 9388,
+      "file": "net/175-assets_dist_css_Pace.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/css/AdminLTE.min.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 75844,
+      "file": "net/173-assets_dist_css_AdminLTE.min.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/css/ekko-lightbox.min.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 924,
+      "file": "net/174-assets_dist_css_ekko-lightbox.min.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/bootstrap-wysihtml5/bootstrap3-wysihtml5.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 2334,
+      "file": "net/176-assets_plugins_bootstrap-wysihtml5_bootstrap3-wysihtml5.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/css/skins/_all-skins.min.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 20081,
+      "file": "net/177-assets_dist_css_skins__all-skins.min.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/colorbox/colorbox.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 4474,
+      "file": "net/178-assets_plugins_colorbox_colorbox.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/css/portal.css?v=0",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 28777,
+      "file": "net/179-assets_dist_css_portal.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/jQuery/jQuery-2.1.3.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 84319,
+      "file": "net/180-assets_plugins_jQuery_jQuery-2.1.3.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/jQueryUI/jquery-ui-1.10.3.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 131019,
+      "file": "net/181-assets_plugins_jQueryUI_jquery-ui-1.10.3.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/bootstrap/js/bootstrap.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 35452,
+      "file": "net/182-assets_bootstrap_js_bootstrap.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/fastclick/fastclick.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 8776,
+      "file": "net/184-assets_plugins_fastclick_fastclick.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/js/app.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 6268,
+      "file": "net/185-assets_dist_js_app.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/slimScroll/jquery.slimscroll.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 6230,
+      "file": "net/183-assets_plugins_slimScroll_jquery.slimscroll.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/datatables/jquery.dataTables.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 377497,
+      "file": "net/186-assets_plugins_datatables_jquery.dataTables.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/datatables/dataTables.bootstrap.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 6858,
+      "file": "net/187-assets_plugins_datatables_dataTables.bootstrap.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/js/ekko-lightbox.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 12561,
+      "file": "net/188-assets_dist_js_ekko-lightbox.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/pace/pace.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 12363,
+      "file": "net/189-assets_plugins_pace_pace.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/autocomplete/jquery.ui.autocomplete.html.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 1104,
+      "file": "net/190-assets_plugins_autocomplete_jquery.ui.autocomplete.html.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/bootstrap-wysihtml5/bootstrap3-wysihtml5.all.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 137448,
+      "file": "net/191-assets_plugins_bootstrap-wysihtml5_bootstrap3-wysihtml5.all.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/colorbox/jquery.colorbox-min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 11960,
+      "file": "net/192-assets_plugins_colorbox_jquery.colorbox-min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/noty/jquery.noty.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 16478,
+      "file": "net/194-assets_plugins_noty_jquery.noty.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/noty/layouts/bottomRight.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 719,
+      "file": "net/195-assets_plugins_noty_layouts_bottomRight.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/js/custom.js?v=0",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 19829,
+      "file": "net/193-assets_dist_js_custom.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/noty/themes/default.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 9389,
+      "file": "net/196-assets_plugins_noty_themes_default.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/app/transkrip",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/html",
+      "bytes": 39975,
+      "file": "net/197-app_transkrip.html"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/app/transkrip",
+      "mime": "text/html",
+      "bytes": 41027,
+      "file": "html/app_transkrip.html"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/bootstrap/css/bootstrap.min.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 117150,
+      "file": "net/198-assets_bootstrap_css_bootstrap.min.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/fontawesome/css/font-awesome.min.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 23739,
+      "file": "net/199-assets_plugins_fontawesome_css_font-awesome.min.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/ionicons/css/ionicons.min.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 51284,
+      "file": "net/200-assets_plugins_ionicons_css_ionicons.min.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/datepicker/datepicker3.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 33745,
+      "file": "net/201-assets_plugins_datepicker_datepicker3.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/timepicker/bootstrap-timepicker.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 2780,
+      "file": "net/202-assets_plugins_timepicker_bootstrap-timepicker.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/datatables/dataTables.bootstrap.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 4752,
+      "file": "net/203-assets_plugins_datatables_dataTables.bootstrap.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/autocomplete/autocomplete.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 1421,
+      "file": "net/204-assets_plugins_autocomplete_autocomplete.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/css/AdminLTE.min.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 75844,
+      "file": "net/205-assets_dist_css_AdminLTE.min.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/css/ekko-lightbox.min.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 924,
+      "file": "net/206-assets_dist_css_ekko-lightbox.min.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/css/Pace.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 9388,
+      "file": "net/207-assets_dist_css_Pace.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/bootstrap-wysihtml5/bootstrap3-wysihtml5.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 2334,
+      "file": "net/208-assets_plugins_bootstrap-wysihtml5_bootstrap3-wysihtml5.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/colorbox/colorbox.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 4474,
+      "file": "net/210-assets_plugins_colorbox_colorbox.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/css/skins/_all-skins.min.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 20081,
+      "file": "net/209-assets_dist_css_skins__all-skins.min.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/css/portal.css?v=0",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 28777,
+      "file": "net/211-assets_dist_css_portal.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/jQuery/jQuery-2.1.3.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 84319,
+      "file": "net/212-assets_plugins_jQuery_jQuery-2.1.3.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/bootstrap/js/bootstrap.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 35452,
+      "file": "net/214-assets_bootstrap_js_bootstrap.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/jQueryUI/jquery-ui-1.10.3.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 131019,
+      "file": "net/213-assets_plugins_jQueryUI_jquery-ui-1.10.3.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/slimScroll/jquery.slimscroll.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 6230,
+      "file": "net/215-assets_plugins_slimScroll_jquery.slimscroll.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/fastclick/fastclick.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 8776,
+      "file": "net/216-assets_plugins_fastclick_fastclick.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/js/app.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 6268,
+      "file": "net/217-assets_dist_js_app.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/datatables/jquery.dataTables.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 377497,
+      "file": "net/218-assets_plugins_datatables_jquery.dataTables.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/js/ekko-lightbox.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 12561,
+      "file": "net/220-assets_dist_js_ekko-lightbox.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/datatables/dataTables.bootstrap.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 6858,
+      "file": "net/219-assets_plugins_datatables_dataTables.bootstrap.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/pace/pace.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 12363,
+      "file": "net/221-assets_plugins_pace_pace.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/autocomplete/jquery.ui.autocomplete.html.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 1104,
+      "file": "net/222-assets_plugins_autocomplete_jquery.ui.autocomplete.html.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/bootstrap-wysihtml5/bootstrap3-wysihtml5.all.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 137448,
+      "file": "net/223-assets_plugins_bootstrap-wysihtml5_bootstrap3-wysihtml5.all.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/colorbox/jquery.colorbox-min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 11960,
+      "file": "net/224-assets_plugins_colorbox_jquery.colorbox-min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/js/custom.js?v=0",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 19829,
+      "file": "net/225-assets_dist_js_custom.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/noty/jquery.noty.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 16478,
+      "file": "net/226-assets_plugins_noty_jquery.noty.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/noty/layouts/bottomRight.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 719,
+      "file": "net/227-assets_plugins_noty_layouts_bottomRight.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/noty/themes/default.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 9389,
+      "file": "net/228-assets_plugins_noty_themes_default.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/app/nilai",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/html",
+      "bytes": 17655,
+      "file": "net/229-app_nilai.html"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/app/nilai",
+      "mime": "text/html",
+      "bytes": 18705,
+      "file": "html/app_nilai.html"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/bootstrap/css/bootstrap.min.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 117150,
+      "file": "net/230-assets_bootstrap_css_bootstrap.min.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/fontawesome/css/font-awesome.min.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 23739,
+      "file": "net/231-assets_plugins_fontawesome_css_font-awesome.min.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/ionicons/css/ionicons.min.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 51284,
+      "file": "net/232-assets_plugins_ionicons_css_ionicons.min.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/datepicker/datepicker3.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 33745,
+      "file": "net/233-assets_plugins_datepicker_datepicker3.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/datatables/dataTables.bootstrap.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 4752,
+      "file": "net/235-assets_plugins_datatables_dataTables.bootstrap.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/timepicker/bootstrap-timepicker.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 2780,
+      "file": "net/234-assets_plugins_timepicker_bootstrap-timepicker.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/autocomplete/autocomplete.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 1421,
+      "file": "net/236-assets_plugins_autocomplete_autocomplete.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/css/ekko-lightbox.min.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 924,
+      "file": "net/238-assets_dist_css_ekko-lightbox.min.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/css/AdminLTE.min.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 75844,
+      "file": "net/237-assets_dist_css_AdminLTE.min.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/css/Pace.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 9388,
+      "file": "net/239-assets_dist_css_Pace.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/bootstrap-wysihtml5/bootstrap3-wysihtml5.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 2334,
+      "file": "net/240-assets_plugins_bootstrap-wysihtml5_bootstrap3-wysihtml5.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/css/skins/_all-skins.min.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 20081,
+      "file": "net/241-assets_dist_css_skins__all-skins.min.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/colorbox/colorbox.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 4474,
+      "file": "net/242-assets_plugins_colorbox_colorbox.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/css/portal.css?v=0",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 28777,
+      "file": "net/243-assets_dist_css_portal.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/jQuery/jQuery-2.1.3.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 84319,
+      "file": "net/244-assets_plugins_jQuery_jQuery-2.1.3.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/jQueryUI/jquery-ui-1.10.3.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 131019,
+      "file": "net/245-assets_plugins_jQueryUI_jquery-ui-1.10.3.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/bootstrap/js/bootstrap.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 35452,
+      "file": "net/246-assets_bootstrap_js_bootstrap.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/fastclick/fastclick.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 8776,
+      "file": "net/248-assets_plugins_fastclick_fastclick.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/js/app.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 6268,
+      "file": "net/249-assets_dist_js_app.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/slimScroll/jquery.slimscroll.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 6230,
+      "file": "net/247-assets_plugins_slimScroll_jquery.slimscroll.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/datatables/jquery.dataTables.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 377497,
+      "file": "net/250-assets_plugins_datatables_jquery.dataTables.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/datatables/dataTables.bootstrap.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 6858,
+      "file": "net/251-assets_plugins_datatables_dataTables.bootstrap.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/pace/pace.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 12363,
+      "file": "net/253-assets_plugins_pace_pace.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/js/ekko-lightbox.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 12561,
+      "file": "net/252-assets_dist_js_ekko-lightbox.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/autocomplete/jquery.ui.autocomplete.html.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 1104,
+      "file": "net/254-assets_plugins_autocomplete_jquery.ui.autocomplete.html.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/bootstrap-wysihtml5/bootstrap3-wysihtml5.all.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 137448,
+      "file": "net/255-assets_plugins_bootstrap-wysihtml5_bootstrap3-wysihtml5.all.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/colorbox/jquery.colorbox-min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 11960,
+      "file": "net/256-assets_plugins_colorbox_jquery.colorbox-min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/js/custom.js?v=0",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 19829,
+      "file": "net/257-assets_dist_js_custom.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/noty/jquery.noty.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 16478,
+      "file": "net/258-assets_plugins_noty_jquery.noty.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/noty/layouts/bottomRight.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 719,
+      "file": "net/259-assets_plugins_noty_layouts_bottomRight.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/noty/themes/default.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 9389,
+      "file": "net/260-assets_plugins_noty_themes_default.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/app/keuangan",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/html",
+      "bytes": 20326,
+      "file": "net/261-app_keuangan.html"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/app/keuangan",
+      "mime": "text/html",
+      "bytes": 21260,
+      "file": "html/app_keuangan.html"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/bootstrap/css/bootstrap.min.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 117150,
+      "file": "net/262-assets_bootstrap_css_bootstrap.min.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/fontawesome/css/font-awesome.min.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 23739,
+      "file": "net/263-assets_plugins_fontawesome_css_font-awesome.min.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/ionicons/css/ionicons.min.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 51284,
+      "file": "net/264-assets_plugins_ionicons_css_ionicons.min.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/datatables/dataTables.bootstrap.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 4752,
+      "file": "net/267-assets_plugins_datatables_dataTables.bootstrap.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/autocomplete/autocomplete.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 1421,
+      "file": "net/268-assets_plugins_autocomplete_autocomplete.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/timepicker/bootstrap-timepicker.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 2780,
+      "file": "net/266-assets_plugins_timepicker_bootstrap-timepicker.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/datepicker/datepicker3.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 33745,
+      "file": "net/265-assets_plugins_datepicker_datepicker3.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/css/AdminLTE.min.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 75844,
+      "file": "net/269-assets_dist_css_AdminLTE.min.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/css/ekko-lightbox.min.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 924,
+      "file": "net/270-assets_dist_css_ekko-lightbox.min.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/css/Pace.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 9388,
+      "file": "net/271-assets_dist_css_Pace.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/bootstrap-wysihtml5/bootstrap3-wysihtml5.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 2334,
+      "file": "net/272-assets_plugins_bootstrap-wysihtml5_bootstrap3-wysihtml5.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/css/skins/_all-skins.min.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 20081,
+      "file": "net/273-assets_dist_css_skins__all-skins.min.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/css/portal.css?v=0",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 28777,
+      "file": "net/275-assets_dist_css_portal.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/colorbox/colorbox.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 4474,
+      "file": "net/274-assets_plugins_colorbox_colorbox.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/jQuery/jQuery-2.1.3.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 84319,
+      "file": "net/276-assets_plugins_jQuery_jQuery-2.1.3.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/jQueryUI/jquery-ui-1.10.3.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 131019,
+      "file": "net/277-assets_plugins_jQueryUI_jquery-ui-1.10.3.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/bootstrap/js/bootstrap.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 35452,
+      "file": "net/278-assets_bootstrap_js_bootstrap.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/slimScroll/jquery.slimscroll.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 6230,
+      "file": "net/279-assets_plugins_slimScroll_jquery.slimscroll.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/js/app.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 6268,
+      "file": "net/281-assets_dist_js_app.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/fastclick/fastclick.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 8776,
+      "file": "net/280-assets_plugins_fastclick_fastclick.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/datatables/dataTables.bootstrap.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 6858,
+      "file": "net/283-assets_plugins_datatables_dataTables.bootstrap.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/datatables/jquery.dataTables.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 377497,
+      "file": "net/282-assets_plugins_datatables_jquery.dataTables.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/js/ekko-lightbox.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 12561,
+      "file": "net/284-assets_dist_js_ekko-lightbox.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/pace/pace.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 12363,
+      "file": "net/285-assets_plugins_pace_pace.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/autocomplete/jquery.ui.autocomplete.html.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 1104,
+      "file": "net/286-assets_plugins_autocomplete_jquery.ui.autocomplete.html.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/bootstrap-wysihtml5/bootstrap3-wysihtml5.all.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 137448,
+      "file": "net/287-assets_plugins_bootstrap-wysihtml5_bootstrap3-wysihtml5.all.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/colorbox/jquery.colorbox-min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 11960,
+      "file": "net/288-assets_plugins_colorbox_jquery.colorbox-min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/js/custom.js?v=0",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 19829,
+      "file": "net/289-assets_dist_js_custom.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/noty/jquery.noty.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 16478,
+      "file": "net/290-assets_plugins_noty_jquery.noty.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/noty/layouts/bottomRight.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 719,
+      "file": "net/291-assets_plugins_noty_layouts_bottomRight.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/noty/themes/default.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 9389,
+      "file": "net/292-assets_plugins_noty_themes_default.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/app/edom",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/html",
+      "bytes": 17440,
+      "file": "net/293-app_edom.html"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/app/edom",
+      "mime": "text/html",
+      "bytes": 18492,
+      "file": "html/app_edom.html"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/bootstrap/css/bootstrap.min.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 117150,
+      "file": "net/294-assets_bootstrap_css_bootstrap.min.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/fontawesome/css/font-awesome.min.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 23739,
+      "file": "net/295-assets_plugins_fontawesome_css_font-awesome.min.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/ionicons/css/ionicons.min.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 51284,
+      "file": "net/296-assets_plugins_ionicons_css_ionicons.min.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/datepicker/datepicker3.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 33745,
+      "file": "net/297-assets_plugins_datepicker_datepicker3.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/timepicker/bootstrap-timepicker.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 2780,
+      "file": "net/298-assets_plugins_timepicker_bootstrap-timepicker.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/autocomplete/autocomplete.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 1421,
+      "file": "net/300-assets_plugins_autocomplete_autocomplete.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/datatables/dataTables.bootstrap.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 4752,
+      "file": "net/299-assets_plugins_datatables_dataTables.bootstrap.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/css/AdminLTE.min.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 75844,
+      "file": "net/301-assets_dist_css_AdminLTE.min.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/css/ekko-lightbox.min.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 924,
+      "file": "net/302-assets_dist_css_ekko-lightbox.min.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/css/Pace.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 9388,
+      "file": "net/303-assets_dist_css_Pace.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/bootstrap-wysihtml5/bootstrap3-wysihtml5.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 2334,
+      "file": "net/304-assets_plugins_bootstrap-wysihtml5_bootstrap3-wysihtml5.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/css/skins/_all-skins.min.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 20081,
+      "file": "net/305-assets_dist_css_skins__all-skins.min.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/colorbox/colorbox.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 4474,
+      "file": "net/306-assets_plugins_colorbox_colorbox.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/css/portal.css?v=0",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 28777,
+      "file": "net/307-assets_dist_css_portal.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/jQuery/jQuery-2.1.3.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 84319,
+      "file": "net/308-assets_plugins_jQuery_jQuery-2.1.3.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/jQueryUI/jquery-ui-1.10.3.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 131019,
+      "file": "net/309-assets_plugins_jQueryUI_jquery-ui-1.10.3.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/bootstrap/js/bootstrap.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 35452,
+      "file": "net/310-assets_bootstrap_js_bootstrap.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/slimScroll/jquery.slimscroll.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 6230,
+      "file": "net/311-assets_plugins_slimScroll_jquery.slimscroll.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/js/app.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 6268,
+      "file": "net/313-assets_dist_js_app.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/fastclick/fastclick.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 8776,
+      "file": "net/312-assets_plugins_fastclick_fastclick.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/datatables/dataTables.bootstrap.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 6858,
+      "file": "net/315-assets_plugins_datatables_dataTables.bootstrap.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/datatables/jquery.dataTables.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 377497,
+      "file": "net/314-assets_plugins_datatables_jquery.dataTables.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/js/ekko-lightbox.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 12561,
+      "file": "net/316-assets_dist_js_ekko-lightbox.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/pace/pace.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 12363,
+      "file": "net/317-assets_plugins_pace_pace.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/autocomplete/jquery.ui.autocomplete.html.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 1104,
+      "file": "net/318-assets_plugins_autocomplete_jquery.ui.autocomplete.html.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/bootstrap-wysihtml5/bootstrap3-wysihtml5.all.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 137448,
+      "file": "net/319-assets_plugins_bootstrap-wysihtml5_bootstrap3-wysihtml5.all.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/colorbox/jquery.colorbox-min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 11960,
+      "file": "net/320-assets_plugins_colorbox_jquery.colorbox-min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/js/custom.js?v=0",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 19829,
+      "file": "net/321-assets_dist_js_custom.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/noty/layouts/bottomRight.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 719,
+      "file": "net/323-assets_plugins_noty_layouts_bottomRight.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/noty/jquery.noty.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 16478,
+      "file": "net/322-assets_plugins_noty_jquery.noty.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/noty/themes/default.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 9389,
+      "file": "net/324-assets_plugins_noty_themes_default.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/app/evaluasi_diri_matakuliah",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/html",
+      "bytes": 20010,
+      "file": "net/325-app_evaluasi_diri_matakuliah.html"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/app/evaluasi_diri_matakuliah",
+      "mime": "text/html",
+      "bytes": 20872,
+      "file": "html/app_evaluasi_diri_matakuliah.html"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/bootstrap/css/bootstrap.min.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 117150,
+      "file": "net/326-assets_bootstrap_css_bootstrap.min.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/fontawesome/css/font-awesome.min.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 23739,
+      "file": "net/327-assets_plugins_fontawesome_css_font-awesome.min.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/datatables/dataTables.bootstrap.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 4752,
+      "file": "net/331-assets_plugins_datatables_dataTables.bootstrap.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/ionicons/css/ionicons.min.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 51284,
+      "file": "net/328-assets_plugins_ionicons_css_ionicons.min.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/datepicker/datepicker3.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 33745,
+      "file": "net/329-assets_plugins_datepicker_datepicker3.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/timepicker/bootstrap-timepicker.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 2780,
+      "file": "net/330-assets_plugins_timepicker_bootstrap-timepicker.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/autocomplete/autocomplete.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 1421,
+      "file": "net/332-assets_plugins_autocomplete_autocomplete.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/css/AdminLTE.min.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 75844,
+      "file": "net/333-assets_dist_css_AdminLTE.min.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/css/ekko-lightbox.min.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 924,
+      "file": "net/334-assets_dist_css_ekko-lightbox.min.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/bootstrap-wysihtml5/bootstrap3-wysihtml5.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 2334,
+      "file": "net/336-assets_plugins_bootstrap-wysihtml5_bootstrap3-wysihtml5.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/css/Pace.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 9388,
+      "file": "net/335-assets_dist_css_Pace.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/css/skins/_all-skins.min.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 20081,
+      "file": "net/337-assets_dist_css_skins__all-skins.min.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/colorbox/colorbox.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 4474,
+      "file": "net/338-assets_plugins_colorbox_colorbox.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/css/portal.css?v=0",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 28777,
+      "file": "net/339-assets_dist_css_portal.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/jQuery/jQuery-2.1.3.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 84319,
+      "file": "net/340-assets_plugins_jQuery_jQuery-2.1.3.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/jQueryUI/jquery-ui-1.10.3.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 131019,
+      "file": "net/341-assets_plugins_jQueryUI_jquery-ui-1.10.3.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/bootstrap/js/bootstrap.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 35452,
+      "file": "net/342-assets_bootstrap_js_bootstrap.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/fastclick/fastclick.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 8776,
+      "file": "net/344-assets_plugins_fastclick_fastclick.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/slimScroll/jquery.slimscroll.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 6230,
+      "file": "net/343-assets_plugins_slimScroll_jquery.slimscroll.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/js/app.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 6268,
+      "file": "net/345-assets_dist_js_app.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/datatables/dataTables.bootstrap.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 6858,
+      "file": "net/347-assets_plugins_datatables_dataTables.bootstrap.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/datatables/jquery.dataTables.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 377497,
+      "file": "net/346-assets_plugins_datatables_jquery.dataTables.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/autocomplete/jquery.ui.autocomplete.html.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 1104,
+      "file": "net/350-assets_plugins_autocomplete_jquery.ui.autocomplete.html.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/js/ekko-lightbox.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 12561,
+      "file": "net/348-assets_dist_js_ekko-lightbox.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/pace/pace.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 12363,
+      "file": "net/349-assets_plugins_pace_pace.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/bootstrap-wysihtml5/bootstrap3-wysihtml5.all.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 137448,
+      "file": "net/351-assets_plugins_bootstrap-wysihtml5_bootstrap3-wysihtml5.all.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/colorbox/jquery.colorbox-min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 11960,
+      "file": "net/352-assets_plugins_colorbox_jquery.colorbox-min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/js/custom.js?v=0",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 19829,
+      "file": "net/353-assets_dist_js_custom.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/noty/jquery.noty.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 16478,
+      "file": "net/354-assets_plugins_noty_jquery.noty.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/app/konsultasi",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/html",
+      "bytes": 18649,
+      "file": "net/357-app_konsultasi.html"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/noty/layouts/bottomRight.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 719,
+      "file": "net/355-assets_plugins_noty_layouts_bottomRight.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/noty/themes/default.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 9389,
+      "file": "net/356-assets_plugins_noty_themes_default.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/app/konsultasi",
+      "mime": "text/html",
+      "bytes": 19562,
+      "file": "html/app_konsultasi.html"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/fontawesome/css/font-awesome.min.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 23739,
+      "file": "net/359-assets_plugins_fontawesome_css_font-awesome.min.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/bootstrap/css/bootstrap.min.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 117150,
+      "file": "net/358-assets_bootstrap_css_bootstrap.min.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/ionicons/css/ionicons.min.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 51284,
+      "file": "net/360-assets_plugins_ionicons_css_ionicons.min.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/timepicker/bootstrap-timepicker.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 2780,
+      "file": "net/362-assets_plugins_timepicker_bootstrap-timepicker.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/datepicker/datepicker3.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 33745,
+      "file": "net/361-assets_plugins_datepicker_datepicker3.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/datatables/dataTables.bootstrap.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 4752,
+      "file": "net/363-assets_plugins_datatables_dataTables.bootstrap.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/autocomplete/autocomplete.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 1421,
+      "file": "net/364-assets_plugins_autocomplete_autocomplete.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/css/AdminLTE.min.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 75844,
+      "file": "net/365-assets_dist_css_AdminLTE.min.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/css/ekko-lightbox.min.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 924,
+      "file": "net/366-assets_dist_css_ekko-lightbox.min.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/css/Pace.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 9388,
+      "file": "net/367-assets_dist_css_Pace.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/bootstrap-wysihtml5/bootstrap3-wysihtml5.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 2334,
+      "file": "net/368-assets_plugins_bootstrap-wysihtml5_bootstrap3-wysihtml5.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/css/skins/_all-skins.min.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 20081,
+      "file": "net/369-assets_dist_css_skins__all-skins.min.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/colorbox/colorbox.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 4474,
+      "file": "net/370-assets_plugins_colorbox_colorbox.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/css/portal.css?v=0",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 28777,
+      "file": "net/371-assets_dist_css_portal.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/jQuery/jQuery-2.1.3.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 84319,
+      "file": "net/372-assets_plugins_jQuery_jQuery-2.1.3.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/bootstrap/js/bootstrap.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 35452,
+      "file": "net/374-assets_bootstrap_js_bootstrap.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/jQueryUI/jquery-ui-1.10.3.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 131019,
+      "file": "net/373-assets_plugins_jQueryUI_jquery-ui-1.10.3.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/slimScroll/jquery.slimscroll.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 6230,
+      "file": "net/375-assets_plugins_slimScroll_jquery.slimscroll.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/fastclick/fastclick.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 8776,
+      "file": "net/376-assets_plugins_fastclick_fastclick.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/js/app.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 6268,
+      "file": "net/377-assets_dist_js_app.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/datatables/dataTables.bootstrap.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 6858,
+      "file": "net/379-assets_plugins_datatables_dataTables.bootstrap.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/datatables/jquery.dataTables.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 377497,
+      "file": "net/378-assets_plugins_datatables_jquery.dataTables.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/js/ekko-lightbox.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 12561,
+      "file": "net/380-assets_dist_js_ekko-lightbox.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/pace/pace.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 12363,
+      "file": "net/381-assets_plugins_pace_pace.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/autocomplete/jquery.ui.autocomplete.html.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 1104,
+      "file": "net/382-assets_plugins_autocomplete_jquery.ui.autocomplete.html.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/bootstrap-wysihtml5/bootstrap3-wysihtml5.all.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 137448,
+      "file": "net/383-assets_plugins_bootstrap-wysihtml5_bootstrap3-wysihtml5.all.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/colorbox/jquery.colorbox-min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 11960,
+      "file": "net/384-assets_plugins_colorbox_jquery.colorbox-min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/js/custom.js?v=0",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 19829,
+      "file": "net/385-assets_dist_js_custom.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/noty/jquery.noty.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 16478,
+      "file": "net/386-assets_plugins_noty_jquery.noty.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/noty/layouts/bottomRight.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 719,
+      "file": "net/387-assets_plugins_noty_layouts_bottomRight.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/noty/themes/default.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 9389,
+      "file": "net/388-assets_plugins_noty_themes_default.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/app/konsultasidikjar",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/html",
+      "bytes": 18295,
+      "file": "net/389-app_konsultasidikjar.html"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/app/konsultasidikjar",
+      "mime": "text/html",
+      "bytes": 19211,
+      "file": "html/app_konsultasidikjar.html"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/bootstrap/css/bootstrap.min.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 117150,
+      "file": "net/390-assets_bootstrap_css_bootstrap.min.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/fontawesome/css/font-awesome.min.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 23739,
+      "file": "net/391-assets_plugins_fontawesome_css_font-awesome.min.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/ionicons/css/ionicons.min.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 51284,
+      "file": "net/392-assets_plugins_ionicons_css_ionicons.min.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/datepicker/datepicker3.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 33745,
+      "file": "net/393-assets_plugins_datepicker_datepicker3.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/datatables/dataTables.bootstrap.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 4752,
+      "file": "net/395-assets_plugins_datatables_dataTables.bootstrap.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/autocomplete/autocomplete.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 1421,
+      "file": "net/396-assets_plugins_autocomplete_autocomplete.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/timepicker/bootstrap-timepicker.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 2780,
+      "file": "net/394-assets_plugins_timepicker_bootstrap-timepicker.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/css/AdminLTE.min.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 75844,
+      "file": "net/397-assets_dist_css_AdminLTE.min.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/css/ekko-lightbox.min.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 924,
+      "file": "net/398-assets_dist_css_ekko-lightbox.min.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/css/Pace.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 9388,
+      "file": "net/399-assets_dist_css_Pace.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/bootstrap-wysihtml5/bootstrap3-wysihtml5.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 2334,
+      "file": "net/400-assets_plugins_bootstrap-wysihtml5_bootstrap3-wysihtml5.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/css/skins/_all-skins.min.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 20081,
+      "file": "net/401-assets_dist_css_skins__all-skins.min.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/colorbox/colorbox.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 4474,
+      "file": "net/402-assets_plugins_colorbox_colorbox.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/css/portal.css?v=0",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 28777,
+      "file": "net/403-assets_dist_css_portal.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/jQuery/jQuery-2.1.3.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 84319,
+      "file": "net/404-assets_plugins_jQuery_jQuery-2.1.3.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/bootstrap/js/bootstrap.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 35452,
+      "file": "net/406-assets_bootstrap_js_bootstrap.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/jQueryUI/jquery-ui-1.10.3.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 131019,
+      "file": "net/405-assets_plugins_jQueryUI_jquery-ui-1.10.3.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/fastclick/fastclick.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 8776,
+      "file": "net/408-assets_plugins_fastclick_fastclick.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/slimScroll/jquery.slimscroll.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 6230,
+      "file": "net/407-assets_plugins_slimScroll_jquery.slimscroll.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/js/app.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 6268,
+      "file": "net/409-assets_dist_js_app.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/js/ekko-lightbox.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 12561,
+      "file": "net/412-assets_dist_js_ekko-lightbox.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/datatables/dataTables.bootstrap.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 6858,
+      "file": "net/411-assets_plugins_datatables_dataTables.bootstrap.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/datatables/jquery.dataTables.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 377497,
+      "file": "net/410-assets_plugins_datatables_jquery.dataTables.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/pace/pace.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 12363,
+      "file": "net/413-assets_plugins_pace_pace.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/autocomplete/jquery.ui.autocomplete.html.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 1104,
+      "file": "net/414-assets_plugins_autocomplete_jquery.ui.autocomplete.html.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/bootstrap-wysihtml5/bootstrap3-wysihtml5.all.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 137448,
+      "file": "net/415-assets_plugins_bootstrap-wysihtml5_bootstrap3-wysihtml5.all.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/colorbox/jquery.colorbox-min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 11960,
+      "file": "net/416-assets_plugins_colorbox_jquery.colorbox-min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/js/custom.js?v=0",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 19829,
+      "file": "net/417-assets_dist_js_custom.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/noty/jquery.noty.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 16478,
+      "file": "net/418-assets_plugins_noty_jquery.noty.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/noty/layouts/bottomRight.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 719,
+      "file": "net/419-assets_plugins_noty_layouts_bottomRight.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/noty/themes/default.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 9389,
+      "file": "net/420-assets_plugins_noty_themes_default.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/app/rps_matakuliah",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/html",
+      "bytes": 18111,
+      "file": "net/421-app_rps_matakuliah.html"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/app/rps_matakuliah",
+      "mime": "text/html",
+      "bytes": 19139,
+      "file": "html/app_rps_matakuliah.html"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/bootstrap/css/bootstrap.min.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 117150,
+      "file": "net/422-assets_bootstrap_css_bootstrap.min.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/fontawesome/css/font-awesome.min.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 23739,
+      "file": "net/423-assets_plugins_fontawesome_css_font-awesome.min.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/ionicons/css/ionicons.min.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 51284,
+      "file": "net/424-assets_plugins_ionicons_css_ionicons.min.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/datepicker/datepicker3.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 33745,
+      "file": "net/425-assets_plugins_datepicker_datepicker3.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/timepicker/bootstrap-timepicker.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 2780,
+      "file": "net/426-assets_plugins_timepicker_bootstrap-timepicker.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/datatables/dataTables.bootstrap.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 4752,
+      "file": "net/427-assets_plugins_datatables_dataTables.bootstrap.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/autocomplete/autocomplete.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 1421,
+      "file": "net/428-assets_plugins_autocomplete_autocomplete.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/css/AdminLTE.min.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 75844,
+      "file": "net/429-assets_dist_css_AdminLTE.min.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/css/ekko-lightbox.min.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 924,
+      "file": "net/430-assets_dist_css_ekko-lightbox.min.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/css/Pace.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 9388,
+      "file": "net/431-assets_dist_css_Pace.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/bootstrap-wysihtml5/bootstrap3-wysihtml5.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 2334,
+      "file": "net/432-assets_plugins_bootstrap-wysihtml5_bootstrap3-wysihtml5.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/css/skins/_all-skins.min.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 20081,
+      "file": "net/433-assets_dist_css_skins__all-skins.min.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/colorbox/colorbox.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 4474,
+      "file": "net/434-assets_plugins_colorbox_colorbox.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/css/portal.css?v=0",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 28777,
+      "file": "net/435-assets_dist_css_portal.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/jQuery/jQuery-2.1.3.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 84319,
+      "file": "net/436-assets_plugins_jQuery_jQuery-2.1.3.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/jQueryUI/jquery-ui-1.10.3.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 131019,
+      "file": "net/437-assets_plugins_jQueryUI_jquery-ui-1.10.3.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/bootstrap/js/bootstrap.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 35452,
+      "file": "net/438-assets_bootstrap_js_bootstrap.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/fastclick/fastclick.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 8776,
+      "file": "net/440-assets_plugins_fastclick_fastclick.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/slimScroll/jquery.slimscroll.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 6230,
+      "file": "net/439-assets_plugins_slimScroll_jquery.slimscroll.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/js/app.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 6268,
+      "file": "net/441-assets_dist_js_app.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/datatables/jquery.dataTables.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 377497,
+      "file": "net/442-assets_plugins_datatables_jquery.dataTables.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/datatables/dataTables.bootstrap.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 6858,
+      "file": "net/443-assets_plugins_datatables_dataTables.bootstrap.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/js/ekko-lightbox.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 12561,
+      "file": "net/444-assets_dist_js_ekko-lightbox.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/pace/pace.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 12363,
+      "file": "net/445-assets_plugins_pace_pace.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/autocomplete/jquery.ui.autocomplete.html.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 1104,
+      "file": "net/446-assets_plugins_autocomplete_jquery.ui.autocomplete.html.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/bootstrap-wysihtml5/bootstrap3-wysihtml5.all.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 137448,
+      "file": "net/447-assets_plugins_bootstrap-wysihtml5_bootstrap3-wysihtml5.all.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/colorbox/jquery.colorbox-min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 11960,
+      "file": "net/448-assets_plugins_colorbox_jquery.colorbox-min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/js/custom.js?v=0",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 19829,
+      "file": "net/449-assets_dist_js_custom.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/noty/jquery.noty.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 16478,
+      "file": "net/450-assets_plugins_noty_jquery.noty.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/noty/layouts/bottomRight.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 719,
+      "file": "net/451-assets_plugins_noty_layouts_bottomRight.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/noty/themes/default.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 9389,
+      "file": "net/452-assets_plugins_noty_themes_default.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/app/sket",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/html",
+      "bytes": 15783,
+      "file": "net/453-app_sket.html"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/app/sket",
+      "mime": "text/html",
+      "bytes": 16806,
+      "file": "html/app_sket.html"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/bootstrap/css/bootstrap.min.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 117150,
+      "file": "net/454-assets_bootstrap_css_bootstrap.min.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/fontawesome/css/font-awesome.min.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 23739,
+      "file": "net/455-assets_plugins_fontawesome_css_font-awesome.min.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/ionicons/css/ionicons.min.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 51284,
+      "file": "net/456-assets_plugins_ionicons_css_ionicons.min.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/datepicker/datepicker3.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 33745,
+      "file": "net/457-assets_plugins_datepicker_datepicker3.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/timepicker/bootstrap-timepicker.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 2780,
+      "file": "net/458-assets_plugins_timepicker_bootstrap-timepicker.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/datatables/dataTables.bootstrap.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 4752,
+      "file": "net/459-assets_plugins_datatables_dataTables.bootstrap.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/autocomplete/autocomplete.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 1421,
+      "file": "net/460-assets_plugins_autocomplete_autocomplete.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/css/AdminLTE.min.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 75844,
+      "file": "net/461-assets_dist_css_AdminLTE.min.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/css/ekko-lightbox.min.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 924,
+      "file": "net/462-assets_dist_css_ekko-lightbox.min.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/css/Pace.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 9388,
+      "file": "net/463-assets_dist_css_Pace.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/bootstrap-wysihtml5/bootstrap3-wysihtml5.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 2334,
+      "file": "net/464-assets_plugins_bootstrap-wysihtml5_bootstrap3-wysihtml5.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/css/skins/_all-skins.min.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 20081,
+      "file": "net/465-assets_dist_css_skins__all-skins.min.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/colorbox/colorbox.css",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 4474,
+      "file": "net/466-assets_plugins_colorbox_colorbox.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/css/portal.css?v=0",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/css",
+      "bytes": 28777,
+      "file": "net/467-assets_dist_css_portal.css.css"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/jQuery/jQuery-2.1.3.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 84319,
+      "file": "net/468-assets_plugins_jQuery_jQuery-2.1.3.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/jQueryUI/jquery-ui-1.10.3.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 131019,
+      "file": "net/469-assets_plugins_jQueryUI_jquery-ui-1.10.3.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/bootstrap/js/bootstrap.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 35452,
+      "file": "net/470-assets_bootstrap_js_bootstrap.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/slimScroll/jquery.slimscroll.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 6230,
+      "file": "net/471-assets_plugins_slimScroll_jquery.slimscroll.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/fastclick/fastclick.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 8776,
+      "file": "net/472-assets_plugins_fastclick_fastclick.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/js/app.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 6268,
+      "file": "net/473-assets_dist_js_app.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/datatables/dataTables.bootstrap.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 6858,
+      "file": "net/475-assets_plugins_datatables_dataTables.bootstrap.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/datatables/jquery.dataTables.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 377497,
+      "file": "net/474-assets_plugins_datatables_jquery.dataTables.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/js/ekko-lightbox.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 12561,
+      "file": "net/476-assets_dist_js_ekko-lightbox.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/pace/pace.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 12363,
+      "file": "net/477-assets_plugins_pace_pace.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/autocomplete/jquery.ui.autocomplete.html.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 1104,
+      "file": "net/478-assets_plugins_autocomplete_jquery.ui.autocomplete.html.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/bootstrap-wysihtml5/bootstrap3-wysihtml5.all.min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 137448,
+      "file": "net/479-assets_plugins_bootstrap-wysihtml5_bootstrap3-wysihtml5.all.min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/colorbox/jquery.colorbox-min.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 11960,
+      "file": "net/480-assets_plugins_colorbox_jquery.colorbox-min.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/dist/js/custom.js?v=0",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 19829,
+      "file": "net/481-assets_dist_js_custom.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/noty/jquery.noty.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 16478,
+      "file": "net/482-assets_plugins_noty_jquery.noty.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/noty/layouts/bottomRight.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 719,
+      "file": "net/483-assets_plugins_noty_layouts_bottomRight.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/app/uts",
+      "method": "GET",
+      "status": 200,
+      "mime": "text/html",
+      "bytes": 17334,
+      "file": "net/485-app_uts.html"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/assets/plugins/noty/themes/default.js",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/javascript",
+      "bytes": 9389,
+      "file": "net/484-assets_plugins_noty_themes_default.js.js"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/app/uts",
+      "mime": "text/html",
+      "bytes": 18319,
+      "file": "html/app_uts.html"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/app/uas",
+      "method": "GET",
+      "status": 500,
+      "mime": "text/html",
+      "bytes": 183892,
+      "file": "net/486-app_uas.html"
+    },
+    {
+      "url": "https://akademik.upnvj.ac.id/app/uas",
+      "mime": "text/html",
+      "bytes": 185354,
+      "file": "html/app_uas.html"
+    }
+  ]
+}
