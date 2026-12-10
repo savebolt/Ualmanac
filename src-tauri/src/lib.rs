@@ -2363,6 +2363,15 @@ async fn quiz_access(app: tauri::AppHandle, quizid: i64) -> Result<Value, String
     .await
 }
 
+/// Adds the quiz password as preflight data when the student has entered one.
+fn with_quiz_password(password: Option<String>, params: &mut Vec<(String, String)>) {
+    let Some(pw) = password.filter(|p| !p.trim().is_empty()) else {
+        return;
+    };
+    params.push(("preflightdata[0][name]".to_string(), "quizpassword".to_string()));
+    params.push(("preflightdata[0][value]".to_string(), pw));
+}
+
 /// Starts a new attempt.
 ///
 /// A quiz can be password-protected. Moodle then refuses with
@@ -2374,12 +2383,10 @@ async fn quiz_start_attempt(
     quizid: i64,
     password: Option<String>,
 ) -> Result<Value, String> {
-    let mut params: Vec<(&str, String)> = vec![("quizid", quizid.to_string())];
-    if let Some(pw) = password.filter(|p| !p.trim().is_empty()) {
-        params.push(("preflightdata[0][name]", "quizpassword".to_string()));
-        params.push(("preflightdata[0][value]", pw));
-    }
-    rest_post(&app, "mod_quiz_start_attempt", &params).await
+    let mut params: Vec<(String, String)> = vec![("quizid".to_string(), quizid.to_string())];
+    with_quiz_password(password, &mut params);
+    let refs: Vec<(&str, String)> = params.iter().map(|(k, v)| (k.as_str(), v.clone())).collect();
+    rest_post(&app, "mod_quiz_start_attempt", &refs).await
 }
 
 /// One page of an in-progress attempt.
@@ -2391,16 +2398,15 @@ async fn quiz_attempt_data(
     app: tauri::AppHandle,
     attemptid: i64,
     page: i64,
+    password: Option<String>,
 ) -> Result<Value, String> {
-    rest_call(
-        &app,
-        "mod_quiz_get_attempt_data",
-        &[
-            ("attemptid", attemptid.to_string()),
-            ("page", page.to_string()),
-        ],
-    )
-    .await
+    let mut params: Vec<(String, String)> = vec![
+        ("attemptid".to_string(), attemptid.to_string()),
+        ("page".to_string(), page.to_string()),
+    ];
+    with_quiz_password(password, &mut params);
+    let refs: Vec<(&str, String)> = params.iter().map(|(k, v)| (k.as_str(), v.clone())).collect();
+    rest_post(&app, "mod_quiz_get_attempt_data", &refs).await
 }
 
 /// Submits answers, either as a save or as the final submission.
@@ -2421,6 +2427,7 @@ async fn quiz_process_attempt(
     data: Vec<Value>,
     finish: bool,
     timeup: bool,
+    password: Option<String>,
 ) -> Result<Value, String> {
     let mut params: Vec<(String, String)> = vec![
         ("attemptid".to_string(), attemptid.to_string()),
@@ -2447,6 +2454,7 @@ async fn quiz_process_attempt(
         params.push((format!("data[{i}][value]"), value));
     }
 
+    with_quiz_password(password, &mut params);
     let refs: Vec<(&str, String)> = params.iter().map(|(k, v)| (k.as_str(), v.clone())).collect();
     rest_post(&app, "mod_quiz_process_attempt", &refs).await
 }

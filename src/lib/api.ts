@@ -658,6 +658,7 @@ export type QuizAttemptData = {
 
 export type QuizAccess = {
   isfinished?: boolean;
+  ispreflightcheckrequired?: boolean;
   preventnewattemptreasons?: string[];
   warnings?: unknown[];
 };
@@ -1086,10 +1087,22 @@ export const api = {
   quizAccess: (quizid: number) => invoke<QuizAccess>("quiz_access", { quizid }),
   quizStart: (quizid: number, password?: string) =>
     invoke<QuizStartResult>("quiz_start_attempt", { quizid, password: password ?? null }),
-  quizAttemptData: (attemptid: number, page: number) =>
-    invoke<QuizAttemptData>("quiz_attempt_data", { attemptid, page }),
-  quizSave: (attemptid: number, data: Array<{ name: string; value: string }>, finish: boolean, timeup = false) =>
-    invoke<QuizSaveResult>("quiz_process_attempt", { attemptid, data, finish, timeup }),
+  quizAttemptData: (attemptid: number, page: number, password?: string) =>
+    invoke<QuizAttemptData>("quiz_attempt_data", { attemptid, page, password: password ?? null }),
+  quizSave: (
+    attemptid: number,
+    data: Array<{ name: string; value: string }>,
+    finish: boolean,
+    timeup = false,
+    password?: string
+  ) =>
+    invoke<QuizSaveResult>("quiz_process_attempt", {
+      attemptid,
+      data,
+      finish,
+      timeup,
+      password: password ?? null,
+    }),
   forum: (courseid: number, cmid: number) =>
     invoke<ForumDetail>("fetch_forum", { courseid, cmid }),
   discussionPosts: (discussionid: number) =>

@@ -64,6 +64,11 @@
   let loadingLabel = $state("Loading attempt…");
   let error = $state("");
 
+  /** Quiz password, kept only while this page is open. Never stored on disk. */
+  let quizPassword = $state("");
+  let needPassword = $state(false);
+  let passwordError = $state("");
+
   let saving = $state(false);
   let savedAt = $state<number | null>(null);
   let saveError = $state("");
@@ -167,7 +172,7 @@
     let pageNo = 0;
 
     for (let guard = 0; guard < 200; guard++) {
-      const data: QuizAttemptData = await api.quizAttemptData(at, pageNo);
+      const data: QuizAttemptData = await api.quizAttemptData(at, pageNo, quizPassword.trim() || undefined);
       if (!first) first = data.attempt ?? null;
 
       for (const raw of data.questions ?? []) {
@@ -230,7 +235,14 @@
 
       shell.setTitle(`${title} — attempt ${loadedAttempt?.attempt ?? ""}`.trim());
     } catch (e) {
-      if (epochNow === epoch) error = String(e);
+      const msg = String(e);
+      if (epochNow !== epoch) return;
+      if (isPasswordError(msg)) {
+        needPassword = true;
+        passwordError = quizPassword.trim() ? "That password was not accepted." : "";
+      } else {
+        error = msg;
+      }
     } finally {
       if (epochNow === epoch) loading = false;
     }
@@ -502,7 +514,7 @@
     for (const pageNo of new Set(pages)) {
       if (epochNow !== epoch) return false;
       try {
-        const data = await api.quizAttemptData(at, pageNo);
+        const data = await api.quizAttemptData(at, pageNo, quizPassword.trim() || undefined);
         for (const raw of data.questions ?? []) {
           const q = questions.find((x) => x.slot === raw.slot);
           if (q && typeof raw.sequencecheck === "number") q.sequenceCheck = raw.sequencecheck;
@@ -537,6 +549,22 @@
     return /sequence|older|out.?of.?date|stale/i.test(message);
   }
 
+  /** Moodle refused the quiz password (or never got one). */
+  function isPasswordError(message: string): boolean {
+    return /nopreflightcheckdata|preflight|password entered was incorrect/i.test(message);
+  }
+
+  /** Re-reads the attempt once a password has been typed in. */
+  async function unlock() {
+    if (!quizPassword.trim()) {
+      passwordError = "Type the quiz password first.";
+      return;
+    }
+    passwordError = "";
+    needPassword = false;
+    await load(true);
+  }
+
   async function save(): Promise<boolean> {
     if (saving || submitting || submitted || closed || !dirty || questions.length === 0) {
       return false;
@@ -567,9 +595,17 @@
     try {
       // Only the edited questions travel; the rest keep their saved state and
       // their sequence checks stay valid.
-      await api.quizSave(at, buildSaveData(questions, answers, dirtyNow), false, false);
+      await api.quizSave(at, buildSaveData(questions, answers, dirtyNow), false, false, quizPassword.trim() || undefined);
     } catch (e) {
       const msg = String(e);
+      if (isPasswordError(msg)) {
+        if (epochNow === epoch) {
+          needPassword = true;
+          passwordError = "That password was not accepted.";
+          saving = false;
+        }
+        return false;
+      }
       // The attempt changed under this save: it belongs to the old one, and the
       // new attempt owns `saving`, `saveError` and its mirror from here on.
       if (epochNow !== epoch) return false;
@@ -581,7 +617,8 @@
             at,
             buildSaveData(questions, answers, new Set(questions.map((q) => q.slot))),
             false,
-            false
+            false,
+            quizPassword.trim() || undefined
           );
         } catch (retryError) {
           if (epochNow !== epoch) return false;
@@ -669,7 +706,7 @@
     try {
       let result: QuizSaveResult;
       try {
-        result = await api.quizSave(at, payload(), true, timeup);
+        result = await api.quizSave(at, payload(), true, timeup, quizPassword.trim() || undefined);
       } catch (e) {
         const msg = String(e);
         // A stale sequence check aborts the whole submission, and the clock may
@@ -679,7 +716,7 @@
           // The re-read revealed Moodle already closed it — likely on time.
           result = { state: attempt.state };
         } else {
-          result = await api.quizSave(at, payload(), true, timeup);
+          result = await api.quizSave(at, payload(), true, timeup, quizPassword.trim() || undefined);
         }
       }
 
@@ -735,6 +772,8 @@
     loading = true;
     loadingLabel = "Loading attempt…";
     error = "";
+    needPassword = false;
+    passwordError = "";
 
     saving = false;
     savedAt = null;
@@ -818,6 +857,24 @@
     <Skeleton block height={40} />
     <p class="loadlabel mono">{loadingLabel}</p>
     <div class="sk"><Skeleton lines={8} /></div>
+  {:else if needPassword}
+    <div class="cta">
+      <div class="ctxt">
+        <p class="ct">This quiz is password protected</p>
+        <p class="cs">Enter the quiz password to continue this attempt.</p>
+        <input
+          class="pw"
+          type="password"
+          placeholder="Quiz password"
+          bind:value={quizPassword}
+          onkeydown={(e) => e.key === "Enter" && unlock()}
+        />
+        {#if passwordError}
+          <p class="cerr">{passwordError}</p>
+        {/if}
+      </div>
+      <button class="ctabtn primary" onclick={unlock}>Unlock attempt</button>
+    </div>
   {:else if error}
     <ErrorBanner message={error} onretry={() => load(true)} ondismiss={() => (error = "")} />
   {:else}
@@ -1153,6 +1210,67 @@
 <style>
   .sk {
     margin-top: var(--sp-4);
+  }
+  .cta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--sp-4);
+    flex-wrap: wrap;
+    padding: 12px 16px;
+    margin-bottom: var(--sp-4);
+    border: 1px solid var(--border);
+    border-left: 2px solid var(--accent);
+    border-radius: var(--r-md);
+    background: var(--panel);
+  }
+  .ctxt {
+    min-width: 0;
+  }
+  .ct {
+    margin: 0;
+    font-size: 13px;
+    font-weight: 650;
+    color: var(--text-strong);
+  }
+  .cs {
+    margin: 3px 0 0;
+    font-size: 11.5px;
+    color: var(--muted);
+  }
+  .cerr {
+    margin: 6px 0 0;
+    font-size: 11.5px;
+    color: var(--danger);
+  }
+  .pw {
+    display: block;
+    width: 200px;
+    margin-top: var(--sp-3);
+    padding: 7px 10px;
+    border: 1px solid var(--border-strong);
+    border-radius: var(--r-md);
+    background: var(--bg-elev);
+    color: var(--text);
+    font: inherit;
+    font-size: 12.5px;
+  }
+  .pw:focus {
+    outline: none;
+    border-color: var(--accent);
+  }
+  .ctabtn {
+    flex: none;
+    padding: 8px 14px;
+    border-radius: var(--r-md);
+    border: 1px solid color-mix(in srgb, var(--accent) 55%, transparent);
+    background: color-mix(in srgb, var(--accent) 16%, var(--panel));
+    color: var(--accent);
+    font: inherit;
+    font-size: 12.5px;
+    font-weight: 600;
+    cursor: pointer;
+    white-space: nowrap;
   }
   .loadlabel {
     margin: var(--sp-3) 0 0;

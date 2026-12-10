@@ -134,10 +134,12 @@
     error = "";
     try {
       if (coursesStore.list.length === 0) await coursesStore.load();
+      // The attempt list changes whenever an attempt is started or left open,
+      // so it is always fetched fresh rather than trusted from the cache.
       detail = await cached<QuizDetail>({
         key: `quiz:${courseid}:${cmid}`,
         ttl: TTL.contents,
-        force,
+        force: true,
         label: "Loading quiz…",
         fetcher: () => api.quiz(courseid, cmid),
         onUpdate: (d) => (detail = d),
@@ -150,6 +152,7 @@
       if (quizid) {
         try {
           access = await api.quizAccess(quizid);
+          if (access?.ispreflightcheckrequired) needPassword = true;
         } catch {
           access = null;
         }
@@ -178,7 +181,7 @@
       await nav.go(`/activity/quiz/${courseid}/${cmid}/attempt/${id}`);
     } catch (e) {
       const msg = String(e);
-      if (/nopreflightcheckdata|preflight/i.test(msg)) {
+      if (/nopreflightcheckdata|preflight|password entered was incorrect/i.test(msg)) {
         needPassword = true;
         startError = password.trim() ? "That password was not accepted." : "";
       } else if (/attemptstillinprogress/i.test(msg)) {

@@ -4,15 +4,22 @@
   import ProgressRing from "./ProgressRing.svelte";
   import Icon from "./Icon.svelte";
   import Ornament from "./Ornament.svelte";
+  import CourseArt from "./CourseArt.svelte";
+  import { courseFamily } from "$lib/courseFamily";
 
   let { course }: { course: Course } = $props();
 
   const parsed = $derived(parseCourse(course.fullname));
   const summary = $derived(stripHtml(course.summary).slice(0, 140));
+  const family = $derived(courseFamily(parsed.name, course.coursecategory));
 </script>
 
 <a class="card alm-plate" href="/courses/{course.id}">
   <span class="watermark" aria-hidden="true"><Ornament variant="branch" size={18} /></span>
+
+  <div class="art" aria-hidden="true">
+    <CourseArt name={parsed.name} {family} />
+  </div>
 
   <div class="kicker">
     <span class="kmark" aria-hidden="true"><Ornament variant="star4" size={9} /></span>
@@ -97,6 +104,14 @@
     font-weight: 600;
     letter-spacing: 0.12em;
     text-transform: uppercase;
+  }
+  .art {
+    position: relative;
+    z-index: 0;
+    margin: -18px -20px 0;
+    border-bottom: 1px solid rgba(80,176,176,0.16);
+    background: var(--color-bg-deep, #001030);
+    overflow: hidden;
   }
   .kmark { display:inline-flex; color: var(--color-seafoam, #50B0B0); flex:none; }
   .kcat { color: var(--color-seafoam-light, #80C0B0); overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
@@ -185,6 +200,7 @@
 
   @media (max-width: 560px) {
     .card { padding: 15px 16px 14px; gap: 9px; min-height: 0; }
+    .art { margin: -15px -16px 0; }
     .name { font-size: 1.18rem; overflow-wrap: anywhere; }
     .kicker { flex-wrap: wrap; gap: 3px 6px; }
     .kterm { font-size: 8.5px; }
